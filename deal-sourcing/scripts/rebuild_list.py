@@ -90,8 +90,16 @@ REJECT = [
     ("3429 Martin Luther King Jr Dr", "44104", "199900", "7", "3", "2614", "$76", "Updated duplex, vacant. No wholesalers. No seller financing. No low ball offers.", "Active"),
 ]
 
-ASSIGN_BLOCKED = {"1758 Algonac", "3261 W 88th St", "2510 W 57th St", "1929 W 57th St",
-                  "4368 W 28th St", "3424 W 117th St", "3429 Martin Luther King Jr Dr"}
+# Nine addresses where the listing itself prohibits assignment or wholesaling.
+# Source of truth: column K on the sheet plus the remarks quoted in column W.
+ASSIGN_BLOCKED = {
+    "8111 Force Ave", "10111 Gibson Ave", "3325 E 49th St", "4667 Avery Ave",
+    "4368 W 28th St", "1758 Algonac", "3261 W 88th St", "1929 W 57th St",
+    "3429 Martin Luther King Jr Dr",
+}
+# Two more that survive screening but cannot be wholesaled for a different reason.
+SHORT_SALE = {"3185 W 58th St"}
+NO_ASSIGN_REMARKS = {"9501 Anderson Ave"}
 
 COLS = ["id", "address", "zip", "price", "beds", "baths", "sqft", "ppf", "condition_note",
         "status_verified", "assignment_screen", "agent", "brokerage", "phone", "email",
@@ -109,7 +117,8 @@ def main():
         rows.append(dict(
             id=f"CLE-{zp}-{rank:03d}", address=addr, zip=zp, price=price, beds=bd,
             baths=ba, sqft=sq, ppf=ppf, condition_note=cond, status_verified=status,
-            assignment_screen="BLOCKED" if addr in ASSIGN_BLOCKED else "clean",
+            assignment_screen=("BLOCKED" if addr in ASSIGN_BLOCKED | SHORT_SALE | NO_ASSIGN_REMARKS
+                              else "clean"),
             agent=a.get("agent", ""), brokerage=a.get("brokerage", ""),
             phone=a.get("phone", ""), email=a.get("email", ""), mls=a.get("mls", ""),
             confidence="", verdict="REVIEW", reason="", batch=""))

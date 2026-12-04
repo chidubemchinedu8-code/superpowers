@@ -1,0 +1,17 @@
+{
+ "note": "Sheet row numbers for the assignment-blocked properties, each confirmed by reading B<row> and K<row> together. Do not derive these by counting - that produced three separate wrong-row writes.",
+ "verified_date": "2026-12-04",
+ "rows": {
+  "4667 Avery Ave": 22,
+  "9501 Anderson Ave": 34,
+  "3185 W 58th St": 37,
+  "8111 Force Ave": 57,
+  "10111 Gibson Ave": 58,
+  "3325 E 49th St": 59,
+  "1929 W 57th St": 65,
+  "4368 W 28th St": 66,
+  "1758 Algonac": 67,
+  "3261 W 88th St": 68,
+  "3429 Martin Luther King Jr Dr": 71
+ }
+}
