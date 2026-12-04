@@ -158,6 +158,45 @@ def cmd_exit(args) -> int:
     return 0 if r.workable else 1
 
 
+def cmd_postmortem(args) -> int:
+    """Where do deals actually die? Counts from the loss log, not opinion."""
+    losses = calibration.load_losses()
+    if not losses:
+        print("No losses recorded.")
+        return 0
+    s = calibration.failure_summary(losses)
+    print("POSTMORTEM — deals recorded as lost\n")
+    print(f"{'deal':12} {'market':12} {'ask':>8} {'contract':>9} {'disc%':>6} "
+          f"{'band':>9} {'buyer$':>9} {'died at':>10}")
+    print("-" * 86)
+    for x in losses:
+        if x.asking:
+            q = calibration.deal_quality(x.asking, x.contract)
+            pct, band = f"{q['pct_of_asking']:.0%}", q["band"]
+        else:
+            pct, band = "?", "?"
+        print(f"{x.deal_id:12} {x.market:12} {x.asking:>8,} {x.contract:>9,} "
+              f"{pct:>6} {band:>9} {x.buyer_spread_actual:>9,} {x.lost_stage:>10}")
+    print("-" * 86)
+    print(f"{s['deals']} deals lost")
+    print(f"  died on buyer side (exit):        {s['died_on_exit']}")
+    print(f"  died on execution / no EMD:       {s['deals'] - s['died_on_exit']}")
+    print(f"  seller would have accepted:       {s['sellers_would_accept']}")
+    print(f"  a buyer could actually pay:       {s['buyers_could_pay']}")
+    print(f"  negative buyer spread:            {s['with_negative_buyer_spread']}")
+    print(f"  assignment terms never confirmed: {s['without_assignment_terms']}")
+    print(f"  EMD never secured:                {s['without_emd']}")
+    print()
+    thin = [x for x in losses if x.asking and x.contract / x.asking > 0.90]
+    if thin:
+        print("PATTERN — contract price was within 10% of asking:")
+        for x in thin:
+            print(f"  {x.deal_id}: {x.contract / x.asking:.0%} of asking "
+                  f"(${x.asking - x.contract:,} off list). "
+                  "Too little discount to sell to a wholesaler-averse buyer.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="atl_deals", description="Atlanta wholesale deal sourcing")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -200,6 +239,9 @@ def main(argv: list[str] | None = None) -> int:
     p_exit.add_argument("--fee", type=int, default=10_000)
     p_exit.add_argument("--config", default=None)
     p_exit.set_defaults(func=cmd_exit)
+
+    p_post = sub.add_parser("postmortem", help="where deals actually die")
+    p_post.set_defaults(func=cmd_postmortem)
 
     p_sample = sub.add_parser("sample", help="write the seed dataset")
     p_sample.set_defaults(func=cmd_sample)

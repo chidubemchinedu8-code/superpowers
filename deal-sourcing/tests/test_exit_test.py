@@ -18,29 +18,32 @@ from atl_deals.exit_test import max_contract_for, test_exit  # noqa: E402
 
 
 class ColumbusLossTests(unittest.TestCase):
-    """The Hudson St deal: seller accepted, buyer had no discount."""
+    """The Hudson St deal. Repairs were LIGHT ($3-5k), operator-confirmed.
+
+    The first version of this test used an invented $30,000 repair figure, which
+    produced a false "no buyer spread" diagnosis. With the real number the deal
+    was workable and died from execution: no buyer lined up, EMD never submitted.
+    """
 
     def setUp(self):
-        # ARV 219,100 | contract 110,000 | sold at 115,000 | repairs 30,000
+        # ARV 219,100 | contract 110,000 | sold at 115,000 | repairs 4,000
         self.r = test_exit(
-            arv=219_100, contract_price=110_000, repairs=30_000, assignment_price=115_000
+            arv=219_100, contract_price=110_000, repairs=4_000, assignment_price=115_000
         )
 
-    def test_buyer_spread_is_thin_not_good(self):
-        # Figures round to the nearest $100 by design; the point is the magnitude.
-        self.assertAlmostEqual(self.r.buyer_spread, 1_800, delta=200)
-        self.assertFalse(self.r.workable)
+    def test_buyer_spread_was_actually_fine(self):
+        self.assertGreater(self.r.buyer_spread, 25_000)
+        self.assertTrue(self.r.workable, self.r.reason)
 
-    def test_it_fails_on_the_buyer_test_only(self):
-        """The seller said yes. The buyer said no. Acquisition was never the problem."""
-        self.assertGreater(self.r.buyer_ceiling, 110_000)  # contract was cheap enough
-        self.assertLess(self.r.buyer_spread, self.r.min_buyer_spread)
+    def test_the_discount_was_too_thin_not_the_spread(self):
+        """Only 8% off list. A buyer can just buy the house themselves."""
+        q = calibration.deal_quality(120_000, 110_000)
+        self.assertEqual(q["band"], "thin")
+        self.assertLess(q["pct_of_asking"], 0.95)
 
-    def test_raising_your_fee_makes_it_worse(self):
-        worse = test_exit(
-            arv=219_100, contract_price=110_000, repairs=30_000, assignment_price=121_000
-        )
-        self.assertLess(worse.buyer_spread, self.r.buyer_spread)
+    def test_it_should_not_be_blamed_on_underwriting(self):
+        """Guards the corrected story: this deal was sellable on the numbers."""
+        self.assertGreater(self.r.max_fee_at_contract, self.r.min_assignment_fee)
 
 
 class ClevelandLossTests(unittest.TestCase):

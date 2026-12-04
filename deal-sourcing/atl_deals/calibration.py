@@ -127,6 +127,30 @@ def failure_summary(losses: list[LossRecord]) -> dict:
     }
 
 
+def deal_quality(asking: int, contract: int) -> dict:
+    """Was the seller's discount real, or just below list?
+
+    A wholesaler's margin is the gap between what the end buyer will pay and what
+    the seller accepted. That gap exists because the seller took a real
+    discount to market. Buying 4% under list creates no gap for anyone.
+    """
+    pct = contract / asking if asking else 0.0
+    if pct <= 0.75:
+        band, note = "deep", "real discount; room to price a fee"
+    elif pct <= 0.85:
+        band, note = "workable", "moderate discount"
+    elif pct <= 0.92:
+        band, note = "thin", "small discount; fee has to come out of the buyer's margin"
+    else:
+        band, note = "none", "essentially at list; not a wholesale deal"
+    return {
+        "pct_of_asking": pct,
+        "discount": asking - contract,
+        "band": band,
+        "note": note,
+    }
+
+
 def _int(value: str | None) -> int | None:
     if value is None:
         return None

@@ -158,33 +158,62 @@ is **REVIEW — buyer spread unknown**, never a pass. The pipeline returns
 `0 pass / 91 review` for exactly this reason: nothing is sellable until you
 price the work.
 
-### Worked losses
+### Worked losses (corrected 2026-12-04)
 
-| Deal | ARV | Contract | Sold at | Repairs | Buyer spread | Outcome |
+> **Correction:** an earlier version of this table used a $30,000 repair figure
+> for Columbus that the operator never gave. It was invented by the assistant
+> and produced a false diagnosis. With the operator's real figure ($3–5k) the
+> deal was workable. The table below is the corrected record.
+
+| Deal | ARV | Contract | Sold at | Repairs | Buyer spread | Died at |
 |---|---|---:|---:|---:|---:|---|
-| Columbus (Hudson) | $219,100 | $110,000 | $115,000 | $30,000 | **$1,800** | "no discount for the buyer" |
-| Cleveland | $157,000 | $85,000 | $95,000 | $16,000 | **−$5,810** | "not enough buyer spread" |
+| Columbus (Hudson) | $219,100 | $110,000 | $115,000 | **$4,000** | **+$27,800** | **execution: no buyer, no EMD** |
+| Cleveland | $157,000 | $85,000 | $95,000 | $16,000 | **−$5,810** | buyer spread |
+| Atlanta | $245,000 | $145,350 | $155,000 | $38,000 | **−$28,850** | buyer spread |
 
-Both sellers said yes. Both buyers said no. **Acquisition was never the problem.**
+**The two failures are different, and the difference matters.**
 
-### What would have saved them
+- **Columbus** had a healthy buyer spread ($27,800). It failed on *execution* —
+  no buyer lined up, EMD never submitted. Nothing about the pricing was wrong.
+- **Cleveland and Atlanta** failed on *price* — no buyer could make money even
+  with a $0 fee.
 
-| Deal | Max contract that works (with $10k fee) | Actually paid | Gap |
-|---|---:|---:|---:|
-| Columbus | ~$100,000 | $110,000 | **$10,000 too high** |
-| Cleveland | ~$74,000 | $85,000 | **$11,000 too high** |
+Two different fixes. A better model does not fix Columbus; a buyer bench does.
 
-On Hudson you weren't short by much — a $100k contract instead of $110k, or
-selling at $110k instead of $115k, and it likely moves. On Cleveland the gap is
-too large to fix with fee alone: the contract price was wrong by $11k.
+### The real Columbus problem: the discount was too thin
+
+| | Value |
+|---|---:|
+| Asking | $120,000 |
+| Contract | $110,000 |
+| Discount | **$10,000 (8%)** |
+| Buyer could just buy it at | $120,000 |
+
+At 92% of asking there was almost no gap between the contract and the open
+market. A buyer gains little by going through a wholesaler instead of buying it
+themselves. **This is why "no discount for the buyer" is what came back** — not
+because repairs ate the margin, but because the seller barely moved.
+
+| Deal | % of asking paid | Band |
+|---|---:|---|
+| Columbus | 92% | **thin — not a wholesale deal** |
+| Parkwood | 78% | workable |
+| Atlanta | 79% | workable |
+
+**Max contract for a $10k fee on Columbus was ~$132,800, and you paid $110,000.**
+You had $22,800 of unused room. The deal was not signed too high — it was not
+*worked* hard enough on the buy side.
 
 ### The rule this produces
 
 > **Get the buyer's number before the seller's signature.**
 > Max contract = `0.70 × ARV − repairs − closing − your fee`.
-> Never sign above it. On a thin deal, negotiate the contract down first and
-> worry about the fee later — a $5,000 fee on a closed deal beats $10,000 on a
-> dead one.
+> Never sign above it.
+
+> **And never sign a discount you cannot sell.** Buying 8% under list is not a
+> wholesale deal — the buyer can buy it themselves. Target **≤85% of asking**;
+> below 85% there is a margin to price. Two separate tests fail at two separate
+> gates, and passing one does not imply the other.
 
 ## 9. Gate 3 — the pre-EMD checklist
 

@@ -8,13 +8,24 @@
   "min_arv": 75000,
   "max_arv": 500000,
   "min_year_built": 1950,
-  "allowed_types": ["SFR", "CONDO", "TOWNHOUSE"],
-  "banned_types": ["MANUFACTURED", "MODULAR", "MOBILE"],
-  "complex_comps_types": ["CONDO", "TOWNHOUSE"],
+  "allowed_types": [
+    "SFR",
+    "CONDO",
+    "TOWNHOUSE"
+  ],
+  "banned_types": [
+    "MANUFACTURED",
+    "MODULAR",
+    "MOBILE"
+  ],
+  "complex_comps_types": [
+    "CONDO",
+    "TOWNHOUSE"
+  ],
   "require_contact": true,
   "comps": {
     "months": 12,
-    "sqft_tolerance": 0.20,
+    "sqft_tolerance": 0.2,
     "beds_tolerance": 1,
     "radius_miles": 1.5,
     "min_comps": 3,
@@ -28,33 +39,75 @@
   },
   "underwriting": {
     "_note": "Repair cost is NOT modelled here. The operator inspects and sets repairs; see offer.offer_logic.",
-    "arv_factor": 0.70,
+    "arv_factor": 0.7,
     "wholesale_fee": 10000,
     "min_spread_pct": 0.08,
     "offer": {
-      "_note": "Open at a percentage of the seller's asking, then negotiate. The lowball is the strategy.",
+      "_note": "Open at 65% of asking. Never sign above 85% of asking: a thinner discount leaves the end buyer no reason to go through a wholesaler.",
       "open_pct_of_asking": 0.65,
-      "anchor_note": "Open at 65% of asking. Never open above the MAO."
+      "anchor_note": "Open at 65% of asking. Never open above the MAO.",
+      "max_pct_of_asking": 0.85
     }
   },
   "keywords": {
     "hot": [
-      "probate", "estate sale", "as-is", "as is", "investor special",
-      "cash only", "fixer", "needs tlc", "needs work", "handyman special",
-      "sold as is", "bring your contractor", "shell", "gutted", "fire damage",
-      "water damage", "foundation", "motivated", "must sell", "priced to sell",
-      "below market", "equity", "distressed", "vacant", "tenant occupied",
-      "no showings", "cash offer", "wholesale", "rehab"
+      "probate",
+      "estate sale",
+      "as-is",
+      "as is",
+      "investor special",
+      "cash only",
+      "fixer",
+      "needs tlc",
+      "needs work",
+      "handyman special",
+      "sold as is",
+      "bring your contractor",
+      "shell",
+      "gutted",
+      "fire damage",
+      "water damage",
+      "foundation",
+      "motivated",
+      "must sell",
+      "priced to sell",
+      "below market",
+      "equity",
+      "distressed",
+      "vacant",
+      "tenant occupied",
+      "no showings",
+      "cash offer",
+      "wholesale",
+      "rehab"
     ],
     "warm": [
-      "back on market", "price reduced", "new price", "reduced",
-      "relocating", "relocation", "short sale", "pre-foreclosure",
-      "auction", "occupied", "tenant", "dated", "original condition",
-      "opportunity", "sweat equity", "add value"
+      "back on market",
+      "price reduced",
+      "new price",
+      "reduced",
+      "relocating",
+      "relocation",
+      "short sale",
+      "pre-foreclosure",
+      "auction",
+      "occupied",
+      "tenant",
+      "dated",
+      "original condition",
+      "opportunity",
+      "sweat equity",
+      "add value"
     ],
     "negative": [
-      "new construction", "brand new", "fully renovated", "turnkey",
-      "like new", "model home", "builder", "luxury"
+      "new construction",
+      "brand new",
+      "fully renovated",
+      "turnkey",
+      "like new",
+      "model home",
+      "builder",
+      "luxury"
     ]
   }
 }

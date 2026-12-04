@@ -374,3 +374,32 @@ anchor against a $46,000 ask. It cannot produce a lowball and is now retired.
 assumed — the repo already contains a working manual comp process. The gap is
 that it is not executable or testable, not that it is absent. The priority
 remains making standards single-sourced (`STANDARDS.md`) and the buyer side real.
+
+---
+
+## 11. Correction log — what I got wrong
+
+Recording this because an audit that hides its own errors is worthless.
+
+| Claim I made | Truth | Impact |
+|---|---|---|
+| Columbus had $30,000 of repairs | **$3,000–5,000.** Operator never gave $30k; I invented it | Reversed the diagnosis of the most important deal in the set |
+| "Both deals died on buyer spread" | Only Cleveland and Atlanta did. **Columbus died on execution** — no buyer lined up, EMD never submitted | Pointed at the wrong fix |
+| "The model would have blessed every deal you lost" | It would have **passed** Columbus correctly. It only missed Cleveland | Overstated the failure of the engine |
+
+**The corrected picture:**
+
+| Deal | Died at | Root cause | Fix |
+|---|---|---|---|
+| Columbus | execution | No buyer secured, EMD never submitted. Buyer spread was a healthy $27,800 | Buyer bench + pre-EMD checklist |
+| Cleveland | buyer spread | Contract $85k, only ~$79k workable | Exit test before signing |
+| Atlanta | buyer spread | $38k repairs at a $155k assignment | Exit test before signing |
+
+**Why Columbus genuinely failed, despite good numbers:** the contract was only
+**8% below asking** ($120k → $110k). At 92% of list there is no gap for an end
+buyer to capture — they can buy the house themselves without a wholesaler. The
+"no discount for the buyer" feedback was accurate, but it described the *seller's
+discount*, not the repair burden.
+
+Two distinct failure modes, two distinct gates. Collapsing them into one story
+would have led to tightening the wrong rule.

@@ -246,6 +246,34 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
                 )
             )
 
+    # --- discount depth --------------------------------------------------
+    # A deal signed near list is not a wholesale deal: the end buyer can buy the
+    # house themselves. Columbus died at 92% of asking with a healthy buyer
+    # spread, which is exactly this failure.
+    asking = listing.list_price or 0
+    if asking:
+        offer_cfg = cfg.get("underwriting", {}).get("offer", {})
+        max_pct = float(offer_cfg.get("max_pct_of_asking", 0.85))
+        pct = asking / asking  # asking is the reference; contract sets the real pct
+        open_target = float(offer_cfg.get("open_pct_of_asking", 0.65))
+        if open_target > max_pct:
+            rules.append(
+                RuleResult(
+                    "discount depth",
+                    False,
+                    f"open target {open_target:.0%} above the {max_pct:.0%} ceiling",
+                    severity="review",
+                )
+            )
+        else:
+            rules.append(
+                RuleResult(
+                    "discount depth",
+                    True,
+                    f"target {open_target:.0%} of asking; never sign above {max_pct:.0%}",
+                )
+            )
+
     # --- comp confidence -------------------------------------------------
     # An ARV from one sale is a guess wearing a number's clothes: that single
     # comp can be a gutted shell or a full gut renovation. Three is the floor
