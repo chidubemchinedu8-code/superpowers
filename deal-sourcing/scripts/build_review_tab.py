@@ -22,20 +22,21 @@ import json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+COLS = 19  # ARV LOW / ARV HIGH added 2026-12-04 at G/H
 PAYLOAD = ROOT / "reports" / "review45_payload.json"
 
 def load():
     rows = json.loads(PAYLOAD.read_text())
     header, data = rows[0], rows[1:]
-    assert len(header) == 17, f"header is {len(header)} cols, expected 17"
+    assert len(header) == COLS, f"header is {len(header)} cols, expected {COLS}"
     assert len(data) == 45, f"{len(data)} data rows, expected 45"
     for i, r in enumerate(data, start=2):
-        assert len(r) == 17, f"row {i} has {len(r)} cols"
+        assert len(r) == COLS, f"row {i} has {len(r)} cols"
     return header, data
 
 def bands(data):
     from collections import Counter
-    return Counter(r[8] for r in data), Counter(r[9] for r in data)
+    return Counter(r[10] for r in data), Counter(r[11] for r in data)
 
 if __name__ == "__main__":
     header, data = load()
