@@ -392,3 +392,26 @@ Rules that follow from it:
   string as text, and `N()` of text is `0`, so every formula reads blank
 * after any formula write, read the **formatted values** back and confirm they
   are non-empty before believing the column works
+
+## 15. Contact rows must be written by row identity, never by hand-typed row number
+
+Two separate errors in one session, both from building a `range` map by hand:
+
+- A hand-written `{address: row}` dict was off by one. Seven office
+  switchboard numbers landed on the wrong properties: the Bradford Cavanaugh
+  number and email went onto **9908 Bessemer**, the McDowell switchboard onto
+  **3216 W 95th**, Progressive Urban onto **3749 E 69th**, Howard Hanna onto
+  **11709 Lenacrave**, and one number landed on **4403 Fenwick**, the single
+  "call today" row on the whole sheet. The sheet looked correct at a glance
+  because every cell was populated.
+- `4403 Fenwick Ave` was overwritten with blanks by the same sweep, because
+  the sweep JSON keyed it differently and the writer treated a miss as empty.
+
+The rule: **read the address column, then write against that read.** Build the
+values arrays by iterating the live address order, and re-read both the address
+column and the contact columns together to verify the pairing. A populated cell
+is not a correct cell. Never treat a lookup miss as an empty string - a miss is
+a bug to raise, not a value to write.
+
+Corollary for partial data: a phone number that is not fully captured
+("216-536-85xx") is worse than no number, because it looks dialable. Blank it.
