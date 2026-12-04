@@ -1,0 +1,70 @@
+"""The sweep validator, tested against the real 2026-12-04 Cleveland run."""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from atl_deals import sweep  # noqa: E402
+
+SWEEPS = sorted((ROOT / "out").glob("cleveland_sweep_*.csv"))
+
+
+class RealSweepTests(unittest.TestCase):
+    def test_at_least_one_sweep_exists(self):
+        self.assertTrue(SWEEPS, "no sweep file found in out/")
+
+    def test_every_published_sweep_is_clean(self):
+        for path in SWEEPS:
+            rows = sweep.load(path)
+            errs = sweep.validate(rows)
+            self.assertEqual(errs, [], f"{path.name}: {errs}")
+
+    def test_no_lead_is_silently_dropped(self):
+        """Every row must carry a verdict and a reason."""
+        for path in SWEEPS:
+            for r in sweep.load(path):
+                self.assertIn(r["verdict"], sweep.VERDICTS)
+                self.assertTrue(r["reason"].strip())
+
+
+class ValidatorRuleTests(unittest.TestCase):
+    def _row(self, **kw):
+        base = dict(id="X-1", address="1 A St", zip="44102", price="100000",
+                    status_verified="Active", assignment_screen="clean",
+                    verdict="REVIEW", reason="ok")
+        base.update(kw)
+        return base
+
+    def test_blocked_listing_cannot_be_review(self):
+        errs = sweep.validate([self._row(assignment_screen="BLOCKED", verdict="REVIEW")])
+        self.assertTrue(any("assignment-blocked" in e for e in errs))
+
+    def test_sold_listing_cannot_be_review(self):
+        errs = sweep.validate([self._row(status_verified="SOLD", verdict="REVIEW")])
+        self.assertTrue(any("SOLD" in e for e in errs))
+
+    def test_pass_requires_active_clean_and_priced_rehab(self):
+        errs = sweep.validate([self._row(verdict="PASS")])
+        self.assertTrue(any("priced rehab" in e for e in errs))
+
+    def test_duplicate_address_is_caught(self):
+        a = self._row(id="X-1")
+        b = self._row(id="X-2")
+        errs = sweep.validate([a, b])
+        self.assertTrue(any("duplicate addresses" in e for e in errs))
+
+    def test_missing_reason_is_caught(self):
+        errs = sweep.validate([self._row(reason="")])
+        self.assertTrue(any("no verdict reason" in e for e in errs))
+
+    def test_empty_sweep_is_caught(self):
+        self.assertEqual(sweep.validate([]), ["sweep is empty"])
+
+
+if __name__ == "__main__":
+    unittest.main()

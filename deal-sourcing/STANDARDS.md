@@ -331,3 +331,24 @@ them out *before* spending time on ARV.
 Two of five lead-list entries were already pending when checked. A spreadsheets
 of leads decays fast; a 136-DOM listing has had 136 days of other buyers.
 **Verify status before underwriting, not after.**
+
+### Sweep validation
+
+`atl_deals/sweep.py` now validates every published lead file. The rules are the
+acceptance criteria in code:
+
+* every property carries a verdict and a written reason
+* an assignment-blocked property can never survive as REVIEW or PASS
+* a sold / closed / off-market property can never survive
+* `PASS` requires live status, a clean assignment screen, **and a priced rehab**
+* duplicate ids or addresses fail the file
+* column-count mismatch fails the file (this caught a real shifted-column bug)
+
+Run: `python3 -m unittest discover tests`
+
+### The 65% open is not universal
+
+Two listings found this run explicitly reject lowball offers ("No low ball
+offers", MLS 5209318). The 65% open assumes a seller who will negotiate. Screen
+for offer-strategy language at the same time as assignment language: a seller who
+bans wholesalers usually bans lowballs too.
