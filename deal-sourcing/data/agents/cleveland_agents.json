@@ -12,10 +12,11 @@
  "8100 Simon Ave": {
   "agent": "Keyano Burgess",
   "brokerage": "Lokal Real Estate, LLC",
-  "phone": "216-999-3997",
-  "email": "",
+  "phone": "216-387-7220",
+  "email": "keyano@lokalrealestate.com",
   "mls": "5221402",
-  "conf": "agent_named"
+  "conf": "confirmed",
+  "note": " | Direct 216-387-7220, keyano@lokalrealestate.com (brokerage also 216-252-6580, marketing@lokalrealestate.com)"
  },
  "3641 E 104th St": {
   "agent": "Roman B Tarnawsky",
@@ -55,11 +56,11 @@
  "3389 Martin Luther King Jr Dr": {
   "agent": "Sheritha Miller",
   "brokerage": "Howard Hanna",
-  "phone": "216-696-4800 (office)",
+  "phone": "216-402-6776",
   "email": "",
   "mls": "5132819",
-  "conf": "office_line",
-  "note": "price conflict across portals 47k/64,998/79,900 | Howard Hanna Cleveland City switchboard, ask for Sheritha Miller"
+  "conf": "agent_named",
+  "note": "price conflict across portals 47k/64,998/79,900 | Howard Hanna Cleveland City switchboard, ask for Sheritha Miller | CELL 216-402-6776; Solon office 440-248-3000. No business email published - call or use the Howard Hanna web form"
  },
  "3858 E 72nd St": {
   "agent": "Bradley Klimek",
@@ -144,11 +145,11 @@
  "3619 E 76th St": {
   "agent": "Violetta Varenkova",
   "brokerage": "IIP Management, LLC",
-  "phone": "440-261-4375 (office)",
-  "email": "",
+  "phone": "216-503-6300",
+  "email": "realestate@iip-management.com",
   "mls": "5254352",
-  "conf": "office_line",
-  "note": "sole listing of IIP Mgmt. Same agent BOUGHT it for $62,500 and is now reselling at $69,000 - she is the operator, call direct | IIP Management. Violetta Varenkova is PRESIDENT of IIP - she bought this at 62,500 and is reselling at 69,000"
+  "conf": "confirmed",
+  "note": "sole listing of IIP Mgmt. Same agent BOUGHT it for $62,500 and is now reselling at $69,000 - she is the operator, call direct | IIP Management. Violetta Varenkova is PRESIDENT of IIP - she bought this at 62,500 and is reselling at 69,000 | IIP real-estate desk: 216-503-6300, realestate@iip-management.com (property-mgmt line is 440-261-4375)"
  },
  "3654 E 53rd St": {
   "agent": "Valerie Racut",
@@ -171,10 +172,10 @@
   "agent": "Aliyah Woods",
   "brokerage": "Keller Williams Greater Metropolitan",
   "phone": "216-839-5500",
-  "email": "",
+  "email": "klrw297@kw.com",
   "mls": "5241468",
-  "conf": "agent_named",
-  "note": "brokerage line only; office 216-839-5500"
+  "conf": "brokerage_email",
+  "note": "brokerage line only; office 216-839-5500 | Market-centre email klrw297@kw.com; ask for Aliyah Woods by name"
  },
  "3123 Mapledale Ave": {
   "agent": "Jennifer Dugan",
@@ -207,18 +208,19 @@
   "agent": "Dominique Hendricks",
   "brokerage": "Keller Williams Greater Metropolitan",
   "phone": "216-839-5500",
-  "email": "",
+  "email": "klrw297@kw.com",
   "mls": "",
-  "conf": "agent_named",
-  "note": "$79,900. Tenant-occupied through May 2027. A second Di Lusso listing asks $80,000"
+  "conf": "brokerage_email",
+  "note": "$79,900. Tenant-occupied through May 2027. A second Di Lusso listing asks $80,000 | Market-centre email klrw297@kw.com; ask for Dominique Hendricks by name"
  },
  "710 Linn Dr": {
   "agent": "Thomas Garuccio",
   "brokerage": "Real of Ohio",
   "phone": "440-754-7449",
-  "email": "",
+  "email": "Tom@GaruccioGroup.com",
   "mls": "",
-  "conf": "agent_named"
+  "conf": "confirmed",
+  "note": " | Tom@GaruccioGroup.com, 440-754-7449"
  },
  "4667 Avery Ave": {
   "agent": "Cliff Louis",
@@ -232,11 +234,11 @@
  "3659 E 104th St": {
   "agent": "David Leggett",
   "brokerage": "Source One Realty LLC",
-  "phone": "216-465-6162",
-  "email": "",
+  "phone": "216-242-1400",
+  "email": "david@sourceonerealty.com",
   "mls": "5255163",
   "conf": "confirmed",
-  "note": "broker-principal + property mgr, 10y experience. Price conflict 62,500 vs 74,990 across portals"
+  "note": "broker-principal + property mgr, 10y experience. Price conflict 62,500 vs 74,990 across portals | Broker/owner of Source One Realty. Direct 216-242-1400, david@sourceonerealty.com"
  },
  "7428 Ottawa Rd": {
   "agent": "Augusto Ramirez / Yarden Portnoy",
@@ -286,11 +288,11 @@
  "7213 Park Ave": {
   "agent": "Gina Eaton",
   "brokerage": "Howard Hanna",
-  "phone": "216-696-4800 (office)",
+  "phone": "216-751-8550",
   "email": "",
   "mls": "",
-  "conf": "office_line",
-  "note": "90,000 AS-IS. Owner of record is SECRETARY OF HUD - HUD disposition | Howard Hanna Cleveland City switchboard, ask for Gina Eaton"
+  "conf": "agent_named",
+  "note": "90,000 AS-IS. Owner of record is SECRETARY OF HUD - HUD disposition | Howard Hanna Cleveland City switchboard, ask for Gina Eaton | Shaker Heights office 216-751-8550. No business email published"
  },
  "12727 Benwood Ave": {
   "agent": "",
@@ -304,20 +306,20 @@
  "11709 Lenacrave Ave": {
   "agent": "Ryan Sackman",
   "brokerage": "Keller Williams Greater Cleveland Northeast",
-  "phone": "440-255-5500 (office)",
+  "phone": "440-255-5500",
   "email": "",
   "mls": "",
-  "conf": "brokerage_only",
-  "note": "95,000 live; a separate EXP listing at 65,000 is PENDING. Same property, two listings | KW Greater Cleveland Northeast switchboard in Mentor"
+  "conf": "agent_named",
+  "note": "95,000 live; a separate EXP listing at 65,000 is PENDING. Same property, two listings | KW Greater Cleveland Northeast switchboard in Mentor | KW GCNE market centre 440-255-5500, Mentor. No email published"
  },
  "3749 E 69th St": {
   "agent": "",
   "brokerage": "McDowell Homes Real Estate Services",
-  "phone": "440-205-2000 (office)",
-  "email": "",
+  "phone": "440-205-2000",
+  "email": "info@mcdhomes.com",
   "mls": "5254680",
-  "conf": "office_line",
-  "note": "ADDRESS SUSPECT: REMAX lists 3709 E 69th at 99,900/2,490sqft matching our row exactly. Verify street number | McDowell switchboard"
+  "conf": "brokerage_email",
+  "note": "ADDRESS SUSPECT: REMAX lists 3709 E 69th at 99,900/2,490sqft matching our row exactly. Verify street number | McDowell switchboard | McDowell office 440-205-2000, info@mcdhomes.com. REMAX shows 3709 E 69th at 99,900 - CONFIRM the street number before offering"
  },
  "3216 W 95th St": {
   "agent": "Torry McJunkins",
@@ -340,11 +342,11 @@
  "3357 W 91st St": {
   "agent": "David Leggett",
   "brokerage": "Source One Realty LLC",
-  "phone": "216-465-6162",
-  "email": "",
+  "phone": "216-242-1400",
+  "email": "david@sourceonerealty.com",
   "mls": "5261518",
   "conf": "confirmed",
-  "note": "89,990 (was 92,990). Tenant in place $1,150/mo, newer roof/siding/windows/furnace"
+  "note": "89,990 (was 92,990). Tenant in place $1,150/mo, newer roof/siding/windows/furnace | Same agent as 3659 E 104th - one relationship, two deals. 216-242-1400, david@sourceonerealty.com"
  },
  "3237 W 30th St": {
   "agent": "Ebony B Davis",
@@ -385,11 +387,11 @@
  "3408 Paris Ave": {
   "agent": "Steve Baird",
   "brokerage": "Berkshire Hathaway HomeServices Professional Realty",
-  "phone": "440-299-7626",
-  "email": "",
+  "phone": "440-796-2593",
+  "email": "steve.baird7@gmail.com",
   "mls": "",
   "conf": "confirmed",
-  "note": "115,000 estate sale. 2nd floor unit rented $1,140/mo, 1st floor needs rehab"
+  "note": "115,000 estate sale. 2nd floor unit rented $1,140/mo, 1st floor needs rehab | Cell 440-796-2593, direct 440-255-1111, steve.baird7@gmail.com. Baird-Baur Team"
  },
  "10209 Elwell Ave": {
   "agent": "Mason Ferrer",
