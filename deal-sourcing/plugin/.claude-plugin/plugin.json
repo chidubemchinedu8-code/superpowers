@@ -1,0 +1,9 @@
+{
+  "name": "atl-deal-sourcing",
+  "description": "Atlanta on-market wholesale deal sourcing: distress scoring, ARV from sold comps, IBUYHOMES buy box, MAO underwriting, and a ranked Google Sheet pipeline",
+  "version": "1.0.0",
+  "author": {
+    "name": "Deal Sourcing Engine"
+  },
+  "keywords": ["real-estate", "wholesale", "underwriting", "arv", "mls", "reso"]
+}
