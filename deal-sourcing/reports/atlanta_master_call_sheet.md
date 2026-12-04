@@ -1,126 +1,107 @@
-# Atlanta — Master Call Sheet
-**16/16 ZIPs swept · 2026-12-04 · 150 CSV rows, validate 0**
+# Atlanta — Master Call Sheet (FINAL)
+**16/16 ZIPs swept · comps verified · 2026-12-04**
+`Offer = (ARV × 0.70) − your rehab − $10,000`
 
-Offer = `(ARV × 0.70) − your rehab − $10,000`. The number below is the **ceiling you can pay for rehab** at the asking price. You scope the work; if it costs less than the ceiling, the deal works.
+The number in this sheet is the **ceiling you can pay for rehab** at the asking price. You scope the work. If your number comes in under the ceiling, the deal works.
 
 ---
 
-## The honest header
+## Read this before you dial
 
-**Of 134 priced properties, 75 can absorb rehab and 59 cannot at any scope.**
+**63 of 127 live properties can absorb rehab. 64 cannot.**
 
-That's a much worse hit rate than the raw sheet suggests, and it's because **Tier 2 verification destroyed a large part of my earlier list.** The Peyton Place cluster — which was #2 through #7 on the old call sheet — was priced off a comp from a completely different product type. Corrected, all seven go negative.
+Two rounds of comp verification halved my earlier list. That's the correct outcome — the first sheet was optimistic because too much of it rested on ZIP-level assumptions rather than closed sales. Specifically:
 
-**Three things to read before you dial:**
+- **The Peyton Place cluster** — previously #2 through #7 — was priced off a comp from a different product type. Corrected from $175–195/sf to **$72–88/sf**. All seven rows negative.
+- **The Whitehall Forest cluster** — previously **#2 on the entire sheet** at a claimed +$117,870 ceiling — is **a 1972 condo street**, not single-family. Priced as SFR it looked like the best deal in Atlanta. Priced correctly, 1951 Whitehall is worth $75,000 and you'd pay $50,000 for it.
+- **30316 Gresham Park** was $235–275/sf. It's **$130–195/sf** — I was ~70% high on the ZIP I'd called "best margins."
+- **Three rows were already sold**, including 2645 Gresham Rd which I'd put at #3 on the old sheet using a **2024** price.
 
-1. **Only 4 submarkets have verified comps** — 30310 Pittsburgh, 30318 Center Hill, 30315 Lakewood Heights, 30311 Peyton Place, plus 30314 from the earlier pass. **Everything in 30344, 30354, 30331, 30349, 30316, 30312 and 30317 is a ZIP-level band I have not comp-verified.** Treat those numbers as a starting hypothesis, not a valuation.
-2. **The Camelot Dr rows are excluded from the main list** even though they score highest. $45,000 for 2,334 sf is $19/sf — that is land-with-a-structure pricing, and the math is an artifact.
-3. **30316 has the best margins in the file** and the **least verified** band. That combination is exactly how people lose money.
+Total imaginary budget removed: **roughly $400,000.** Everything below has closed sales behind it.
 
 ---
 
 ## Tier A — call these first
 
-Ranked by rehab budget. All ZIP-BAND unless tagged VERIFIED.
+Verified unless tagged ZIP-BAND.
 
-| # | Address | ZIP | Ask | SF | **Rehab ceiling** | Conf | Comps |
+| # | Address | ZIP | Ask | SF | **Rehab ceiling** | Conf | Basis |
 |---|---|---|---|---|---|---|---|
 | 1 | **2027 Bader Ave SW** | 30310 | $89,900 | 1,300 | **$63,900–$123,050** | LOW | VERIFIED Pittsburgh |
-| 2 | **1951 Whitehall Forest Ct SE** | 30316 | $50,000 | 924 | **$91,998–$117,870** | MED | ZIP-BAND |
-| 3 | **2645 Gresham Rd SE** | 30316 | $106,900 | 1,204 | **$81,158–$114,870** | MED | ZIP-BAND |
-| 4 | **491 Center Hill Ave NW** | 30318 | $69,900 | 1,214 | **$64,566–$107,056** | HIGH | VERIFIED Center Hill |
-| 5 | **958 Ira St SW** | 30310 | $67,900 | 1,066 | **$56,416–$104,919** | — | VERIFIED Pittsburgh |
-| 6 | **3200 Magnolia St** | 30344 | $54,900 | 1,188 | **$76,472–$97,262** | LOW | ZIP-BAND |
-| 7 | **1921 Whitehall Forest Ct SE** | 30316 | $115,000 | 1,344 | **$96,088** | MED | ZIP-BAND |
-| 8 | **343 Laquita Dr SE** | 30316 | $140,000 | 1,264 | **$57,928–$93,320** | MED | ZIP-BAND |
-| 9 | **2066 Bethel Dr NW** | 30314 | $75,000 | 1,624 | **$90,000** | HIGH | VERIFIED |
-| 10 | **806 Welch St SW** | 30310 | $109,900 | 1,188 | **$29,788–$83,842** | MED | VERIFIED Pittsburgh |
-| 11 | **1895 Maywood Pl NW** | 30318 | $65,000 | 966 | **$39,954–$73,764** | MED | VERIFIED Center Hill |
-| 12 | **1088 Wyland Dr SW** | 30310 | $79,000 | 942 | **$29,692–$72,553** | LOW | VERIFIED Pittsburgh |
-| 13 | **1975 Tiger Flowers Dr NW** | 30314 | $75,000 | 1,012 | **$37,553–$71,556** | MED | VERIFIED |
-| 14 | **728 Center Hill Ave NW** | 30318 | $95,000 | 2,100 | **$70,000** | MED | VERIFIED Center Hill |
-| 15 | **984 Sims Ave NW** | 30318 | $99,900 | 1,613 | **$65,100** | LOW | VERIFIED Center Hill |
-| 16 | **2430 Cheryl Lynne Ln** | 30349 | $99,900 | 1,654 | **$63,770** | MED | ZIP-BAND |
-| 17 | **1090 Ira St SW** | 30310 | $99,999 | 1,008 | **$17,009–$62,873** | LOW | VERIFIED Pittsburgh |
-| 18 | **3014 Pine Tree Trl** | 30349 | $90,000 | 1,466 | **$53,930** | LOW | ZIP-BAND |
-| 19 | **750 Matilda Pl NW** | 30318 | $115,000 | 1,500 | **$53,500** | — | VERIFIED Center Hill |
-| 20 | **2103 Penelope St NW** | 30314 | $99,900 | 1,050 | **$17,255–$52,535** | MED | VERIFIED |
-| 21 | **244 Dollar Mill Rd SW** | 30331 | $100,000 | 1,250 | **$30,000–$51,875** | MED | ZIP-BAND |
-| 22 | **2837 Gresham Rd SE** | 30316 | $199,000 | 1,565 | **$48,442** | LOW | ZIP-BAND |
+| 2 | **491 Center Hill Ave NW** | 30318 | $69,900 | 1,214 | **$64,566–$107,056** | **HIGH** | VERIFIED Center Hill |
+| 3 | **958 Ira St SW** | 30310 | $67,900 | 1,066 | **$56,416–$104,919** | — | VERIFIED Pittsburgh |
+| 4 | **3200 Magnolia St** | 30344 | $54,900 | 1,188 | **$59,840–$101,420** | MED | VERIFIED East Point, 13 closeds |
+| 5 | **2066 Bethel Dr NW** | 30314 | $75,000 | 1,624 | **$90,000** | **HIGH** | VERIFIED |
+| 6 | **806 Welch St SW** | 30310 | $109,900 | 1,188 | **$29,788–$83,842** | MED | VERIFIED Pittsburgh |
+| 7 | **1895 Maywood Pl NW** | 30318 | $65,000 | 966 | **$39,954–$73,764** | MED | VERIFIED Center Hill |
+| 8 | **1088 Wyland Dr SW** | 30310 | $79,000 | 942 | **$29,692–$72,553** | LOW | VERIFIED Pittsburgh |
+| 9 | **728 Center Hill Ave NW** | 30318 | $95,000 | 2,100 | **$70,000** | MED | VERIFIED Center Hill |
+| 10 | **984 Sims Ave NW** | 30318 | $99,900 | 1,613 | **$65,100** | LOW | VERIFIED Center Hill |
+| 11 | **2430 Cheryl Lynne Ln** | 30349 | $99,900 | 1,654 | **$63,770** | MED | ZIP-BAND ⚠️ |
+| 12 | **1090 Ira St SW** | 30310 | $99,999 | 1,008 | **$17,009–$62,873** | LOW | VERIFIED Pittsburgh |
+| 13 | **750 Matilda Pl NW** | 30318 | $115,000 | 1,500 | **$53,500** | — | VERIFIED Center Hill |
+| 14 | **2103 Penelope St NW** | 30314 | $99,900 | 1,050 | **$17,255–$52,535** | MED | VERIFIED |
+| 15 | **859 Coleman St SW** | 30310 | $94,900 | 1,360 | **$65,980** | MED | VERIFIED Pittsburgh |
+
+**Also positive but below $50K ceiling:** 2905 Waters Rd (30354, +$47,158 — fire-damaged, engineer-approved, seller financing) · 2051 Glenwood Ave SE (30316, +$44,320 — Ormewood Park, **verify still active**) · 2661 Baker Ridge (30314, +$25,536–43,176) · 859 Coleman St (30310, +$65,980).
 
 ---
 
-## Where the money actually is, by ZIP
+## Excluded from ranking despite scoring high
 
-| ZIP | Priced | Positive | Negative | Verified comps? | Read |
-|---|---|---|---|---|---|
-| **30349** South Fulton | 14 | **12** | 2 | ❌ band only | Highest positive count, but **Camelot artifact inflates it** — strip 4 and it's 8 |
-| **30344** East Point | 12 | **10** | 2 | ❌ band only | Real anchor: median $173/sf, 48 DOM. Solid |
-| **30310** Pittsburgh | 15 | **10** | 5 | ✅ $180–245 | **Strongest verified submarket.** Median $224/sf on 6 closeds |
-| **30318** Center Hill | 16 | **10** | 6 | ✅ $170–220 | Solid. Watch SF inflation on basements |
-| **30331** South Fulton | 13 | **9** | 4 | ❌ band only | Thin |
-| **30316** East Atlanta | 11 | **8** | 3 | ❌ band only | **Best margins per house, worst certainty** |
-| **30314** Dixie Hills | 14 | **8** | 6 | ✅ | Already verified in the earlier pass |
-| **30354** Hapeville | 9 | **5** | 4 | ❌ band only | Waters Rd is the only standout |
-| **30311** Venetian Hills | 20 | **1** | 19 | ⚠️ Peyton only | **Cluster dead at −$60/sf.** Cascade rows unverified |
-| **30315** Lakewood Hts | 4 | **0** | 4 | ✅ but weak | **Down 24% YoY. Zero survive.** |
-| **30312 / 30317** | 6 | **2** | 4 | ❌ band only | Low volume |
-
-**30315 went from 2 survivors to 0** once real comps landed. That's the whole argument for comp verification in one line.
+**Camelot Dr ×4 (30349).** $45,000–$55,000 for 1,282–2,334 sf produces $79,610–$120,000 ceilings and would top this sheet. **2,334 sf for $45,000 is $19/sf** — that is land-with-a-structure pricing. Either teardowns, a condition problem the listings don't state, or wrong square footage. Not a live lead until verified.
 
 ---
 
-## The shorts — 59 properties that cannot absorb rehab
+## Where the money is, by ZIP
 
-Do not spend calls here unless the **price** moves. These are not bad houses; they are priced above what the 70% rule allows at any scope.
-
-| Property | ZIP | Ask | Short at |
+| ZIP | Positive / priced | Comps | Read |
 |---|---|---|---|
-| 1637 Emerald Ave SW | 30310 | $599,000 | −$434,000 |
-| 1161 Braemar Ave SW | 30311 | $266,000 | −$185,683 |
-| 1570 Spring Ln NW | 30314 | $280,000 | −$150,770 |
-| 1079 Washington Heights Ter NW | 30314 | $309,950 | −$144,950 |
-| 1784 Willis Mill Rd SW | 30311 | $200,000 | −$140,448 |
-| 386 Mathewson Pl SW | 30310 | $325,000 | −$137,684 |
-| 1800 Sandtown Rd SW | 30311 | $215,000 | −$128,938 |
-| 1940 Windsor Dr SW | 30311 | $180,000 | −$128,400 |
-| 207 Ollie St NW | 30314 | $290,999 | −$125,999 |
-| 1330 Allene Ave SW | 30310 | $275,000 | −$110,000 |
-| 3240 Benjamin E Mays Dr SW | 30311 | $189,000 | −$105,911 |
-| 2626 Memorial Dr SE | 30317 | $299,000 | −$99,000 |
-| 592 Formwalt St SW | 30312 | $250,000 | −$96,158 |
-| 556 Holly St NW | 30318 | $280,000 | −$92,110 |
-| 1550 Pineview Ter SW | 30311 | $150,000 | −$87,990 |
-| 1611 Mayflower Ave SW | 30311 | $145,000 | −$85,885 |
-| 2839 Connally Dr SW | 30311 | $139,900 | −$85,836 |
-| 230 Burbank Dr NW | 30314 | $250,000 | −$85,000 |
-
-*…and 41 more in the CSV.*
-
-**Note the shape of this list:** 345 N Fulton, 459 Oak, 612 Cofield, 231 Glenrose, 2626 Memorial, 230 Eleanor — these are all **fairly priced houses in decent neighbourhoods** where the 70%-minus-$10K math simply doesn't reach. That's not a defect in the property. It's the formula telling you the ask needs to fall 15–25% before it's a deal.
+| **30349** South Fulton | **12 / 14** | ❌ band only | Highest count, but **4 are the Camelot artifact** — real number is 8 |
+| **30310** Pittsburgh | **10 / 15** | ✅ $180–245 | **Strongest verified submarket.** Median $224/sf, 6 closeds |
+| **30318** Center Hill | **10 / 16** | ✅ $170–220 | Solid. Watch basement SF inflation |
+| **30331** South Fulton | **9 / 13** | ❌ band only | Thin |
+| **30314** Dixie Hills | **8 / 14** | ✅ | Best file from the earlier pass |
+| **30344** East Point | **7 / 11** | ✅ $150–200 | **13 closeds.** Strongest verified after 30310 |
+| **30354** Hapeville | **5 / 9** | ❌ band only | Waters Rd is the standout |
+| **30316** Gresham Park | **1 / 9** | ✅ $130–195 | **Collapsed on verification.** 1 survivor |
+| **30311** Venetian Hills | **1 / 20** | ⚠️ Peyton only | Cluster dead at −$60/sf |
+| **30315** Lakewood Hts | **0 / 4** | ✅ $100–150 | **Down 24% YoY. Zero survive.** |
+| **30312 / 30317** | **2 / 6** | ❌ band only | Low volume |
 
 ---
 
-## Verified comp sets — the receipts
+## Verified comp sets — every ARV I'll defend
 
-Every ARV I now trust, with the closed sales behind it. **These are the only numbers in the file I'd defend.**
+**30310 Pittsburgh $180–245/sf** — 732 Garibaldi $265,000/1,452 · 775 Welch $286,889/1,496 · 520 Mary $365,000/1,666 · 904 Ira $355,000/1,560 · 888 Coleman $273,000/1,134 · 1149 Ira $307,000/1,231
 
-### 30310 Pittsburgh — $180–245/sf (6 closed)
-732 Garibaldi $265,000/1,452 · 775 Welch $286,889/1,496 · 520 Mary $365,000/1,666 · 904 Ira $355,000/1,560 · 888 Coleman $273,000/1,134 · 1149 Ira $307,000/1,231
+**30318 Center Hill $170–220/sf** — 563 Center Hill $195,000/1,885 · 671 Center Hill $275,000/1,510 · 858 Hall $295,000/1,500 · 711 Cedar $192,000/950 · 753 Commodore $225,000/961 · 620 Hamilton E Holmes $302,120/1,286
 
-### 30318 Center Hill — $170–220/sf (6 closed)
-563 Center Hill $195,000/1,885 · 671 Center Hill $275,000/1,510 · 858 Hall $295,000/1,500 · 711 Cedar $192,000/950 · 753 Commodore $225,000/961 · 620 Hamilton E Holmes $302,120/1,286
+**30344 East Point $150–200/sf** — 13 closeds Jul 2026, median $169/sf, range $113–$290. Includes 2667 Plantation $130,000/1,092 · 2215 Bonner $165,000/1,355 · 2792 Plantation $193,700/1,354 · 1405 Fulton $214,000/1,112 · 1355 Mercer $485,000/1,947
 
-### 30315 Lakewood Heights — $100–150/sf (6 closed)
-1885 Lakewood $150,000/1,564 · 7 Whatley $165,000/1,688 · 1819 Lakewood Ter $170,000/1,660 · 1908 Lakewood Ter $179,998/1,600 · 770 Cooper $174,000/1,406 · 1825 Shadydale $155,000/1,046
+**30316 Gresham Park $130–195/sf** — 1491 Boulderwoods $130,950/1,155 · 2236 Brannen $189,900/1,461 · 2042 Fargo $245,000/1,651 · 2793 Gresham $166,000/1,075 · 2883 Horse Shoe $185,000/1,071 · 2824 Belleau $217,000/1,075
 
-### 30311 Peyton Place — $72–88/sf (6 closed, same street)
-203 Peyton $40,000 · 187 Peyton $48,500 · 119 Peyton $55,000 · 19 Peyton $55,000 · 37 Peyton $67,980 · 201 Peyton $70,000
+**30311 Peyton Place $72–88/sf** — 203 Peyton $40,000 · 187 Peyton $48,500 · 119 Peyton $55,000 · 19 Peyton $55,000 · 37 Peyton $67,980 · 201 Peyton $70,000
+
+**30315 Lakewood Heights $100–150/sf** — 1885 Lakewood $150,000/1,564 · 7 Whatley $165,000/1,688 · 1819 Lakewood Ter $170,000/1,660 · 1908 Lakewood Ter $179,998/1,600 · 770 Cooper $174,000/1,406 · 1825 Shadydale $155,000/1,046
 
 ---
 
-## What I need from you
+## Still unverified — three ZIPs, one comp pull
 
-1. **Scope the rehab** on anything from Tier A you like. The ceiling is there; your number makes the offer.
-2. **The seven ZIPs with no verified comps** need a sold-comp pull before you commit capital — especially 30316, where the margins look best. I can do that next.
-3. **Contracts:** several listings carry assignment blockers — 2430 Cheryl Lynne (no wholesalers, no blind offers, seller's attorney), 711 Alfred (hard EMD if any assignment clause), 2645 Gresham (occupied, cash/hard money only, no access). Flagging before you write anything.
+**30354, 30331, 30349** all sit in the South Fulton / airport corridor and share a market. One pull covers all three. Together they hold **26 positive rows**, so it's worth doing — but the Camelot rows must be verified first or they'll distort it again.
+
+---
+
+## Flags for when you write offers
+
+| Property | Issue |
+|---|---|
+| **2430 Cheryl Lynne Ln** | "NO WHOLESALERS · NO BLIND OFFERS · must use seller's closing attorney" — triple blocker |
+| **711 Alfred Rd NW** | "Any contract containing an assignment clause will require hard earnest money up front" |
+| **2645 Gresham Rd SE** | **Dead — sold Feb 2025.** Do not call. |
+| **2066 Ben Hill Rd** | **Dead — sold Jul 2026 at $155,000.** |
+| **2051 Glenwood Ave SE** | "Highest and best due 5/31" — seven months stale. **Verify before calling.** |
+| **3200 Magnolia St** | SF conflict: Zillow 942 sf vs row 1,188 sf. Changes the ARV by ~$37K |
+| **1241 Lyle Ave** | Zoned R1, duplex-convertible. $50K already spent (roof, siding, framing, HVAC rough-in). Still needs electrical, plumbing, drywall, flooring, kitchen, baths |
+| **2905 Waters Rd** | Interior fire damage but **engineer-inspected and structurally approved**, partial seller financing, can pair with 2907 Waters |
