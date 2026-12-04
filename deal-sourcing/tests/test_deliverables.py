@@ -141,5 +141,56 @@ class TestBreakeven(unittest.TestCase):
         self.assertGreater(checked, 20)
 
 
+SEND_LIST = os.path.join(HERE, "reports", "send_list_2026-12-04.md")
+
+
+@unittest.skipUnless(os.path.exists(SEND_LIST), "send list not built")
+class TestSendList(unittest.TestCase):
+    def _ranked(self):
+        with open(SEND_LIST) as fh:
+            text = fh.read()
+        section = text.split("## Ranked by the bar")[1].split("## The four I would")[0]
+        out = []
+        for line in section.splitlines():
+            if not line.startswith("| ") or "---" in line or "Address | Ask" in line:
+                continue
+            out.append([c.strip().replace("**", "") for c in line.split("|")])
+        return out
+
+    def test_nothing_blocked_is_on_the_send_list(self):
+        # The whole point of the list: a banned-assignment property must never
+        # appear as something to send an offer to.
+        rows = _rows()
+        for cells in self._ranked():
+            addr = cells[2]
+            if addr in rows:
+                self.assertNotEqual(rows[addr]["assignment_screen"], "BLOCKED", addr)
+
+    def test_every_ranked_property_has_a_direct_email(self):
+        with open(AGENTS) as fh:
+            agents = json.load(fh)
+        for cells in self._ranked():
+            self.assertTrue(agents.get(cells[2], {}).get("email", ""), cells[2])
+
+    def test_asks_match_source(self):
+        rows = _rows()
+        for cells in self._ranked():
+            addr = cells[2]
+            if addr not in rows:
+                continue
+            ask = float(cells[3].replace("$", "").replace(",", ""))
+            self.assertAlmostEqual(ask, float(rows[addr]["price"]), delta=1, msg=addr)
+
+    def test_unverified_status_is_disclosed(self):
+        # 8100 Simon was UNVERIFIED; the list must say so rather than imply live.
+        with open(SEND_LIST) as fh:
+            text = fh.read()
+        rows = _rows()
+        for cells in self._ranked():
+            addr = cells[2]
+            if addr in rows and rows[addr]["status_verified"] == "UNVERIFIED":
+                self.assertIn("UNVERIFIED", " ".join(cells), f"{addr} hides its unverified status")
+
+
 if __name__ == "__main__":
     unittest.main()
