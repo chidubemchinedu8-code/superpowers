@@ -47,8 +47,8 @@ class TestRebuiltList(unittest.TestCase):
         # facts: 4 stale statuses (SOLD), 3 assignment blocks that had been
         # marked clean, and 7611 Marble once its remarks were re-read.
         rows = list(_rows().values())
-        self.assertEqual(len(rows), 87)
-        self.assertEqual(sum(1 for r in rows if r["verdict"] == "REVIEW"), 63)
+        self.assertEqual(len(rows), 97)
+        self.assertEqual(sum(1 for r in rows if r["verdict"] == "REVIEW"), 73)
         self.assertEqual(sum(1 for r in rows if r["verdict"] == "REJECT"), 24)
 
     def test_address_column_is_populated(self):
