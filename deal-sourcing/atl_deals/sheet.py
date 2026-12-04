@@ -1,0 +1,273 @@
+"""Sheet/CSV export.
+
+Produces a workbook description (tab -> header + rows) that the CLI writes as
+CSVs and the Google Sheets publisher pushes through the connector.
+
+Columns are chosen for how the work actually happens: address and contact on the
+left (you dial from there), money in the middle, audit trail on the right.
+"""
+
+from __future__ import annotations
+
+import csv
+import io
+from pathlib import Path
+
+from .core import Deal
+from .pipeline import RunResult
+
+DEAL_COLUMNS = [
+    "Rank",
+    "Status",
+    "Grade",
+    "Score",
+    "Address",
+    "City",
+    "ZIP",
+    "Type",
+    "Beds",
+    "Baths",
+    "Sqft",
+    "Year Built",
+    "List Price",
+    "Orig Price",
+    "Cut %",
+    "DOM",
+    "ARV",
+    "ARV $/sqft",
+    "Comps",
+    "ARV Confidence",
+    "Condition",
+    "Repairs Est",
+    "Max Offer (MAO)",
+    "Spread $",
+    "Spread %",
+    "Distress",
+    "Distress Band",
+    "Contact Name",
+    "Phone",
+    "Email",
+    "Consent",
+    "Contact Source",
+    "Listing URL",
+    "Source",
+    "Listing ID",
+    "Why Flagged",
+    "ARV Method",
+]
+
+# The Sheet is a working surface, not an archive: publishing 85 review rows and
+# 220 comps makes it unusable. These caps keep every tab scannable; the CSVs in
+# out/ keep the complete run.
+PUBLISH_REVIEW_LIMIT = 25
+PUBLISH_COMP_LIMIT = 80
+
+COMP_COLUMNS = [
+    "Subject Address",
+    "Subject Listing ID",
+    "Comp Address",
+    "Sold Price",
+    "Sold Date",
+    "Sqft",
+    "$/sqft",
+    "Beds",
+    "Baths",
+    "Distance mi",
+    "Source",
+]
+
+
+def _money(v) -> str:
+    if not isinstance(v, int):
+        return ""
+    return f"-${abs(v):,}" if v < 0 else f"${v:,}"
+
+
+def _num(v, digits: int = 0) -> str:
+    if v is None:
+        return ""
+    return f"{v:,.{digits}f}"
+
+
+def _deal_row(deal: Deal, rank: int) -> list[str]:
+    l = deal.listing
+    uw = deal.underwriting
+    c = deal.comps
+    check = l.flags.get("compliance")
+    contact = l.best_contact()
+    ppsf = ""
+    if c.arv and l.sqft:
+        ppsf = f"{c.arv / l.sqft:,.0f}"
+    return [
+        str(rank),
+        deal.status,
+        uw.grade if uw else "",
+        f"{deal.score:.1f}",
+        l.address,
+        l.city,
+        l.zip,
+        l.property_type,
+        _num(l.beds),
+        _num(l.baths, 1),
+        _num(l.sqft),
+        _num(l.year_built),
+        _money(l.list_price),
+        _money(l.original_price),
+        f"{l.price_cut_pct:.1%}" if l.has_price_cut else "",
+        _num(l.dom_calc),
+        _money(c.arv),
+        ppsf,
+        str(len(c.comps_used)),
+        c.confidence,
+        uw.condition if uw else "",
+        _money(uw.repairs) if uw else "",
+        _money(uw.max_offer) if uw else "",
+        _money(uw.spread) if uw else "",
+        f"{uw.spread_pct:.1%}" if uw else "",
+        str(deal.distress_score),
+        _band(deal.distress_score),
+        contact.name,
+        contact.phone,
+        contact.email,
+        check.consent if check else "",
+        check.channel if check else "",
+        f"https://www.google.com/search?q={l.address.replace(' ', '+')}+{l.city}+{l.zip}",
+        l.source,
+        l.source_id,
+        "; ".join(deal.reasons) if deal.reasons else "buy box met",
+        c.method,
+    ]
+
+
+def _band(score: int) -> str:
+    if score >= 60:
+        return "HOT"
+    if score >= 35:
+        return "WARM"
+    if score >= 15:
+        return "COOL"
+    return "COLD"
+
+
+def build_tabs(result: RunResult, cfg: dict) -> dict[str, list[list[str]]]:
+    passed = result.passed
+    review = result.review
+    rejected = result.failed
+
+    tabs: dict[str, list[list[str]]] = {}
+    # Deals is what you work. Review is what a human has to decide. Rejected
+    # keeps the audit trail so nothing disappears without a stated reason.
+    tabs["Deals"] = [DEAL_COLUMNS] + [
+        _deal_row(d, i + 1) for i, d in enumerate(passed)
+    ]
+    published_review = review[:PUBLISH_REVIEW_LIMIT]
+    tabs["Review"] = [DEAL_COLUMNS] + [
+        _deal_row(d, i + 1) for i, d in enumerate(published_review)
+    ]
+    tabs["Rejected"] = [DEAL_COLUMNS] + [
+        _deal_row(d, i + 1) for i, d in enumerate(rejected)
+    ]
+
+    comp_rows: list[list[str]] = [COMP_COLUMNS]
+    for deal in passed:
+        for comp, dist in deal.comps.comps_used:
+            comp_rows.append(
+                [
+                    deal.listing.address,
+                    deal.listing.source_id,
+                    comp.address,
+                    _money(comp.sold_price),
+                    comp.sold_date.isoformat() if comp.sold_date else "",
+                    _num(comp.sqft),
+                    f"{comp.ppsf:,.0f}" if comp.ppsf else "",
+                    _num(comp.beds),
+                    _num(comp.baths, 1),
+                    f"{dist:.2f}",
+                    comp.source_id,
+                ]
+            )
+    tabs["Comps"] = comp_rows[: PUBLISH_COMP_LIMIT + 1]
+
+    uw = cfg.get("underwriting", {})
+    tabs["Buy Box"] = [
+        ["Setting", "Value", "Note"],
+        ["Market", cfg.get("market", ""), "config file drives everything below"],
+        ["Min beds", str(cfg.get("min_beds", 3)), "2-bed overlay applies below"],
+        ["2-bed min ARV", _money(cfg.get("two_bed_min_arv")), ""],
+        ["2-bed min sqft", _num(cfg.get("two_bed_min_sqft")), ""],
+        ["2-bed comps within 1 mi", str(cfg.get("two_bed_min_comps_1mi")), ""],
+        ["Max sqft", _num(cfg.get("max_sqft")), ""],
+        ["Min ARV", _money(cfg.get("min_arv")), ""],
+        ["Max ARV", _money(cfg.get("max_arv")), ""],
+        ["Min year built", str(cfg.get("min_year_built")), "older = case-by-case review"],
+        ["Allowed types", ", ".join(cfg.get("allowed_types", [])), ""],
+        ["Banned types", ", ".join(cfg.get("banned_types", [])), "no exceptions"],
+        ["ARV factor", f"{uw.get('arv_factor', 0.7):.0%}", "of ARV"],
+        ["Wholesale fee", _money(uw.get("wholesale_fee")), "held out of MAO"],
+        ["Repair $/sqft", "", ""],
+    ] + [
+        [f"  {k}", f"${v}/sqft", ""] for k, v in (uw.get("repair_psf") or {}).items()
+    ] + [
+        ["Comps window", f"{cfg.get('comps', {}).get('months', 12)} months", ""],
+        ["Comps radius", f"{cfg.get('comps', {}).get('radius_miles', 1.5)} mi", ""],
+        ["Min comps", str(cfg.get("comps", {}).get("min_comps", 3)), ""],
+    ]
+
+    counts = result.counts()
+    tabs["Run Log"] = [
+        ["Run at", result.run_at.strftime("%Y-%m-%d %H:%M:%S")],
+        ["Config", result.config_path],
+        ["Listings evaluated", str(counts["listings"])],
+        ["Duplicates collapsed", str(counts.get("duplicates", 0))],
+        ["Sold comps in dataset", str(counts["comps"])],
+        ["Deals (pass)", str(counts["pass"])],
+        ["Review", str(counts["review"])],
+        ["Rejected", str(counts["fail"])],
+        ["Review rows published", f"{len(published_review)} of {len(review)} "
+                                  f"(full list in out/review.csv)"],
+        ["Comps tab", "comps behind the Deals tab only (all in out/comps.csv)"],
+        [""],
+        ["Method", "ARV = weighted median comp $/sqft × subject sqft"],
+        ["", "MAO = ARV factor × ARV − repairs − wholesale fee"],
+        ["", "Rank = spread% + distress + comp confidence"],
+        ["Disclaimer", "Estimates only. Verify every comp, repair, and contact before offering."],
+    ]
+    width = max(len(r) for r in tabs["Run Log"])
+    tabs["Run Log"] = [r + [""] * (width - len(r)) for r in tabs["Run Log"]]
+    return tabs
+
+
+def write_csvs(tabs: dict[str, list[list[str]]], out_dir: Path) -> list[Path]:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    written = []
+    for name, rows in tabs.items():
+        path = out_dir / f"{name.lower().replace(' ', '_')}.csv"
+        with path.open("w", newline="", encoding="utf-8") as fh:
+            csv.writer(fh).writerows(rows)
+        written.append(path)
+    return written
+
+
+def tabs_to_json(tabs: dict[str, list[list[str]]]) -> str:
+    import json
+
+    return json.dumps(tabs, indent=1)
+
+
+def print_summary(result: RunResult) -> str:
+    buf = io.StringIO()
+    counts = result.counts()
+    buf.write(
+        f"Evaluated {counts['listings']} listings against {counts['comps']} sold comps -> "
+        f"{counts['pass']} pass, {counts['review']} review, {counts['fail']} reject\n"
+    )
+    for i, deal in enumerate(result.passed[:15], 1):
+        l = deal.listing
+        uw = deal.underwriting
+        buf.write(
+            f"{i:>2}. {l.address:<32} {l.city:<12} {l.beds}bd/{l.sqft or '?':>5}sf  "
+            f"list ${l.list_price or 0:>9,}  ARV ${deal.arv or 0:>9,}  "
+            f"MAO ${uw.max_offer if uw else 0:>9,}  spread {uw.spread_pct if uw else 0:+.0%}  "
+            f"grade {uw.grade if uw else '-'}  distress {deal.distress_score}\n"
+        )
+    return buf.getvalue()

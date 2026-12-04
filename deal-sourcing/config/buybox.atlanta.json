@@ -1,0 +1,53 @@
+{
+  "market": "Atlanta, GA",
+  "min_beds": 3,
+  "two_bed_min_arv": 85000,
+  "two_bed_min_sqft": 900,
+  "two_bed_min_comps_1mi": 3,
+  "max_sqft": 4000,
+  "min_arv": 75000,
+  "max_arv": 500000,
+  "min_year_built": 1950,
+  "allowed_types": ["SFR", "CONDO", "TOWNHOUSE"],
+  "banned_types": ["MANUFACTURED", "MODULAR", "MOBILE"],
+  "complex_comps_types": ["CONDO", "TOWNHOUSE"],
+  "require_contact": true,
+  "comps": {
+    "months": 12,
+    "sqft_tolerance": 0.20,
+    "beds_tolerance": 1,
+    "radius_miles": 1.5,
+    "min_comps": 3,
+    "high_confidence_comps": 5
+  },
+  "underwriting": {
+    "arv_factor": 0.70,
+    "wholesale_fee": 10000,
+    "repair_psf": {
+      "light": 22,
+      "moderate": 35,
+      "heavy": 50
+    },
+    "min_spread_pct": 0.08
+  },
+  "keywords": {
+    "hot": [
+      "probate", "estate sale", "as-is", "as is", "investor special",
+      "cash only", "fixer", "needs tlc", "needs work", "handyman special",
+      "sold as is", "bring your contractor", "shell", "gutted", "fire damage",
+      "water damage", "foundation", "motivated", "must sell", "priced to sell",
+      "below market", "equity", "distressed", "vacant", "tenant occupied",
+      "no showings", "cash offer", "wholesale", "rehab"
+    ],
+    "warm": [
+      "back on market", "price reduced", "new price", "reduced",
+      "relocating", "relocation", "short sale", "pre-foreclosure",
+      "auction", "occupied", "tenant", "dated", "original condition",
+      "opportunity", "sweat equity", "add value"
+    ],
+    "negative": [
+      "new construction", "brand new", "fully renovated", "turnkey",
+      "like new", "model home", "builder", "luxury"
+    ]
+  }
+}
