@@ -290,3 +290,44 @@ coverage, disqualification and dossier format.
 It computes MAO from ARV and stops. That is exactly how Cleveland, Atlanta and
 the original Hudson contract died — the seller's number was fine and no buyer
 existed at the price. §8 Gate 2 now runs on every candidate.
+
+---
+
+## 12. Live sourcing is possible — and what it found
+
+Public MLS syndication is reachable by search. Agent names, emails, phones, DOM,
+price history and current status are all obtainable without an MLS license.
+
+**Method that works:** search syndication pages (oldcolony, homes.com,
+coldwellbanker, remax, movoto, lepirealestate, danberry, estately, trulia) by
+address + MLS number. Movoto and Coldwell Banker expose agent email in plain
+text.
+
+**Method that does not:** fetching a guessed Redfin/Zillow URL. Redfin redirected
+a guessed property URL to an unrelated property in another state. A fetched page
+can therefore be plausible and wrong — never trust a direct-fetch result without
+cross-checking the address.
+
+### Hard rule added: assignment blockers
+
+Screening found, live, on Cleveland MLS 5224461 (1929 W 57th St):
+
+> "Direct buyers only. No assignments. No wholesale contracts. ... Earnest money
+> due within 24 hours."
+
+The operator's directive had no screen for this. A deal can pass every
+underwriting test and still be impossible to wholesale.
+
+`atl_deals/remarks.py` now hard-fails on assignment-prohibiting language, and
+flags companion terms ("EMD within 24 hours", "POF required", "cash or hard
+money") as leverage warnings. The real remark is a test fixture.
+
+**Consequence for deal selection:** listings that say "no assignments" are not
+wholesale candidates at any price, unless you intend to double-close. Filter
+them out *before* spending time on ARV.
+
+### Staleness
+
+Two of five lead-list entries were already pending when checked. A spreadsheets
+of leads decays fast; a 136-DOM listing has had 136 days of other buyers.
+**Verify status before underwriting, not after.**
