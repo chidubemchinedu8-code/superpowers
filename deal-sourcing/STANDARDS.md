@@ -352,3 +352,43 @@ Two listings found this run explicitly reject lowball offers ("No low ball
 offers", MLS 5209318). The 65% open assumes a seller who will negotiate. Screen
 for offer-strategy language at the same time as assignment language: a seller who
 bans wholesalers usually bans lowballs too.
+
+## 13. Contactability is a gate, not a footnote
+
+A verdict of REVIEW answers *"is this worth time?"*. It does not answer
+*"can this be worked today?"*. On the Cleveland sweep those diverged sharply:
+53 REVIEW, but only **2 of 53 carried an agent email or phone**, and one of
+those was a rejected listing. One property was actionable.
+
+Every published list therefore carries a next-step tier beside the verdict:
+
+| Tier | Meaning |
+|---|---|
+| `Work now` | live, assignment-clean, priced, **and** contactable |
+| `Call first` | good property, missing a contact or a status confirmation |
+| `Hold` | self-disqualifying on recorded facts (see below) |
+| `X` | dropped at screen |
+
+`Hold` is assigned only from recorded facts, never inferred: already-renovated
+("modern updates", "refreshed"), short sale, no showings until an offer is
+accepted, no price captured, or an entry price above ~$70/sqft where the rehab
+spread cannot survive. Each `Hold` names its reason in the same row.
+
+**The lesson the two lost deals already taught:** a list with no contactable
+agent is not a lead list, it is a research queue. Surface the tier at the same
+size as the verdict so the operator sees how much of the list is actually
+workable before planning a calling session.
+
+## 14. Never write a self-referencing formula to "coerce" a column
+
+Writing `=N(D4)` into `D4` is circular, not coercion. It renders `#REF!` and
+silently destroys every dependent formula downstream. It also overwrote the
+only copy of the Ask prices in the published sheet.
+
+Rules that follow from it:
+
+* convert types in code before writing, never in-place with a formula
+* write numbers with `USER_ENTERED`, not `RAW` — a RAW write stores the digit
+  string as text, and `N()` of text is `0`, so every formula reads blank
+* after any formula write, read the **formatted values** back and confirm they
+  are non-empty before believing the column works
