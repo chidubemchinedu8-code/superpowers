@@ -277,3 +277,73 @@ def print_summary(result: RunResult) -> str:
             f"grade {uw.grade if uw else '-'}  distress {deal.distress_score}\n"
         )
     return buf.getvalue()
+
+
+def render_dossier(d: dict) -> str:
+    """Render the operator's exact acquisition dossier card.
+
+    Field names map to their directive:
+      address, list_price, dom, price_cuts, beds, baths, sqft, year_built,
+      triggers, condition_note, arv_low, arv_high, comp_count, arv_psf,
+      comp1, comp2, rehab_class, rehab_total, rehab_psf, mao, anchor,
+      agent, brokerage, phone, email, url, leverage, buyer_spread
+    """
+    def m(v):
+        return f"${v:,.0f}" if isinstance(v, (int, float)) and v else "—"
+
+    def c(k):
+        v = d.get(k)
+        return f"{v:,}" if isinstance(v, (int, float)) and v else "—"
+
+    low, high = d.get("arv_low"), d.get("arv_high")
+    arv_txt = (
+        f"{m(low)}\u2013{m(high)}" if low and high and low != high else m(low)
+    )
+    cuts = d.get("price_cuts")
+    cut_txt = f"Yes \u2014 {m(cuts)}" if cuts else "No / not stated"
+
+    lines = [
+        f"### \U0001F4CD {d.get('address','')}",
+        f"* **List Price:** {m(d.get('list_price'))} | "
+        f"**DOM:** {d.get('dom','—')} | **Price Reductions:** {cut_txt}",
+        f"* **Property Details:** {d.get('beds','—')} Beds | {d.get('baths','—')} Baths "
+        f"| {c(d.get('sqft'))} SqFt | Year Built: {d.get('year_built','—')}",
+        f"* **Distress Triggers:** {', '.join(d.get('triggers') or []) or '—'}",
+        f"* **Condition:** {d.get('condition_note','—')}",
+        "",
+        "#### \U0001F4CA UNDERWRITING BREAKDOWN",
+        f"* **Estimated ARV:** {arv_txt} *(from {d.get('comp_count','?')} comps, "
+        + (f"${d['arv_psf']:,.0f}/SqFt)*" if d.get("arv_psf") else "rate not stated)*")
+        if d.get("arv_psf")
+        else f"* **Estimated ARV:** {arv_txt}",
+    ]
+    for i, key in ((1, "comp1"), (2, "comp2")):
+        if d.get(key):
+            lines.append(f"  {i}. {d[key]}")
+    lines += [
+        f"* **Rehab:** {d.get('rehab_class','NOT PRICED')}"
+        + (
+            f" \u2794 **{m(d.get('rehab_total'))}** (${d.get('rehab_psf',0):,.0f}/SqFt)"
+            if d.get("rehab_total")
+            else " \u2794 *operator to price*"
+        ),
+        f"* **MAO:** **{m(d.get('mao'))}**",
+        f"* **Recommended Initial Offer (65% of ask):** **{m(d.get('anchor'))}**",
+    ]
+    if d.get("buyer_spread") is not None:
+        flag = "OK" if d["buyer_spread"] >= 15000 else "TOO THIN"
+        lines.append(
+            f"* **End-buyer spread:** ${d['buyer_spread']:,} ({flag}; needs $15,000)"
+        )
+    lines += [
+        "",
+        "#### \U0001F464 LISTING AGENT & DEAL CONTACT",
+        f"* **Listing Agent:** {d.get('agent','—')}",
+        f"* **Brokerage:** {d.get('brokerage','—')}",
+        f"* **Phone:** {d.get('phone','—')} | **Email:** {d.get('email','—')}",
+        f"* **Listing URL:** {d.get('url','—')}",
+        "",
+        "#### \U0001F3AF TACTICAL NEGOTIATION ANGLE",
+        f"* **The Leverage Point:** {d.get('leverage','—')}",
+    ]
+    return "\n".join(lines)

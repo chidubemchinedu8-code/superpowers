@@ -1,0 +1,56 @@
+{
+  "_note": "Distress keyword bank from the operator's on-market sourcing directive, expanded. Tier 2 (financing disqualifiers) is weighted highest: those listings cannot be bought with a mortgage, which removes retail competition.",
+  "tier1_condition": {
+    "weight": 2,
+    "terms": [
+      "as-is", "sold as is", "as is where is", "needs tlc", "tlc",
+      "handyman special", "fixer upper", "fixer-upper", "fixer",
+      "sweat equity", "bring your tools", "bring your contractor",
+      "deferred maintenance", "gut rehab", "needs complete rehab",
+      "full renovation", "cosmetic updates", "needs updating",
+      "needs cosmetic", "water damage", "roof leak", "fire damage",
+      "value add", "great bones", "needs work", "original condition",
+      "dated", "shell", "gutted", "rough shape", "rough condition"
+    ]
+  },
+  "tier2_financing": {
+    "weight": 3,
+    "terms": [
+      "cash only", "will not pass fha", "no fha", "cash or conventional only",
+      "will not qualify for financing", "non-warrantable", "investor special",
+      "investors only", "hard money or cash", "proof of funds required",
+      "cash buyers only", "no financing", "cash offer only",
+      "conventional only", "not financeable"
+    ]
+  },
+  "tier3_motivated": {
+    "weight": 2,
+    "terms": [
+      "estate sale", "probate", "subject to probate", "court approval",
+      "inherited", "heirs selling", "motivated seller", "highly motivated",
+      "bring all offers", "make an offer", "priced to sell",
+      "priced below market", "priced to move", "must sell", "vacant",
+      "immediate occupancy", "liquidating", "portfolio liquidation",
+      "owner retiring", "relocating", "price reduced", "new price",
+      "back on market", "short sale", "pre-foreclosure", "auction"
+    ]
+  },
+  "negative": {
+    "weight": -3,
+    "terms": [
+      "new construction", "brand new", "fully renovated", "turnkey",
+      "like new", "model home", "builder", "luxury", "move-in ready",
+      "just renovated", "completely updated"
+    ]
+  },
+  "disqualifiers": [
+    "manufactured home in park", "leased land", "lot rent",
+    "live auction", "online auction", "buyer premium",
+    "real estate owned", "bank owned", "reo"
+  ],
+  "property_types_targeted": ["SFH", "DUPLEX", "TRIPLEX", "FOURPLEX"],
+  "property_types_excluded": [
+    "vacant land", "lot", "acreage", "mobile", "manufactured",
+    "commercial", "retail", "office", "industrial"
+  ]
+}

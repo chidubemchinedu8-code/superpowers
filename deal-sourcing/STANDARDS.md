@@ -258,3 +258,35 @@ Minimum viable buyer bench for one market:
 
 Do not source another deal until at least three buyers have stated a max
 all-in. That is the actual bottleneck.
+
+---
+
+## 11. On-market sourcing directive (operator's prompt) — integration notes
+
+The operator's `APEX OFF-MARKET & MLS DISTRESSED PROPERTY ACQUISITION AGENT`
+directive is the on-market sourcing spec. It is now the authority for keyword
+coverage, disqualification and dossier format.
+
+**Adopted as-is:**
+- The three-tier keyword bank → `config/keywords.json`, with Tier 2 (financing
+  disqualifiers) weighted highest at **+3**. A listing that cannot be bought with
+  a mortgage has no retail competition; that is the strongest single signal.
+- Disqualifiers: mobile home on leased land, live auction with buyer premium,
+  REO/bank-owned, zero photos at retail pricing, asking above median renovated comp.
+- Property types: SFH through fourplex. Excluded: vacant land, commercial.
+- Dossier card format → `sheet.render_dossier`, field-for-field.
+
+**Reconciled, not adopted:**
+
+| Directive says | We use | Why |
+|---|---|---|
+| ARV = **average** sold $/sqft | Weighted **median** | One gutted or renovated outlier moves an average; the median resists it. Parkwood proved this — averaging the 3-bed sales overstated the 2/1 subject. |
+| Comps within **0.5 mi**, max 1.0 | 1.5 mi max, 1.0 mi priority | Cleveland 44102–44111 comps are sparse inside 0.5 mi; a 0.5 mi screen returns too few to price. |
+| Comps **3–5** in last 6 months | 5 liquid / 3 thin, 12 mo hard / 6 mo priority | Operator's own flexible rule, confirmed in the last session. |
+| **Initial Anchor = MAO × 85%** | **65% of asking** | `MAO × 85%` opens *above* asking on 2 of 3 real deals. Retired — see §5. |
+| Rehab by $/sqft band | **Operator prices it** | Repairs are the operator's call. The band values (15–25 / 30–40 / 45–65) are useful as a *sanity check*, not as an input. |
+
+**The one addition that changes outcomes:** the directive has no end-buyer test.
+It computes MAO from ARV and stops. That is exactly how Cleveland, Atlanta and
+the original Hudson contract died — the seller's number was fine and no buyer
+existed at the price. §8 Gate 2 now runs on every candidate.
