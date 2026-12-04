@@ -1,6 +1,13 @@
 # Cleveland call sheet — 2026-12-04
 
-68 screened → 53 REVIEW → **1 callable today, 27 one call away, 25 parked, 15 rejected.**
+**97 screened → 73 REVIEW → 51 callable today, 22 one call away, 24 rejected.**
+
+> Updated 2026-12-04 after batch 3. This sheet was first written when the file
+> held 68 rows; the 19 batch-2 finds and 10 batch-3 finds have since taken it to
+> 97. Section 1 below is the phase-one walking set as it was written, and it is
+> kept because those eight are still the ones with a walk already planned. **The
+> complete 51-row calling list is the `WORKLIST - 51 callable` tab** — start there,
+> not here, or you will work a set one third the size of what you actually have.
 
 Repairs and ARV are deliberately blank. No Cleveland ARV has been underwritten yet, and a made-up number here is worse than no number.
 
