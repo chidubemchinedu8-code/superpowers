@@ -333,3 +333,44 @@ Repairs are the operator's judgement call, set before any offer. MAO is now `0.7
 ## The one-line version
 
 **Your sourcing engine is stronger than your buyer data, and your buyer data is the thing that decides whether a sourced deal is worth anything.** The urgent work is not more agents — it is (1) making the 5-comp rule real, (2) making repair costs honest, and (3) turning 50 contact rows into 41 scored buyers with actual buy boxes.
+
+---
+
+## 10. Update — the existing system was found (2026-12-04)
+
+The earlier audit said the prior sourcing prompt and buy-box work were **not
+available**. That was wrong: they live in
+`github.com/chidubemchinedu8-code/wholesale-realestate`, cloned and read.
+
+**What is actually there — and it is substantial:**
+
+| Asset | Content |
+|---|---|
+| `SKILL.md` | 6-stage workflow: deal finder → qualify → analyze → comps → offer → find buyer → close |
+| `distressed_property_leads_underwriting_tracker.csv` | **96 Cleveland leads**, 28 columns, fully documented |
+| `underwriting/` | **20 ARV batch files** of sold-comp screens |
+| `dossiers/` | **35+ per-property dossiers** |
+| `*_buyer_research.tsv` | **36 markets × 25 rows** |
+| `deliverables/` | Cleveland screening, holds, exclusions, action queue |
+
+**This is better raw material than the new engine.** It records ARV ranges with
+explicit confidence, lists rejected comps *with the reason each was rejected*,
+and refuses to give a final ARV when the comp set is not compliant. That
+discipline is the thing to preserve.
+
+**Its standards were never written down in one place**, which is why they drifted:
+
+| Value | Repo said | Drive said | Engine said |
+|---|---|---|---|
+| Comps | 3–5 renovated, 6 mo | — | 3+ |
+| Radius | 1 mi | — | 1.5 mi |
+| Anchor | `MAO × 85%` | — | 65% of asking |
+
+**A real bug was found in the old formula.** `MAO × 85%` replayed on the three
+real deals opens **above the asking price** on two of them — Parkwood: $50,745
+anchor against a $46,000 ask. It cannot produce a lowball and is now retired.
+
+**What this changes in the plan:** P1-d (comp production) is less urgent than
+assumed — the repo already contains a working manual comp process. The gap is
+that it is not executable or testable, not that it is absent. The priority
+remains making standards single-sourced (`STANDARDS.md`) and the buyer side real.

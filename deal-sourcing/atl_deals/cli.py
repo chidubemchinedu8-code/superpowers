@@ -4,6 +4,7 @@
     python -m atl_deals run --csv data/listings.sample.csv
     python -m atl_deals run --fixture data/reso_property.sample.json
     python -m atl_deals payload Deals --limit 25 --cols 18
+    python -m atl_deals calibrate              # re-score against real closed deals
 """
 
 from __future__ import annotations
@@ -13,7 +14,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import ingest, reso, sheet
+from . import calibration, ingest, reso, sheet
 from .pipeline import load_config, run
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -92,6 +93,43 @@ def cmd_sample(args) -> int:
     return 0
 
 
+def cmd_calibrate(args) -> int:
+    """Re-score the engine against deals that actually closed."""
+    cfg_path = args.config or str(ROOT / "config" / "buybox.atlanta.json")
+    cfg = load_config(cfg_path)
+    uw = cfg.get("underwriting", {})
+    offer = uw.get("offer", {})
+    results = calibration.run(
+        Path(args.file) if args.file else None,
+        arv_factor=float(uw.get("arv_factor", 0.70)),
+        fee=int(uw.get("wholesale_fee", 10_000)),
+        open_pct=float(offer.get("open_pct_of_asking", 0.65)),
+    )
+    print(calibration.format_table(results))
+    if args.json:
+        import json as _json
+
+        print(
+            _json.dumps(
+                [
+                    {
+                        "deal_id": r.deal.deal_id,
+                        "asking": r.deal.asking,
+                        "contracted": r.deal.contracted,
+                        "mao": r.mao,
+                        "open_offer": r.open_offer,
+                        "closed_below_mao": r.closed_below_mao,
+                        "anchor_below_close": r.open_below_close,
+                        "lift_needed": round(r.open_to_close_lift, 4),
+                    }
+                    for r in results
+                ],
+                indent=1,
+            )
+        )
+    return 0 if all(r.closed_below_mao for r in results) else 1
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="atl_deals", description="Atlanta wholesale deal sourcing")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -115,6 +153,14 @@ def main(argv: list[str] | None = None) -> int:
     p_payload.add_argument("--start", type=int, default=1, help="first data row (1-based)")
     p_payload.add_argument("--cols", type=int, default=0)
     p_payload.set_defaults(func=cmd_payload)
+
+    p_cal = sub.add_parser(
+        "calibrate", help="score the engine against deals that actually closed"
+    )
+    p_cal.add_argument("--file", default=None, help="alternate deals_actual.csv")
+    p_cal.add_argument("--config", default=None)
+    p_cal.add_argument("--json", action="store_true", help="also emit JSON")
+    p_cal.set_defaults(func=cmd_calibrate)
 
     p_sample = sub.add_parser("sample", help="write the seed dataset")
     p_sample.set_defaults(func=cmd_sample)

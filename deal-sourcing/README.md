@@ -95,6 +95,10 @@ generated from that file, so the sheet always shows the rules that produced it.
 
 ## Underwriting
 
+> Thresholds live in `config/buybox.atlanta.json` and are reconciled in
+> **`STANDARDS.md`**. If prose and config disagree, config wins.
+
+
 ```
 MAO       = 0.70 × ARV − $10,000 wholesale fee
 open offer = 65% of asking price, then negotiate upward
@@ -118,8 +122,10 @@ difference between a list of cheap houses and a list of deals.
 
 Weighted median of sold comps' $/sqft × subject sqft.
 
-Comps must be: sold in the last 12 months, same property type family, within
-1.5 miles, ±20% sqft, ±1 bed. Condos and townhomes only count comps inside the
+Comps must be: sold in the last 12 months (sales inside 6 months get priority
+weight), same property type family, within 1.5 miles (1.0 mi priority), ±20%
+sqft, ±1 bed. Subject-matching beats recency: for a 2/1 subject, 2/1 comps
+control and larger 3-bed sales are context only. Condos and townhomes only count comps inside the
 same building or complex. Weights favor close, recent, similarly sized sales;
 a median keeps one gutted or renovated outlier from moving the number.
 
@@ -192,6 +198,24 @@ The top of the list on this run: `4216 Jonesboro Ct, Clarkston` — 3bd/2ba, 1,7
 sqft, listed $115k, ARV $355k from three comps, MAO $238.5k, open $74.8k, **+107% spread, grade
 A, distress 100 (probate + as-is + 171 DOM + 13.5% price cut)**. That is the shape
 of a deal you want to see on top.
+
+## Calibration — proving the model still works
+
+```
+python3 -m atl_deals calibrate
+```
+
+Scores the engine against deals you actually contracted
+(`data/calibration/deals_actual.csv`). It prints asking, real contract price,
+MAO, the 65% anchor, and how much lift was needed — then exits non-zero if any
+real deal stops clearing MAO.
+
+Current result: **3 of 3 real deals closed at or below MAO**, and the 65% anchor
+sat below the real price on all three, needing an average 27% lift.
+
+**Append every new contract to that CSV.** That file, not this README, is what
+keeps the model honest. See `STANDARDS.md` §4 for the open questions
+(close date, assignment fee, actual repairs, actual resale) still needed.
 
 ## Layout
 
