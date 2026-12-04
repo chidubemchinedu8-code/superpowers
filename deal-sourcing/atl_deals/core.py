@@ -273,10 +273,12 @@ class RuleResult:
 
 @dataclass
 class Underwriting:
-    repairs: int
-    repair_psf: float
-    condition: str
+    """Screening maths only. Repair cost is set by the operator, not modelled here."""
+
     max_offer: int
+    asking: int
+    open_offer: int
+    offer_pct_of_asking: float
     spread: int
     spread_pct: float
     grade: str

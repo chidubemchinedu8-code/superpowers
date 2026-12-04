@@ -10,46 +10,34 @@ from typing import Sequence
 
 from .core import CompResult, Listing, RuleResult, Underwriting
 
-REPAIR_BY_AGE_NOTES = {
-    "heavy": "heavy: roof/HVAC/kitchen/baths + systems",
-    "moderate": "moderate: kitchen, baths, flooring, paint, some systems",
-    "light": "light: paint, flooring, cosmetics",
-}
-
-
-def _condition(listing: Listing, distress_score: int) -> str:
-    remarks = (listing.remarks or "").lower()
-    heavy_markers = (
-        "gutted", "shell", "fire damage", "foundation", "water damage",
-        "handyman special", "needs tlc", "needs work", "investor special",
-        "cash only", "as-is", "as is", "fixer", "rehab",
-    )
-    light_markers = ("original condition", "dated", "cosmetic", "sweat equity")
-    if any(m in remarks for m in heavy_markers):
-        return "heavy"
-    if any(m in remarks for m in light_markers):
-        return "light"
-    if distress_score >= 35:
-        return "moderate"
-    if listing.year_built and listing.year_built < 1980:
-        return "moderate"
-    return "light"
-
-
 def underwrite(
     listing: Listing, arv: int, distress_score: int, cfg: dict
 ) -> Underwriting:
+    """Screen the asking price against a clean ceiling.
+
+    Repair cost is deliberately absent: the operator inspects the property and
+    sets repairs before any offer. A modelled repair figure here would either
+    replace that judgement or silently contradict it.
+
+        MAO          = arv_factor x ARV - wholesale fee
+        open offer   = open_pct_of_asking x asking  (negotiate up from there)
+        spread       = MAO - asking
+
+    The open offer is the lowball anchor, not a recommendation to pay above the
+    ceiling. If 65% of asking is already above MAO, the deal is priced too high
+    and the grade says so.
+    """
     uw = cfg.get("underwriting", {})
-    sqft = listing.sqft or 0
-    condition = _condition(listing, distress_score)
-    psf = float(uw.get("repair_psf", {}).get(condition, 35))
-    repairs = int(round(sqft * psf, -2)) if sqft else 0
+    offer_cfg = uw.get("offer", {})
     fee = int(uw.get("wholesale_fee", 10_000))
     factor = float(uw.get("arv_factor", 0.70))
-    max_offer = int(round(arv * factor - repairs - fee, -2))
-    list_price = listing.list_price or 0
-    spread = max_offer - list_price
-    spread_pct = spread / list_price if list_price else 0.0
+    open_pct = float(offer_cfg.get("open_pct_of_asking", 0.65))
+
+    max_offer = int(round(arv * factor - fee, -2))
+    asking = listing.list_price or 0
+    open_offer = int(round(asking * open_pct, -2))
+    spread = max_offer - asking
+    spread_pct = spread / asking if asking else 0.0
     min_pct = float(uw.get("min_spread_pct", 0.08))
 
     if spread_pct >= 0.15:
@@ -62,18 +50,23 @@ def underwrite(
         grade = "D"
 
     notes = [
-        f"condition: {condition} ({REPAIR_BY_AGE_NOTES[condition]})",
-        f"repairs: {sqft:,} sqft × ${psf:,.0f}/sqft = ${repairs:,.0f}",
-        f"MAO: {factor:.0%} × ${arv:,.0f} ARV − ${repairs:,.0f} repairs − ${fee:,.0f} fee",
+        f"MAO: {factor:.0%} x ${arv:,.0f} ARV - ${fee:,.0f} fee = ${max_offer:,}",
+        f"open at {open_pct:.0%} of ${asking:,} asking = ${open_offer:,}",
+        "repairs: operator sets these before offering; not modelled here",
     ]
-    if not sqft:
-        notes.append("sqft missing: repairs assumed $0, treat MAO as optimistic")
+    if not asking:
+        notes.append("asking price missing: spread cannot be computed")
+    if asking and open_offer > max_offer:
+        notes.append(
+            f"open offer ${open_offer:,} is above MAO ${max_offer:,}: "
+            "asking is too high for a 65% open"
+        )
 
     return Underwriting(
-        repairs=repairs,
-        repair_psf=psf,
-        condition=condition,
         max_offer=max_offer,
+        asking=asking,
+        open_offer=open_offer,
+        offer_pct_of_asking=open_pct,
         spread=spread,
         spread_pct=spread_pct,
         grade=grade,

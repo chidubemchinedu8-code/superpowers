@@ -80,7 +80,14 @@ Market | Entity or Business Name | Role | Local Evidence | Recent Acquisition Ev
 
 ## 3. What's broken or unreliable
 
-### B1 — The RealVenture 5-sold-comp rule is not enforced **[BROKEN]**
+### B1 — Comp standard is now flexible by neighbourhood **[RESOLVED 2026-12-04]**
+
+> **Fixed.** The comp requirement now flexes with market depth: **5** qualifying
+> comps in a liquid market (8+ sold in radius), **3** where the market is thin.
+> High confidence still needs 5. The `ARV Method` column states which standard
+> applied. Original finding preserved below.
+
+### B1 (original) — a flat 5-comp rule was not enforced **[BROKEN]**
 
 `comps.py` sets `high` at 5+ comps, `medium` at `min_comps` (3) with CV ≤ 30%, else `low`. `buybox.py` only blocks `low`.
 
@@ -110,7 +117,16 @@ They are not contradicting each other — they are computing **different quantit
 
 **Consequence:** you have two cash-flow tools giving opposite go/no-go signals on the same house, and no written definition of which number means "this is a deal." This is the single most dangerous inconsistency in the system, because it is invisible.
 
-### B3 — Repair costs are invented from sqft; seller-reported figures are discarded **[BROKEN]**
+### B3 — Repair modelling removed from underwriting **[RESOLVED 2026-12-04]**
+
+> **Fixed by removal, per operator decision.** Repairs are yours to set before an
+> offer. MAO is now `0.70 x ARV - fee`, with no repair term, so no modelled figure
+> can silently contradict your inspection. The Sheet carries `Max Offer (MAO)`,
+> `Open Offer (65%)` and `Offer % of Ask` instead of `Condition` / `Repairs Est`.
+> Original finding preserved below — it remains the correct analysis of why the
+> automated repair figure was unsafe.
+
+### B3 (original) — Repair costs were invented from sqft **[BROKEN]
 
 `Listing` has **no repair field**. Repairs = `sqft × psf band`, where the band comes from distress score. Your own briefs contain explicit seller-reported repair figures ($7,000; $5,000; up to $38,000) that the engine **cannot ingest and never sees**.
 
@@ -266,15 +282,18 @@ Three agents (Discovery / Underwriting+Match / QC) would be technically straight
 
 ### P0 — Stop the bleeding (this week, no new infrastructure)
 
-**P0-a. Resolve the 5-comp contradiction. [needs your approval]**
-Change `min_comps` to 5 so that a 3-comp ARV can never be graded above REVIEW.
-*Consequence, stated plainly:* fewer deals will pass. Your two strongest live deals (Hudson, Parkwood) would drop to REVIEW on comp count, and Atlanta is already ununderwritable. This is the correct outcome under RealVenture's standard — but it will feel like the system got worse, when in fact it got honest. **I will not change this until you say so.**
+**P0-a. Flexible comp standard. [DONE]**
+5 comps in a liquid market, 3 where the market is thin. High confidence still requires 5. Configured under `liquidity` in `config/buybox.atlanta.json`.
 
-**P0-b. Define ONE number that means "deal."**
-Write it down, once: `spread = MAO − asking` is the screening number; realised net profit is the post-sale number. They are never compared. Add the definition to README and Run Log.
+**P0-b. Define ONE number that means "deal." [DONE]**
+`spread = MAO − asking` is the screening number; realised net profit is the post-sale number. They are never compared. Documented in README and the Run Log tab.
 
-**P0-c. Add `seller_reported_repairs` to `Listing` and `repairs_source` to underwriting.**
-Grade using the *more conservative* of (seller figure, model estimate), and show which one drove the grade. Kills B3 without trusting either party.
+> **New consequence to watch:** with no repair deduction, screening passes rose
+> from 8 to 17 on the sample. Those are asking-price screens, not approvals. Your
+> repair budget is the filter that turns them into offers.
+
+**P0-c. Remove repairs from the automated math. [DONE]**
+Repairs are the operator's judgement call, set before any offer. MAO is now `0.70 x ARV - fee`. Added a 65%-of-asking opening offer as the negotiating anchor, with a flag when that anchor already exceeds MAO.
 
 **P0-d. Fix dedupe to include ZIP.** One-line key change; prevents silently dropping properties.
 

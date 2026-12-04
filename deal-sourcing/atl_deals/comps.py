@@ -144,6 +144,7 @@ def estimate_arv(
     comps: Sequence[SoldComp],
     cfg: dict,
     today: dt.date | None = None,
+    liquidity: dict | None = None,
 ) -> CompResult:
     picked = select_comps(listing, comps, cfg, today=today)
     min_comps = int(cfg.get("min_comps", 3))
@@ -156,6 +157,13 @@ def estimate_arv(
         return CompResult(
             None, [], "none", "no comps matched radius/type/recency", two_bed_1mi
         )
+
+    # How deep is this neighbourhood? A thin market gets the 3-comp floor; a
+    # liquid one is held to 5, because there you can and should do better.
+    market_depth, sold_nearby = _market_depth(
+        listing, comps, cfg, liquidity or {}, today=today
+    )
+    required = high_conf if market_depth == "liquid" else min_comps
 
     if listing.sqft and all(c.sqft for c, _, _ in picked):
         values = [c.sold_price / c.sqft for c, _, _ in picked]  # type: ignore[operator]
@@ -170,10 +178,14 @@ def estimate_arv(
             cv = 1.0
         if len(picked) >= high_conf and cv <= 0.15:
             confidence = "high"
-        elif len(picked) >= min_comps and cv <= 0.30:
+        elif len(picked) >= required and cv <= 0.30:
             confidence = "medium"
         else:
             confidence = "low"
+        method += (
+            f"; {market_depth} market ({sold_nearby} sold comps in radius) "
+            f"requires {required}"
+        )
     else:
         prices = [c.sold_price for c, _, _ in picked]
         weights = [w for _, w, _ in picked]
@@ -182,3 +194,67 @@ def estimate_arv(
         confidence = "low"
 
     return CompResult(arv, used, confidence, method, two_bed_1mi)
+
+
+def _market_depth(
+    listing: Listing,
+    comps: Sequence[SoldComp],
+    cfg: dict,
+    liquidity: dict,
+    today: dt.date | None = None,
+) -> tuple[str, int]:
+    """Return ("liquid" | "thin", sold comps within the liquidity radius).
+
+    Market-specific depth only. A market forced onto the liquid standard by
+    config is honoured even when the local sample looks thin.
+    """
+    radius = float(liquidity.get("liquid_radius_miles", cfg.get("radius_miles", 1.0)))
+    threshold = int(liquidity.get("liquid_min_sold_comps", 8))
+    forced_liquid = {
+        (m or "").strip().lower() for m in liquidity.get("liquid_markets", ())
+    }
+    forced_thin = {
+        (m or "").strip().lower() for m in liquidity.get("thin_markets", ())
+    }
+
+    market = (listing.city or "").strip().lower()
+    sold_nearby = _sold_within(listing, comps, cfg, radius, today)
+
+    if market and market in forced_thin:
+        return "thin", sold_nearby
+    if market and market in forced_liquid:
+        return "liquid", sold_nearby
+    return ("liquid" if sold_nearby >= threshold else "thin"), sold_nearby
+
+
+def _sold_within(
+    listing: Listing,
+    comps: Sequence[SoldComp],
+    cfg: dict,
+    radius: float,
+    today: dt.date | None,
+) -> int:
+    """Count eligible sold comps inside `radius`, ignoring the price/sqft window.
+
+    This measures market depth, not comp suitability: every qualifying sale near
+    the subject tells you how much market evidence exists, even if a particular
+    sale is too big or too small to price this house.
+    """
+    today = today or dt.date.today()
+    window_days = int(cfg.get("months", 12) * 30.44)
+    compatible = _COMPATIBLE.get(listing.property_type, {listing.property_type})
+    n = 0
+    for comp in comps:
+        if not comp.sold_price or not comp.sold_date:
+            continue
+        age = (today - comp.sold_date).days
+        if age < 0 or age > window_days:
+            continue
+        if comp.property_type not in compatible:
+            continue
+        if None in (listing.lat, listing.lon) or None in (comp.lat, comp.lon):
+            continue
+        if haversine_miles(listing.lat, listing.lon, comp.lat, comp.lon) <= radius:
+            n += 1
+    return n
+

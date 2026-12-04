@@ -121,7 +121,13 @@ def run(
             continue
         seen += 1
         d_score, d_hits = distress.score_listing(listing)
-        comp_result = comps_mod.estimate_arv(listing, sold_comps, cfg.get("comps", {}), today=today)
+        comp_result = comps_mod.estimate_arv(
+            listing,
+            sold_comps,
+            cfg.get("comps", {}),
+            today=today,
+            liquidity=cfg.get("liquidity", {}),
+        )
         rules = buybox.evaluate(listing, comp_result, cfg)
         status = buybox.verdict(rules)
         uw = None

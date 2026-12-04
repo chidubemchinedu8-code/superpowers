@@ -20,15 +20,22 @@
     "min_comps": 3,
     "high_confidence_comps": 5
   },
+  "liquidity": {
+    "_note": "Comp standard flexes by neighbourhood depth. Thin markets: 3 comps is enough. Liquid markets: 5, because there you can and should do better. Counts eligible sold comps within liquidity_radius_miles of the subject.",
+    "liquid_radius_miles": 1.0,
+    "liquid_min_sold_comps": 8,
+    "thin_markets": []
+  },
   "underwriting": {
+    "_note": "Repair cost is NOT modelled here. The operator inspects and sets repairs; see offer.offer_logic.",
     "arv_factor": 0.70,
     "wholesale_fee": 10000,
-    "repair_psf": {
-      "light": 22,
-      "moderate": 35,
-      "heavy": 50
-    },
-    "min_spread_pct": 0.08
+    "min_spread_pct": 0.08,
+    "offer": {
+      "_note": "Open at a percentage of the seller's asking, then negotiate. The lowball is the strategy.",
+      "open_pct_of_asking": 0.65,
+      "anchor_note": "Open at 65% of asking. Never open above the MAO."
+    }
   },
   "keywords": {
     "hot": [

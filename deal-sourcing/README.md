@@ -88,7 +88,7 @@ list from sources you're authorized for: your MLS, IDX/BROKER reciprocity,
 | ARV | $75,000 – $500,000 |
 | Year built | 1950+; older goes to **Review** for case-by-case approval |
 | Contact | Must have an agent or seller phone/email in the feed |
-| Comps | 3+ qualifying comps. One comp is a guess, two is a look — neither is a deal. |
+| Comps | **Flexible by neighbourhood.** 5 qualifying comps in a liquid market; 3 where the market is thin. One comp is a guess, two is a look — neither is a deal. |
 
 Change any of it in `config/buybox.atlanta.json`. The Buy Box tab in the Sheet is
 generated from that file, so the sheet always shows the rules that produced it.
@@ -96,17 +96,23 @@ generated from that file, so the sheet always shows the rules that produced it.
 ## Underwriting
 
 ```
-repairs   = sqft × condition $/sqft      (light 22, moderate 35, heavy 50)
-MAO       = 0.70 × ARV − repairs − $10,000 wholesale fee
-spread    = MAO − list price
+MAO       = 0.70 × ARV − $10,000 wholesale fee
+open offer = 65% of asking price, then negotiate upward
+spread    = MAO − asking
 grade      A ≥ 15% spread · B ≥ 8% · C ≥ 0% · D < 0%
 ```
 
+**Repair cost is not modelled.** That is the operator's job: you inspect the
+property, set the repair figure, and decide what to offer the seller. A modelled
+repair number here would either replace your judgement or quietly contradict it.
+
+**The 65% open is the lowball anchor, not permission to pay above the ceiling.**
+You open low and negotiate. If 65% of asking is *already* above MAO, the house is
+priced too high and the grade says so.
+
 A property that meets the buy box but grades **D** does not land in Deals. It is
-a "look closer", not a deal you can take to a buyer. The same is true of an ARV
-built on a single comp: that one sale could be a gutted shell or a full gut
-renovation. Those rules are the difference between a list of cheap houses and a
-list of deals.
+a "look closer", not a deal you can take to a buyer. Those rules are the
+difference between a list of cheap houses and a list of deals.
 
 ## ARV method
 
@@ -117,8 +123,18 @@ Comps must be: sold in the last 12 months, same property type family, within
 same building or complex. Weights favor close, recent, similarly sized sales;
 a median keeps one gutted or renovated outlier from moving the number.
 
-Confidence is `high` at 5+ comps with ≤15% price dispersion, `medium` at 3+,
-`low` otherwise. Low confidence sends the property to Review, never to Deals.
+**How many comps you need depends on the neighbourhood.** The standard flexes:
+
+- **Thin market** (fewer than 8 sold comps in radius): **3** qualifying comps is enough.
+- **Liquid market** (8+ sold comps in radius): **5**, because there you can and should do better.
+
+`high` needs 5+ comps with ≤15% price dispersion. `medium` needs the market's
+minimum (3 or 5) with ≤30% dispersion. `low` otherwise, and low goes to Review,
+never to Deals. The `ARV Method` column always states which standard applied and
+why, so a 3-comp ARV in a deep market is visible as such.
+
+Tune it in `config/buybox.atlanta.json` under `liquidity`. Force a market onto one
+standard with `thin_markets` / `liquid_markets` when the automatic count is wrong.
 
 ## Distress scoring
 
@@ -154,24 +170,26 @@ python3 -m atl_deals payload "Buy Box"                       # criteria
 
 `payload` prints compact JSON that goes straight into the Sheets connector's
 `update_values` call. Tabs are capped so the sheet stays usable: Deals (all
-passing), Review (top 25 of 83 in the sample run), Rejected (all), Comps (comps
+passing), Review (top 25 of 74 in the sample run), Rejected (all), Comps (comps
 behind the Deals tab only), Buy Box, Run Log. Full lists stay in `out/*.csv`.
 
 ## Interpreting the sample run
 
 ```
-Evaluated 115 listings against 225 sold comps -> 8 pass, 83 review, 24 reject
+Evaluated 115 listings against 225 sold comps -> 17 pass, 74 review, 24 reject
 ```
 
 - **115, not 121** — six FSBO records were the same house as an MLS record and
   were collapsed, keeping the copy with a reachable contact.
-- **8 deals** in a 115-listing market is realistic. Most cheap houses are cheap
-  because repairs eat the spread.
-- **83 in review** is where the real work is: thin comps, pre-1950 builds, condo
+- **17 deals** because MAO no longer deducts a modelled repair figure. These are
+  *screening* passes: the asking price clears 70% of ARV minus the fee. Your
+  inspection and repair budget are what turn one into an offer — expect several
+  of these 17 to die there. That is the model working, not failing.
+- **74 in review** is where the real work is: thin comps, pre-1950 builds, condo
   complexes without direct comps, and the grade-D "meets the box, no spread" set.
 
 The top of the list on this run: `4216 Jonesboro Ct, Clarkston` — 3bd/2ba, 1,781
-sqft, listed $115k, ARV $355k from three comps, MAO $149.5k, **+30% spread, grade
+sqft, listed $115k, ARV $355k from three comps, MAO $238.5k, open $74.8k, **+107% spread, grade
 A, distress 100 (probate + as-is + 171 DOM + 13.5% price cut)**. That is the shape
 of a deal you want to see on top.
 

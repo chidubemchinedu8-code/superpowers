@@ -37,9 +37,9 @@ DEAL_COLUMNS = [
     "ARV $/sqft",
     "Comps",
     "ARV Confidence",
-    "Condition",
-    "Repairs Est",
     "Max Offer (MAO)",
+    "Open Offer (65%)",
+    "Offer % of Ask",
     "Spread $",
     "Spread %",
     "Distress",
@@ -119,9 +119,9 @@ def _deal_row(deal: Deal, rank: int) -> list[str]:
         ppsf,
         str(len(c.comps_used)),
         c.confidence,
-        uw.condition if uw else "",
-        _money(uw.repairs) if uw else "",
         _money(uw.max_offer) if uw else "",
+        _money(uw.open_offer) if uw else "",
+        f"{uw.offer_pct_of_asking:.0%}" if uw else "",
         _money(uw.spread) if uw else "",
         f"{uw.spread_pct:.1%}" if uw else "",
         str(deal.distress_score),
@@ -204,9 +204,12 @@ def build_tabs(result: RunResult, cfg: dict) -> dict[str, list[list[str]]]:
         ["Banned types", ", ".join(cfg.get("banned_types", [])), "no exceptions"],
         ["ARV factor", f"{uw.get('arv_factor', 0.7):.0%}", "of ARV"],
         ["Wholesale fee", _money(uw.get("wholesale_fee")), "held out of MAO"],
-        ["Repair $/sqft", "", ""],
-    ] + [
-        [f"  {k}", f"${v}/sqft", ""] for k, v in (uw.get("repair_psf") or {}).items()
+        ["Open offer", f"{(uw.get('offer') or {}).get('open_pct_of_asking', 0.65):.0%} of asking",
+         "lowball anchor, then negotiate"],
+        ["Repairs", "operator", "inspected and set by you before any offer"],
+        ["Liquidity floor", f"{cfg.get('liquidity', {}).get('liquid_min_sold_comps', 8)} sold in "
+                            f"{cfg.get('liquidity', {}).get('liquid_radius_miles', 1.0)} mi",
+         "below this a market is thin: 3 comps allowed"],
     ] + [
         ["Comps window", f"{cfg.get('comps', {}).get('months', 12)} months", ""],
         ["Comps radius", f"{cfg.get('comps', {}).get('radius_miles', 1.5)} mi", ""],
@@ -228,7 +231,9 @@ def build_tabs(result: RunResult, cfg: dict) -> dict[str, list[list[str]]]:
         ["Comps tab", "comps behind the Deals tab only (all in out/comps.csv)"],
         [""],
         ["Method", "ARV = weighted median comp $/sqft × subject sqft"],
-        ["", "MAO = ARV factor × ARV − repairs − wholesale fee"],
+        ["", "MAO = ARV factor × ARV − wholesale fee (no repair model)"],
+        ["", "Open offer = 65% of asking, then negotiate upward"],
+        ["", "Comps: 5 in liquid markets, 3 where the market is thin"],
         ["", "Rank = spread% + distress + comp confidence"],
         ["Disclaimer", "Estimates only. Verify every comp, repair, and contact before offering."],
     ]
@@ -267,7 +272,8 @@ def print_summary(result: RunResult) -> str:
         buf.write(
             f"{i:>2}. {l.address:<32} {l.city:<12} {l.beds}bd/{l.sqft or '?':>5}sf  "
             f"list ${l.list_price or 0:>9,}  ARV ${deal.arv or 0:>9,}  "
-            f"MAO ${uw.max_offer if uw else 0:>9,}  spread {uw.spread_pct if uw else 0:+.0%}  "
+            f"MAO ${uw.max_offer if uw else 0:>9,}  open ${uw.open_offer if uw else 0:>9,}  "
+            f"spread {uw.spread_pct if uw else 0:+.0%}  "
             f"grade {uw.grade if uw else '-'}  distress {deal.distress_score}\n"
         )
     return buf.getvalue()

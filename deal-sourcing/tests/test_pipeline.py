@@ -277,20 +277,99 @@ class DealStatusTests(unittest.TestCase):
 
 
 class UnderwritingTests(unittest.TestCase):
-    def test_mao_math(self):
+    def test_mao_has_no_repair_term(self):
+        """Repairs are the operator's job. MAO must not silently model them."""
         subject = listing(sqft=1500, list_price=100_000, remarks="Needs work, as-is")
         uw = buybox.underwrite(subject, 300_000, 40, CFG)
-        self.assertEqual(uw.condition, "heavy")
-        self.assertEqual(uw.repairs, 75_000)  # 1500 × 50
-        expected = 300_000 * 0.70 - 75_000 - 10_000
+        expected = 300_000 * 0.70 - 10_000
         self.assertAlmostEqual(uw.max_offer, round(expected, -2), delta=100)
         self.assertAlmostEqual(uw.spread, uw.max_offer - 100_000, delta=100)
+        self.assertFalse(hasattr(uw, "repairs"))
+        self.assertFalse(hasattr(uw, "repair_psf"))
+
+    def test_open_offer_is_65pct_of_asking(self):
+        subject = listing(list_price=100_000)
+        uw = buybox.underwrite(subject, 300_000, 10, CFG)
+        self.assertAlmostEqual(uw.offer_pct_of_asking, 0.65)
+        self.assertEqual(uw.open_offer, 65_000)
+
+    def test_open_offer_flags_when_above_mao(self):
+        """If 65% of asking already exceeds MAO, the house is priced too high."""
+        subject = listing(list_price=400_000)
+        uw = buybox.underwrite(subject, 300_000, 10, CFG)
+        self.assertGreater(uw.open_offer, uw.max_offer)
+        self.assertEqual(uw.grade, "D")
+        self.assertTrue(any("above MAO" in n for n in uw.notes))
 
     def test_grade_tracks_spread(self):
         deep = buybox.underwrite(listing(list_price=80_000), 300_000, 10, CFG)
         thin = buybox.underwrite(listing(list_price=300_000), 300_000, 10, CFG)
         self.assertIn(deep.grade, {"A", "B"})
         self.assertEqual(thin.grade, "D")
+
+
+class FlexibleCompStandardTests(unittest.TestCase):
+    """3 comps in a thin market, 5 where the neighbourhood is liquid."""
+
+    def _sold_cluster(self, n, ppsf=200, sqft=1500):
+        return [comp(ppsf=ppsf, sqft=sqft, lat=33.750 + i * 0.0005,
+                     lon=-84.390) for i in range(n)]
+
+    def test_thin_market_accepts_three_comps(self):
+        subject = listing(sqft=1500, lat=33.750, lon=-84.390)
+        thin = self._sold_cluster(3)
+        res = comps_mod.estimate_arv(
+            subject, thin, CFG["comps"], today=TODAY, liquidity=CFG["liquidity"]
+        )
+        self.assertEqual(res.confidence, "medium")
+        self.assertIn("thin market", res.method)
+
+    def test_liquid_market_demands_five_comps(self):
+        subject = listing(sqft=1500, lat=33.750, lon=-84.390)
+        liquid = self._sold_cluster(10)
+        res = comps_mod.estimate_arv(
+            subject, liquid, CFG["comps"], today=TODAY, liquidity=CFG["liquidity"]
+        )
+        self.assertEqual(res.confidence, "high")
+        self.assertIn("liquid market", res.method)
+
+    def test_same_three_comps_pass_thin_but_fail_liquid(self):
+        """The heart of the rule.
+
+        Three usable comps, in the price/sqft window, is enough where the market
+        is thin. Put the identical three inside a deep market and they are no
+        longer enough: nine sold comps in radius means five were findable.
+        """
+        subject = listing(sqft=1500, lat=33.750, lon=-84.390)
+        usable = self._sold_cluster(3)
+        # In radius and same type, but outside the sqft window: they prove market
+        # depth without contributing to the ARV.
+        padding = [
+            comp(ppsf=200, sqft=3000, lat=33.7525 + i * 0.0002, lon=-84.390)
+            for i in range(6)
+        ]
+        deep = usable + padding
+
+        thin_cfg = dict(CFG["liquidity"], thin_markets=["atlanta"])
+        liquid_cfg = dict(CFG["liquidity"], thin_markets=[])
+
+        thin = comps_mod.estimate_arv(
+            subject, deep, CFG["comps"], today=TODAY, liquidity=thin_cfg
+        )
+        liquid = comps_mod.estimate_arv(
+            subject, deep, CFG["comps"], today=TODAY, liquidity=liquid_cfg
+        )
+
+        self.assertEqual(len(thin.comps_used), 3)
+        self.assertEqual(len(liquid.comps_used), 3)  # same evidence both times
+        self.assertEqual(thin.confidence, "medium")
+        self.assertEqual(liquid.confidence, "low")
+        self.assertIn("requires 3", thin.method)
+        self.assertIn("requires 5", liquid.method)
+
+        # And the block must actually reach the verdict.
+        rules = buybox.evaluate(subject, liquid, CFG)
+        self.assertTrue(any(r.rule == "comp confidence" and not r.passed for r in rules))
 
 
 class ComplianceTests(unittest.TestCase):
