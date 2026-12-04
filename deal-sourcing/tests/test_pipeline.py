@@ -452,9 +452,19 @@ class PipelineTests(unittest.TestCase):
         # FSBO copies of the same house collapse into the MLS record.
         self.assertEqual(counts["listings"] + counts["duplicates"], len(L))
         self.assertEqual(counts["duplicates"], 6)
-        self.assertGreater(counts["pass"], 0)
         self.assertGreater(counts["review"], 0)
         self.assertGreater(counts["fail"], 0)
+
+        # NO deal passes while repairs are unpriced. The end-buyer spread test
+        # cannot run without the operator's repair number, so every would-be
+        # pass is demoted to Review. This is the lesson from the two lost deals:
+        # acquisition alone never made a deal sellable.
+        self.assertEqual(counts["pass"], 0)
+        blocked = [d for d in result.review
+                   if any(r.rule == "buyer spread" and not r.passed for r in d.rules)]
+        self.assertTrue(blocked, "expected review rows blocked on buyer spread")
+        self.assertGreaterEqual(len(blocked), 10)
+
         # passing deals are sorted best-first
         scores = [d.score for d in result.passed]
         self.assertEqual(scores, sorted(scores, reverse=True))

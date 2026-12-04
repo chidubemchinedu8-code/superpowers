@@ -129,3 +129,103 @@ says offer *above* the list price. That is not a lowball; it is a giveaway.
 5. This file for anything the config cannot express.
 
 If a number appears in a README and not here, treat the README as commentary.
+
+---
+
+## 8. The three gates a deal must pass
+
+A wholesale deal has **three** ways to die. The old system only tested the first.
+
+| Gate | Question | Where |
+|---|---|---|
+| 1. Seller | Will they take a discount to asking? | `buybox.underwrite` |
+| 2. **Buyer** | Does a funded buyer still make money after repairs? | `exit_test.test_exit` |
+| 3. Paperwork | Are assignment terms agreed *before* EMD goes hard? | checklist below |
+
+**Gate 2 was missing, and it killed every deal so far.**
+
+### The buyer test
+
+```
+buyer ceiling   = 0.70 × ARV
+buyer all-in    = assignment price + repairs + 3% closing
+BUYER SPREAD    = ceiling − all-in        (must be ≥ $15,000)
+max fee         = (ceiling − repairs − closing) − contract price   (must be ≥ $5,000)
+```
+
+Repairs are **yours**. While they are unpriced the test cannot run, so the deal
+is **REVIEW — buyer spread unknown**, never a pass. The pipeline returns
+`0 pass / 91 review` for exactly this reason: nothing is sellable until you
+price the work.
+
+### Worked losses
+
+| Deal | ARV | Contract | Sold at | Repairs | Buyer spread | Outcome |
+|---|---|---:|---:|---:|---:|---|
+| Columbus (Hudson) | $219,100 | $110,000 | $115,000 | $30,000 | **$1,800** | "no discount for the buyer" |
+| Cleveland | $157,000 | $85,000 | $95,000 | $16,000 | **−$5,810** | "not enough buyer spread" |
+
+Both sellers said yes. Both buyers said no. **Acquisition was never the problem.**
+
+### What would have saved them
+
+| Deal | Max contract that works (with $10k fee) | Actually paid | Gap |
+|---|---:|---:|---:|
+| Columbus | ~$100,000 | $110,000 | **$10,000 too high** |
+| Cleveland | ~$74,000 | $85,000 | **$11,000 too high** |
+
+On Hudson you weren't short by much — a $100k contract instead of $110k, or
+selling at $110k instead of $115k, and it likely moves. On Cleveland the gap is
+too large to fix with fee alone: the contract price was wrong by $11k.
+
+### The rule this produces
+
+> **Get the buyer's number before the seller's signature.**
+> Max contract = `0.70 × ARV − repairs − closing − your fee`.
+> Never sign above it. On a thin deal, negotiate the contract down first and
+> worry about the fee later — a $5,000 fee on a closed deal beats $10,000 on a
+> dead one.
+
+## 9. Gate 3 — the pre-EMD checklist
+
+Your own account: the deals died partly because assignment terms were never
+locked early — the plan was "once I've aligned a buyer, then I'll push for
+assignments." By then the EMD clock had run out.
+
+**Before any EMD goes hard, all five must be YES:**
+
+- [ ] Assignment permitted — the contract says "and/or assigns", in writing
+- [ ] Assignment fee stated or the mechanism agreed
+- [ ] Buyer's proof of funds received
+- [ ] Buyer's repair budget and max all-in confirmed in writing
+- [ ] EMD extension or refund contingency available if the above miss
+
+If any is NO, the EMD is the risk, not the deal. Nine of the ten checks in your
+own `SKILL.md` close-stage checklist happen *after* money is at risk.
+
+## 10. Why you had no buyers
+
+You said it plainly: you started new, relied on your JV community for
+disposition, and never sourced buyers yourself.
+
+That is the root cause behind both losses. A JV community gives you *contacts*,
+not *committed buyers with a price*. Those are different assets, and only the
+second one closes deals.
+
+**The fix is not more buyer research rows.** You have 900 of those. It is
+converting a small number of researched leads into buyers who have told you, in
+writing, their max all-in number for a specific property type. Three buyers who
+answer that question are worth more than 900 rows nobody has called.
+
+Minimum viable buyer bench for one market:
+
+| What | Target |
+|---|---|
+| Researched leads | already have 25/market |
+| Contacted | 10 |
+| Qualified (stated buy box + POF) | 5 |
+| Committed on a real address | 3 |
+| Closed with | 1 |
+
+Do not source another deal until at least three buyers have stated a max
+all-in. That is the actual bottleneck.

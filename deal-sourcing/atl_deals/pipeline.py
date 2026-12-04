@@ -70,6 +70,38 @@ def dedupe(listings: Iterable[Listing]) -> list[Listing]:
     return list(best.values())
 
 
+def _exit_rules(listing: Listing, uw, cfg: dict) -> list:
+    """Buyer-side rules. Unpriced repairs are a REVIEW, never a silent pass."""
+    from .core import RuleResult
+
+    repairs = getattr(uw, "repairs", None) if uw is not None else None
+    if uw is None:
+        return [RuleResult("buyer spread", False, "no underwriting", severity="review")]
+    if not repairs:
+        return [
+            RuleResult(
+                "buyer spread",
+                False,
+                "repairs not yet priced by operator: end-buyer spread unknown",
+                severity="review",
+            )
+        ]
+    et = exit_test.test_exit(
+        arv=uw.max_offer / float((cfg.get("underwriting", {}).get("arv_factor", 0.70))),
+        contract_price=uw.asking,
+        repairs=repairs,
+        cfg=cfg,
+    )
+    ok = et.workable
+    detail = (
+        f"buyer all-in ${et.buyer_all_in:,} vs ${et.buyer_ceiling:,} ceiling "
+        f"= ${et.buyer_spread:,} spread"
+    )
+    if not ok:
+        detail += f" ({et.reason})"
+    return [RuleResult("buyer spread", ok, detail, severity="fail")]
+
+
 def load_config(path: str | Path) -> dict:
     with open(path, encoding="utf-8") as fh:
         return json.load(fh)
@@ -137,6 +169,15 @@ def run(
             # not a deal you can take to a buyer. Grade D never lands in Deals.
             if status == "pass" and uw.grade == "D":
                 status = "review"
+
+        # --- end-buyer side ------------------------------------------------
+        # A deal that clears our box but leaves a funded buyer no spread is not
+        # a deal. Repairs are the operator's number; until they exist we cannot
+        # clear this gate, so a pass can never survive on acquisition alone.
+        exit_rules = _exit_rules(listing, uw, cfg)
+        rules = rules + exit_rules
+        if status == "pass" and any(not r.passed for r in exit_rules):
+            status = "review"
 
         check = compliance.check(listing, dnc, consent)
         if check.blocked:

@@ -14,7 +14,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import calibration, ingest, reso, sheet
+from . import calibration, exit_test as exit_mod, ingest, reso, sheet
 from .pipeline import load_config, run
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -130,6 +130,34 @@ def cmd_calibrate(args) -> int:
     return 0 if all(r.closed_below_mao for r in results) else 1
 
 
+def cmd_exit(args) -> int:
+    """Test whether a funded buyer exists at your intended assignment price."""
+    cfg = load_config(args.config or str(ROOT / "config" / "buybox.atlanta.json"))
+    r = exit_mod.test_exit(
+        arv=args.arv,
+        contract_price=args.contract,
+        repairs=args.repairs,
+        cfg=cfg,
+        assignment_price=args.sell,
+        fee=args.fee,
+    )
+    print(f"ARV                    {args.arv:>10,}")
+    print(f"buyer ceiling (70%)    {r.buyer_ceiling:>10,}")
+    print(f"assignment price       {args.sell or args.contract + args.fee:>10,}")
+    print(f"repairs                {args.repairs:>10,}")
+    print(f"buyer all-in           {r.buyer_all_in:>10,}")
+    print(f"BUYER SPREAD           {r.buyer_spread:>10,}   (min {r.min_buyer_spread:,})")
+    print(f"max assignment price   {r.max_assignment:>10,}")
+    print(f"max fee at contract    {r.max_fee_at_contract:>10,}   (min {r.min_assignment_fee:,})")
+    print(f"max contract for $10k  "
+          f"{exit_mod.max_contract_for(args.arv, args.repairs, cfg):>10,}")
+    print()
+    print("VERDICT:", "WORKABLE" if r.workable else "NO BUYER SPREAD")
+    if not r.workable:
+        print("  " + r.reason)
+    return 0 if r.workable else 1
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="atl_deals", description="Atlanta wholesale deal sourcing")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -161,6 +189,17 @@ def main(argv: list[str] | None = None) -> int:
     p_cal.add_argument("--config", default=None)
     p_cal.add_argument("--json", action="store_true", help="also emit JSON")
     p_cal.set_defaults(func=cmd_calibrate)
+
+    p_exit = sub.add_parser(
+        "exit", help="test whether a funded buyer exists at your assignment price"
+    )
+    p_exit.add_argument("--arv", type=int, required=True)
+    p_exit.add_argument("--contract", type=int, required=True, help="your contract price")
+    p_exit.add_argument("--repairs", type=int, required=True, help="your repair estimate")
+    p_exit.add_argument("--sell", type=int, default=None, help="assignment price to buyer")
+    p_exit.add_argument("--fee", type=int, default=10_000)
+    p_exit.add_argument("--config", default=None)
+    p_exit.set_defaults(func=cmd_exit)
 
     p_sample = sub.add_parser("sample", help="write the seed dataset")
     p_sample.set_defaults(func=cmd_sample)

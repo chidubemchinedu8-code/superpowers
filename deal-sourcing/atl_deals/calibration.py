@@ -62,6 +62,71 @@ class CalibrationResult:
         return (self.deal.contracted - self.open_offer) / self.open_offer
 
 
+@dataclass
+class LossRecord:
+    deal_id: str
+    market: str
+    arv: int
+    asking: int
+    contract: int
+    assignment: int
+    repairs: int
+    buyer_spread_actual: int
+    lost_reason: str
+    lost_stage: str
+    seller_would_accept: str
+    buyer_could_pay: str
+    assignment_terms_confirmed: str
+    emd_secured: str
+
+
+def load_losses(path: Path | None = None) -> list[LossRecord]:
+    """Load deals that died. These are the most informative records we have."""
+    path = path or (ROOT / "data" / "calibration" / "losses.csv")
+    if not path.exists():
+        return []
+    out: list[LossRecord] = []
+    with open(path, encoding="utf-8", newline="") as fh:
+        for row in csv.DictReader(fh):
+            out.append(
+                LossRecord(
+                    deal_id=row["deal_id"].strip(),
+                    market=row["market"].strip(),
+                    arv=_int(row.get("arv_at_analysis")) or 0,
+                    asking=_int(row.get("asking_price")) or 0,
+                    contract=_int(row.get("contract_price")) or 0,
+                    assignment=_int(row.get("intended_assignment")) or 0,
+                    repairs=_int(row.get("repairs_estimate")) or 0,
+                    buyer_spread_actual=_int(row.get("buyer_spread_actual")) or 0,
+                    lost_reason=(row.get("lost_reason") or "").strip(),
+                    lost_stage=(row.get("lost_stage") or "").strip(),
+                    seller_would_accept=(row.get("seller_would_accept") or "").strip(),
+                    buyer_could_pay=(row.get("buyer_could_pay") or "").strip(),
+                    assignment_terms_confirmed=(row.get("assignment_terms_confirmed") or "").strip(),
+                    emd_secured=(row.get("emd_secured") or "").strip(),
+                )
+            )
+    return out
+
+
+def failure_summary(losses: list[LossRecord]) -> dict:
+    """Where do deals actually die? Answer with counts, not opinions."""
+    n = len(losses)
+    if not n:
+        return {"deals": 0}
+    return {
+        "deals": n,
+        "died_on_exit": sum(1 for x in losses if x.lost_stage == "exit"),
+        "sellers_would_accept": sum(1 for x in losses if x.seller_would_accept == "YES"),
+        "buyers_could_pay": sum(1 for x in losses if x.buyer_could_pay == "YES"),
+        "with_negative_buyer_spread": sum(1 for x in losses if x.buyer_spread_actual < 0),
+        "without_assignment_terms": sum(
+            1 for x in losses if x.assignment_terms_confirmed != "YES"
+        ),
+        "without_emd": sum(1 for x in losses if x.emd_secured != "YES"),
+    }
+
+
 def _int(value: str | None) -> int | None:
     if value is None:
         return None
