@@ -34,22 +34,22 @@ Until all six hold, a ZIP is **PARTIAL**. I will not call a ZIP done because I f
 
 | # | ZIP | Area | Status | Comps | Notes |
 |---|---|---|---|---|---|
-| 6 | **30310** | Pittsburgh / Adair Park / Westview | 🟡 PARTIAL | ZIP-BAND | ~11 rows. No radius-verified solds |
-| 7 | **30311** | Venetian Hills / Cascade / Peyton | 🟡 PARTIAL | ZIP-BAND | ~10 rows incl. Peyton Place cluster |
-| 8 | **30315** | Lakewood Heights / Grant Park | 🟡 PARTIAL | ZIP-BAND | ~5 rows |
-| 9 | **30318** | Center Hill / Grove Park / Collier / English Ave | 🟡 PARTIAL | MIXED | Strong on Center Hill/Grove Park, thin on Collier |
+| 6 | **30310** | Pittsburgh / Adair Park / Westview | ✅ **SWEPT** | **VERIFIED $180–245/sf** | 21 rows. 6 closed comps, median $224/sf. Strongest submarket |
+| 7 | **30311** | Venetian Hills / Cascade / Peyton | ✅ **SWEPT** | **Peyton Pl VERIFIED $72–88/sf**; Cascade rows ZIP-BAND | 21 rows. **Peyton cluster corrected −$60/sf, all now negative** |
+| 8 | **30315** | Lakewood Heights / Grant Park | ✅ **SWEPT** | **VERIFIED $100–150/sf** | 5 rows. Was 50% too high. 2172 Polar Rock verified on-address $191/sf |
+| 9 | **30318** | Center Hill / Grove Park / Collier / English Ave | ✅ **SWEPT** | **VERIFIED $170–220/sf** | 17 rows. 6 closed comps confirmed the band |
 | 10 | **30314** | Dixie Hills / Mozley Park / Hunter Hills | 🟢 SWEPT | **VERIFIED** | Best file. Same-street solds at $173–$221/sf |
 
 ### Tier 3 — In scope but low expected yield (mostly owner-occupied, high price)
 
 | # | ZIP | Area | Status | Comps | Notes |
 |---|---|---|---|---|---|
-| 11 | **30312** | Grant Park / Summerhill / Mechanicsville | ⬜ NOT STARTED | none | Sub-$150K likely only in Mechanicsville |
-| 12 | **30313** | English Ave / Vine City / Castleberry | ⬜ NOT STARTED | none | Small ZIP, high redevelopment churn |
-| 13 | **30336** | Southwest industrial edge | ⬜ NOT STARTED | none | Low residential density |
-| 14 | **30303** | Downtown | ⬜ NOT STARTED | none | Condo-heavy — buy box excludes most |
-| 15 | **30317** | Kirkwood / East Lake | ⬜ NOT STARTED | none | Mostly above buy box |
-| 16 | **30340** | Doraville edge | ⬜ NOT STARTED | none | Adjacent, cheap, not yet checked |
+| 11 | **30312** | Grant Park / Summerhill / Mechanicsville | ✅ **SWEPT** | ZIP-BAND $200–235/sf | 3 rows. 1 live lead (253 RDA Blvd, +$21,100). 592 Formwalt = land play |
+| 12 | **30313** | English Ave / Vine City / Castleberry | ✅ **SWEPT — ZERO** | n/a | **Condo-only market.** No SFR distress at any price |
+| 13 | **30336** | Southwest industrial edge | ✅ **SWEPT — ZERO** | n/a | All 2017–18 build, $269K–$340K. No distress exists |
+| 14 | **30303** | Downtown | ✅ **SWEPT — ZERO** | n/a | **All 29 listings are condos.** No SFR stock downtown |
+| 15 | **30317** | Kirkwood / East Lake | ✅ **SWEPT** | ZIP-BAND $230–280/sf | 3 rows + 1 REO excluded. 2675 Glenwood = uninhabitable + 0.33ac subdivision play |
+| 16 | **30340** | Doraville edge | ✅ **SWEPT — ZERO** | n/a | **Condo/townhome complexes only** under $200K. No fixer SFR |
 
 ---
 
@@ -68,4 +68,18 @@ Until all six hold, a ZIP is **PARTIAL**. I will not call a ZIP done because I f
 
 Tier 1 in numeric order → Tier 2 comps verification → Tier 3 sweep.
 
-**Current position:** Tier 1 **COMPLETE** — 30344, 30354, 30331, 30349, 30316 = **63 properties**. CSV **143 rows**, validate 0, 95 tests OK. **Next: Tier 2 comps verification — 30310, 30311, 30315, 30318.** All five Tier 1 ZIPs are ZIP-BAND only; not one has a verified sub-0.5mi sold comp. That is what Tier 2 must fix.
+**Current position: ALL 16 ZIPs SWEPT. Scope complete.**
+
+CSV **150 rows**, validate 0, 95 tests OK.
+
+| Tier | ZIPs | Properties | Outcome |
+|---|---|---|---|
+| 1 | 30344, 30354, 30331, 30349, 30316 | **64** | Where the product is. All ZIP-BAND |
+| 2 | 30310, 30311, 30315, 30318 | **64** | **Comps verified.** Peyton Place cluster killed at −$60/sf |
+| 2 | 30314 | **15** | Already VERIFIED from the earlier pass |
+| 3 | 30312, 30317 | **7** | 1 live lead, 1 land/entitlement play, 1 REO excluded |
+| 3 | 30313, 30336, 30303, 30340 | **0** | Condo-only / newer stock / no distress. Declared zero |
+
+Totals: **150 rows**, sum checks against the CSV.
+
+**Method finding:** Atlanta's distress is **concentrated, not distributed**. Four of six Tier 3 ZIPs have no SFR fixer product at all. Further ZIP hunting in Atlanta is low-yield; the remaining value is in the ~128 Tier 1/2 rows already captured, priced and contactable.
