@@ -189,3 +189,56 @@ despite large headline spreads.
 
 **Still owed:** a proper sweep of fair-condition listings in the 800-1,100 sq ft
 band. The model is now right; the inventory behind it is not yet complete.
+
+## Automation: screening is now a command, not a pass
+
+Hand-screening produced one market per pass and missed whole categories of
+house. `python -m atl_deals screen` now grades an entire market in about a
+tenth of a second and drops nothing.
+
+Files: `atl_deals/condition.py`, `atl_deals/opportunity.py`,
+`atl_deals/screener.py`, `config/buybox.memphis.json`,
+`test_screener.py` (30 tests), `docs/SCREENING.md`.
+
+### What changed in the logic
+
+The old box asked one question: does this clear MAO **at the ask**? A house
+priced $6,000 over the ceiling scored a rejection. That discards the most
+workable inventory in a market. The screener instead reports **how much
+discount is needed** and sorts into:
+
+| Band | Meaning |
+|---|---|
+| TAKE | clears at today's ask with real profit |
+| THIN | clears, but the profit does not justify the cash |
+| NEGOTIATE | needs a discount you could plausibly win |
+| VERIFY | modelled profit too large to believe |
+| WATCH | needs a discount bigger than likely |
+| PASS | unreachable, ledger only |
+
+On this market, **10 of 30 rows are NEGOTIATE needing under $17,000 off the
+ask.** Every one of those was a silent rejection under the old gate.
+
+### Not restrictive, on purpose
+
+The Memphis config removes the constraints that were excluding real deals:
+no sqft floor at all (`min_sqft: null` — size is priced by the size factor,
+not filtered), beds from 1, year built 1900, and assignment-banned listings
+**kept in** because a double close defeats the ban. Missing contact demotes a
+row, it does not hide it.
+
+### The sanity gate, and a mistake I made building it
+
+A modelled profit over $75,000 routes to VERIFY rather than the top of the
+list. The first version of that gate used "ask below 30% of ARV", which
+flagged the two best rows in Memphis — real deals here sit at 20-30% of ARV
+(993 Alaska is $27,000 on a $130,500 ARV). The guard had to be sized in
+dollars, not as a ratio. There is a regression test for it.
+
+### Current ranked output
+
+`reports/memphis_ranked_2026-12-04.csv` — 2 TAKE, 4 THIN, 10 NEGOTIATE,
+5 WATCH, 9 PASS.
+
+Top of the list: **993 Alaska St** ($27,000, profit $19,850 on a double
+close) and **250 E Alston Ave** ($25,000, $10,186).

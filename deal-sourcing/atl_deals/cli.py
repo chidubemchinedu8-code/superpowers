@@ -197,8 +197,19 @@ def cmd_postmortem(args) -> int:
     return 0
 
 
+def cmd_screen(args) -> int:
+    """Screen a market's inventory into a ranked callable CSV."""
+    from . import screener
+
+    return screener.main([
+        "--config", args.config,
+        "--listings", args.listings,
+        "--out", args.out,
+    ])
+
+
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="atl_deals", description="Atlanta wholesale deal sourcing")
+    parser = argparse.ArgumentParser(prog="atl_deals", description="Wholesale deal sourcing")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     p_run = sub.add_parser("run", help="score listings and write Sheet payload")
@@ -242,6 +253,15 @@ def main(argv: list[str] | None = None) -> int:
 
     p_post = sub.add_parser("postmortem", help="where deals actually die")
     p_post.set_defaults(func=cmd_postmortem)
+
+    p_screen = sub.add_parser(
+        "screen",
+        help="rank a market's inventory into TAKE / THIN / NEGOTIATE / WATCH / PASS",
+    )
+    p_screen.add_argument("--config", required=True, help="market config, e.g. config/buybox.memphis.json")
+    p_screen.add_argument("--listings", required=True, help="inventory CSV (address,zip,ask,sqft,...)")
+    p_screen.add_argument("--out", default=None, help="write ranked CSV here")
+    p_screen.set_defaults(func=cmd_screen)
 
     p_sample = sub.add_parser("sample", help="write the seed dataset")
     p_sample.set_defaults(func=cmd_sample)

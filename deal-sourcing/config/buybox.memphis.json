@@ -1,0 +1,109 @@
+{
+  "market": "Memphis, TN",
+  "state": "TN",
+  "_note": "Memphis config. Deliberately looser than Atlanta: no sqft floor, no size cap below 4000, beds floored at 1, and takeover of assignment-banned inventory is allowed because a double close defeats the ban.",
+  "min_beds": 1,
+  "min_beds_note": "Atlanta floored at 3. Memphis houses are small and a 2-bed at the right price still sells, so 1 is the floor and the grader decides.",
+  "max_beds": 8,
+  "min_sqft": null,
+  "min_sqft_note": "NO FLOOR. Size is priced by condition.size_factor, not excluded. A 600 sqft house that clears MAO is a deal.",
+  "max_sqft": 4000,
+  "min_arv": 40000,
+  "max_arv": 350000,
+  "min_year_built": 1900,
+  "year_built_note": "Memphis stock is genuinely old; 1900 rather than 1950 stops rule-outs that do not matter at these prices.",
+  "allowed_types": [
+    "SFR",
+    "TOWNHOUSE",
+    "CONDO"
+  ],
+  "banned_types": [
+    "MANUFACTURED",
+    "MODULAR",
+    "MOBILE",
+    "LAND"
+  ],
+  "allow_multi": false,
+  "multi_note": "Duplexes stay out until comped on income. Pricing a converted duplex off single-family $/sqft is the error that produced three false candidates in Columbus.",
+  "require_contact": false,
+  "require_contact_note": "A sourcing list is for finding deals first. Missing contact demotes a row, it does not hide it.",
+  "arv_bands": {
+    "38105": [
+      65,
+      85
+    ],
+    "38106": [
+      70,
+      90
+    ],
+    "38107": [
+      90,
+      115
+    ],
+    "38108": [
+      75,
+      100
+    ],
+    "38109": [
+      80,
+      105
+    ],
+    "38111": [
+      95,
+      125
+    ],
+    "38114": [
+      80,
+      105
+    ],
+    "38115": [
+      80,
+      100
+    ],
+    "38116": [
+      85,
+      105
+    ],
+    "38118": [
+      80,
+      100
+    ],
+    "38122": [
+      100,
+      125
+    ],
+    "38126": [
+      75,
+      95
+    ],
+    "38127": [
+      70,
+      90
+    ],
+    "38128": [
+      85,
+      105
+    ]
+  },
+  "bands_note": "Base bands only. Condition and size adjustments are applied on top by atl_deals.condition. Do not read these as finished ARVs.",
+  "underwriting": {
+    "arv_factor": 0.7,
+    "wholesale_fee": 10000,
+    "min_profit_take": 12000,
+    "min_profit_note": "Below this the deal does not justify the cash and time.",
+    "max_haircut_negotiate": 0.25,
+    "max_haircut_watch": 0.4,
+    "opening_offer_pct_of_ask": 0.7,
+    "opening_offer_note": "Open at 70% of ask and negotiate up. Never open above the ceiling.",
+    "closing_cost_double_close": 4500,
+    "closing_cost_assignment": 0,
+    "max_profit_before_verify": 75000,
+    "max_profit_note": "A modelled profit above this means the inputs are wrong, not that the deal is excellent. Real Memphis deals clear $10k-$30k; $75k+ signals a bad ARV or a condition the remarks hid."
+  },
+  "exit": {
+    "allow_assignment": true,
+    "allow_double_close": true,
+    "prefer_double_close": true,
+    "note": "Double close is the wider door in Memphis because much of the inventory bans assignment. It costs about $4,500 and needs the cash to fund rehab."
+  }
+}
