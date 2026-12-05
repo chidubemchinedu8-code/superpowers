@@ -1,0 +1,477 @@
+{
+ "4146 E 106th St": {
+  "agent": "Journey Toole",
+  "brokerage": "Keller Williams Living",
+  "phone": "440-935-9793",
+  "email": "Journey@journeyhomegroup.net",
+  "mls": "5256228",
+  "conf": "confirmed",
+  "src": "redfin listing attribution",
+  "note": "verified 2026-12-04; direct agent, not the KW switchboard"
+ },
+ "8100 Simon Ave": {
+  "agent": "Keyano Burgess",
+  "brokerage": "Lokal Real Estate, LLC",
+  "phone": "216-387-7220",
+  "email": "keyano@lokalrealestate.com",
+  "mls": "5221402",
+  "conf": "confirmed",
+  "note": " | Direct 216-387-7220, keyano@lokalrealestate.com (brokerage also 216-252-6580, marketing@lokalrealestate.com)"
+ },
+ "3641 E 104th St": {
+  "agent": "Roman B Tarnawsky",
+  "brokerage": "Lokal Real Estate, LLC",
+  "phone": "216-252-6580",
+  "email": "marketing@lokalrealestate.com",
+  "mls": "5254044",
+  "conf": "confirmed"
+ },
+ "3887 E 54th St": {
+  "agent": "",
+  "brokerage": "Realty Now, Inc.",
+  "phone": "440-316-4400 (office)",
+  "email": "",
+  "mls": "5254414",
+  "conf": "office_line",
+  "note": "Realty Now switchboard"
+ },
+ "3531 E 104th St": {
+  "agent": "Seth L Young",
+  "brokerage": "Century 21 Premiere Properties, Inc.",
+  "phone": "216-455-7677",
+  "email": "ppoffice.admin@century21.com",
+  "mls": "5174167",
+  "conf": "brokerage_email",
+  "note": "brokerage-level email"
+ },
+ "3641 E 106th St": {
+  "agent": "",
+  "brokerage": "Keller Williams Greater Metropolitan",
+  "phone": "",
+  "email": "",
+  "mls": "5240376",
+  "conf": "brokerage_only",
+  "note": "NOW PENDING at 39,900 (was 44,900)"
+ },
+ "3389 Martin Luther King Jr Dr": {
+  "agent": "Sheritha Miller",
+  "brokerage": "Howard Hanna",
+  "phone": "216-402-6776",
+  "email": "",
+  "mls": "5132819",
+  "conf": "agent_named",
+  "note": "price conflict across portals 47k/64,998/79,900 | Howard Hanna Cleveland City switchboard, ask for Sheritha Miller | CELL 216-402-6776; Solon office 440-248-3000. No business email published - call or use the Howard Hanna web form"
+ },
+ "3858 E 72nd St": {
+  "agent": "Bradley Klimek",
+  "brokerage": "Berkshire Hathaway HomeServices Professional Realty",
+  "phone": "440-487-8809",
+  "email": "brad.klimek@yahoo.com",
+  "mls": "5205505",
+  "conf": "confirmed",
+  "note": "NOW PENDING; price cut 49,000 to 29,000"
+ },
+ "13002 Maplerow Ave": {
+  "agent": "Tameka N Lewis",
+  "brokerage": "T. Lewis Realty, LLC",
+  "phone": "216-482-7882 x247",
+  "email": "therealestatelady247@gmail.com",
+  "mls": "5254393",
+  "conf": "confirmed",
+  "note": "Garfield Heights not Cleveland; REMAX shows Pending, Trulia Active - verify"
+ },
+ "13302 Durkee Ave": {
+  "agent": "Tiarra C Tucker",
+  "brokerage": "HomeSmart Real Estate Momentum LLC",
+  "phone": "216-924-9360",
+  "email": "tctucker32@gmail.com",
+  "mls": "5223680",
+  "conf": "confirmed",
+  "note": "SOLD 2026-09-22 for $105,000 - dead. Also already renovated, contradicting our note"
+ },
+ "7611 Marble Ave": {
+  "agent": "Darren T Mancuso / Noah Corapi",
+  "brokerage": "EXP Realty, LLC",
+  "phone": "814-403-0018",
+  "email": "noah@mancusohomes.com",
+  "mls": "5238227",
+  "conf": "confirmed",
+  "note": "some portals mislabel city as Loveland"
+ },
+ "7115 Park Ave": {
+  "agent": "Pete Cymbal",
+  "brokerage": "Timbervine Group",
+  "phone": "216-353-4120",
+  "email": "pete.cymbal@timbervinegroup.com",
+  "mls": "5183436",
+  "conf": "confirmed",
+  "note": "relisted 3x: 5016072 $79k / 5183436 $69.5k / now RE/MAX Haven $90k. Price drifted well above our $56k"
+ },
+ "13614 Benwood Ave": {
+  "agent": "",
+  "brokerage": "Keller Williams Living",
+  "phone": "440-318-1620 (office)",
+  "email": "",
+  "mls": "5253142",
+  "conf": "office_line",
+  "note": "$59,000. Older C21 HomeStar listing by Michael Ferrante at $30-35k offered SELLER FINANCING. Two listings - confirm which is live | Keller Williams Living switchboard"
+ },
+ "4273 E 136th St": {
+  "agent": "Tricia Hanna",
+  "brokerage": "Russell Real Estate Services",
+  "phone": "216-220-7427",
+  "email": "",
+  "mls": "5263212",
+  "conf": "agent_named",
+  "note": "NOW PENDING at $59,500. Foreclosure. 48,400 to 72,500 to 59,500"
+ },
+ "13709 Durkee Ave": {
+  "agent": "Adrian Frederick",
+  "brokerage": "Coldwell Banker Schmidt Realty",
+  "phone": "216-469-4854",
+  "email": "thefrederickteam@gmail.com",
+  "mls": "5251545",
+  "conf": "confirmed"
+ },
+ "12503 Marston Ave": {
+  "agent": "Kim Goodrick",
+  "brokerage": "Red 1 Realty, LLC",
+  "phone": "440-413-7013",
+  "email": "kim@klg-real.com",
+  "mls": "5242729",
+  "conf": "confirmed",
+  "note": "$60,000, tenant-occupied $850/mo. Another $85,000 Source One listing likely a different/old record"
+ },
+ "3619 E 76th St": {
+  "agent": "Violetta Varenkova",
+  "brokerage": "IIP Management, LLC",
+  "phone": "216-503-6300",
+  "email": "realestate@iip-management.com",
+  "mls": "5254352",
+  "conf": "confirmed",
+  "note": "sole listing of IIP Mgmt. Same agent BOUGHT it for $62,500 and is now reselling at $69,000 - she is the operator, call direct | IIP Management. Violetta Varenkova is PRESIDENT of IIP - she bought this at 62,500 and is reselling at 69,000 | IIP real-estate desk: 216-503-6300, realestate@iip-management.com (property-mgmt line is 440-261-4375)"
+ },
+ "3654 E 53rd St": {
+  "agent": "Valerie Racut",
+  "brokerage": "Keller Williams Chervenic Realty",
+  "phone": "330-474-9211",
+  "email": "ValerieRacut@kw.com",
+  "mls": "5177369",
+  "conf": "confirmed"
+ },
+ "9702 Parkview Ave": {
+  "agent": "Steven Koleno",
+  "brokerage": "Beycome Brokerage Realty LLC",
+  "phone": "804-656-5007 (office)",
+  "email": "",
+  "mls": "5217358",
+  "conf": "office_line",
+  "note": "Beycome flat-fee; Koleno is broker of record"
+ },
+ "9915 Raymond Ave": {
+  "agent": "Aliyah Woods",
+  "brokerage": "Keller Williams Greater Metropolitan",
+  "phone": "216-839-5500",
+  "email": "klrw297@kw.com",
+  "mls": "5241468",
+  "conf": "brokerage_email",
+  "note": "brokerage line only; office 216-839-5500 | Market-centre email klrw297@kw.com; ask for Aliyah Woods by name"
+ },
+ "3123 Mapledale Ave": {
+  "agent": "Jennifer Dugan",
+  "brokerage": "Howard Hanna",
+  "phone": "",
+  "email": "",
+  "mls": "",
+  "conf": "agent_named",
+  "note": "SOLD 2026-05-04 for $55,000 (-28% below list). Dead. Our $76,000 ask is 38% above that comp"
+ },
+ "2175 W 106th St": {
+  "agent": "Michelle E Davis",
+  "brokerage": "DreamTeam Realty, Inc.",
+  "phone": "216-323-0989",
+  "email": "mdavis.dreamteam@gmail.com",
+  "mls": "5210326",
+  "conf": "confirmed",
+  "note": "price drifting UP 78,000 to 89,000 | Cell 216-323-0989, office 216-616-3464, mdavis.dreamteam@gmail.com"
+ },
+ "806 E 100th St": {
+  "agent": "Tal Medy",
+  "brokerage": "Silvermetz Real Estate Corp",
+  "phone": "216-456-5009",
+  "email": "",
+  "mls": "5242352",
+  "conf": "agent_named",
+  "note": "SOLD 2026-10-02 for $79,000 at list. Dead"
+ },
+ "3525 E 110th St": {
+  "agent": "Dominique Hendricks",
+  "brokerage": "Keller Williams Greater Metropolitan",
+  "phone": "216-839-5500",
+  "email": "klrw297@kw.com",
+  "mls": "",
+  "conf": "brokerage_email",
+  "note": "$79,900. Tenant-occupied through May 2027. A second Di Lusso listing asks $80,000 | Market-centre email klrw297@kw.com; ask for Dominique Hendricks by name"
+ },
+ "710 Linn Dr": {
+  "agent": "Thomas Garuccio",
+  "brokerage": "Real of Ohio",
+  "phone": "440-754-7449",
+  "email": "Tom@GaruccioGroup.com",
+  "mls": "",
+  "conf": "confirmed",
+  "note": " | Tom@GaruccioGroup.com, 440-754-7449"
+ },
+ "4667 Avery Ave": {
+  "agent": "Cliff Louis",
+  "brokerage": "Keller Williams Greater Metropolitan",
+  "phone": "203-554-9020",
+  "email": "",
+  "mls": "5099340",
+  "conf": "confirmed",
+  "note": "DEAD + ASSIGNMENT-BLOCKED: listing says 'there is no property on this parcel, the home has been demolished' and 'NO WHOLESALES, ASSIGNMENT CONTRACTS'"
+ },
+ "3659 E 104th St": {
+  "agent": "David Leggett",
+  "brokerage": "Source One Realty LLC",
+  "phone": "216-242-1400",
+  "email": "david@sourceonerealty.com",
+  "mls": "5255163",
+  "conf": "confirmed",
+  "note": "broker-principal + property mgr, 10y experience. Price conflict 62,500 vs 74,990 across portals | Broker/owner of Source One Realty. Direct 216-242-1400, david@sourceonerealty.com"
+ },
+ "7428 Ottawa Rd": {
+  "agent": "Augusto Ramirez / Yarden Portnoy",
+  "brokerage": "Metro Space Realty",
+  "phone": "330-360-7375",
+  "email": "augustoramirezrealtor@gmail.com",
+  "mls": "5226007",
+  "conf": "confirmed",
+  "note": "newest 91,500 (older 5084294 at 85,500). Office david@metrospacerealty.com 216-509-8208"
+ },
+ "3204 W 86th St": {
+  "agent": "",
+  "brokerage": "",
+  "phone": "",
+  "email": "",
+  "mls": "",
+  "conf": "unresolved",
+  "note": "SOLD 2026-07-09 for $60,000. Not found relisted - treat as dead"
+ },
+ "3568 E 114th St": {
+  "agent": "David Sharkey",
+  "brokerage": "Progressive Urban Real Estate Co",
+  "phone": "216-533-1617",
+  "email": "dsharkey@progressiveurban.com",
+  "mls": "5129670",
+  "conf": "confirmed",
+  "note": "owner/president of PURE. Listed 139,900 then 110,000 then 89,900. Roof 2024, needs 2 furnaces. Office 216-619-9696"
+ },
+ "4097 E 127th St": {
+  "agent": "",
+  "brokerage": "HomeSmart Real Estate Momentum LLC",
+  "phone": "440-578-8058",
+  "email": "",
+  "mls": "5258680",
+  "conf": "brokerage_only",
+  "note": "NEW listing - being re-marketed at 84,900 after selling at 48,600. Our Hold tier said 'already renovated'"
+ },
+ "12806 Harvard Ave": {
+  "agent": "Bradford C Cavanaugh",
+  "brokerage": "AYS Realty",
+  "phone": "216-956-9708",
+  "email": "Brad@Aysohio.com",
+  "mls": "5258605",
+  "conf": "OUTREACH_SENT",
+  "note": "88,990, sqft conflict 2,120 vs 1,352 | Bradford C Cavanaugh direct, confirmed on a prior YS Realty listing. Office 844-297-6446, sales@aysohio.com"
+ },
+ "7213 Park Ave": {
+  "agent": "Gina Eaton",
+  "brokerage": "Howard Hanna",
+  "phone": "216-751-8550",
+  "email": "",
+  "mls": "",
+  "conf": "agent_named",
+  "note": "90,000 AS-IS. Owner of record is SECRETARY OF HUD - HUD disposition | Howard Hanna Cleveland City switchboard, ask for Gina Eaton | Shaker Heights office 216-751-8550. No business email published"
+ },
+ "12727 Benwood Ave": {
+  "agent": "",
+  "brokerage": "BHR & Associates",
+  "phone": "216-220-7886 (office)",
+  "email": "",
+  "mls": "5253416",
+  "conf": "office_line",
+  "note": "97,000, fully occupied, AS-IS, no showings until accepted offer | BHR & Associates switchboard"
+ },
+ "11709 Lenacrave Ave": {
+  "agent": "Ryan Sackman",
+  "brokerage": "Keller Williams Greater Cleveland Northeast",
+  "phone": "440-255-5500",
+  "email": "",
+  "mls": "",
+  "conf": "agent_named",
+  "note": "95,000 live; a separate EXP listing at 65,000 is PENDING. Same property, two listings | KW Greater Cleveland Northeast switchboard in Mentor | KW GCNE market centre 440-255-5500, Mentor. No email published"
+ },
+ "3749 E 69th St": {
+  "agent": "",
+  "brokerage": "McDowell Homes Real Estate Services",
+  "phone": "440-205-2000",
+  "email": "info@mcdhomes.com",
+  "mls": "5254680",
+  "conf": "brokerage_email",
+  "note": "ADDRESS SUSPECT: REMAX lists 3709 E 69th at 99,900/2,490sqft matching our row exactly. Verify street number | McDowell switchboard | McDowell office 440-205-2000, info@mcdhomes.com. REMAX shows 3709 E 69th at 99,900 - CONFIRM the street number before offering"
+ },
+ "3216 W 95th St": {
+  "agent": "Torry McJunkins",
+  "brokerage": "EXP Realty, LLC",
+  "phone": "216-469-5227",
+  "email": "torry@thecityteam.com",
+  "mls": "5245168",
+  "conf": "confirmed",
+  "note": "prior listing 5185229 by Kim Lewis/Home Equity Realty at 129,000"
+ },
+ "11502 Fairport Ave": {
+  "agent": "Oliver Moreau",
+  "brokerage": "Progressive Urban Real Estate Co",
+  "phone": "216-619-9696 (office)",
+  "email": "",
+  "mls": "5246042",
+  "conf": "office_line",
+  "note": "TIER CHANGE: fully renovated, now $189,900 and PENDING (was $100,000 fixer MLS 5167129 by Dee Wright/OPP Realty 216-400-8599 admin@osceolapp.com) | Progressive Urban switchboard"
+ },
+ "3357 W 91st St": {
+  "agent": "David Leggett",
+  "brokerage": "Source One Realty LLC",
+  "phone": "216-242-1400",
+  "email": "david@sourceonerealty.com",
+  "mls": "5261518",
+  "conf": "confirmed",
+  "note": "89,990 (was 92,990). Tenant in place $1,150/mo, newer roof/siding/windows/furnace | Same agent as 3659 E 104th - one relationship, two deals. 216-242-1400, david@sourceonerealty.com"
+ },
+ "3237 W 30th St": {
+  "agent": "Ebony B Davis",
+  "brokerage": "Plum Tree Realty, LLC",
+  "phone": "216-232-6426",
+  "email": "agentebonyd@gmail.com",
+  "mls": "",
+  "conf": "confirmed",
+  "note": "93,000, 4/1 1,204 sqft. Listing claims ARV $170,000. Newer construction nearby"
+ },
+ "12010 Farringdon Ave": {
+  "agent": "Alphadetta Briscoe",
+  "brokerage": "Keller Williams Greater Metropolitan",
+  "phone": "216-533-4307",
+  "email": "",
+  "mls": "5252574",
+  "conf": "confirmed",
+  "note": "95,000. SALE INCLUDES the vacant lot next door. New roof/siding/furnace/HWT 2023"
+ },
+ "9501 Anderson Ave": {
+  "agent": "Mash Akpo-Esambe",
+  "brokerage": "Russell Real Estate Services",
+  "phone": "440-821-4826",
+  "email": "",
+  "mls": "5243334",
+  "conf": "confirmed",
+  "note": "ASSIGNMENT-BLOCKED: Redfin mirrors 'and/or assigns will be automatically rejected' on this block. 87,900"
+ },
+ "9908 Bessemer Ave": {
+  "agent": "Christopher A Frederick",
+  "brokerage": "Coldwell Banker Schmidt Realty",
+  "phone": "216-210-7653",
+  "email": "thefrederickteam@gmail.com",
+  "mls": "5226308",
+  "conf": "confirmed",
+  "note": "price drifting 105,000 down to 88,500-89,900. Major updates done 2020s"
+ },
+ "3408 Paris Ave": {
+  "agent": "Steve Baird",
+  "brokerage": "Berkshire Hathaway HomeServices Professional Realty",
+  "phone": "440-796-2593",
+  "email": "steve.baird7@gmail.com",
+  "mls": "",
+  "conf": "confirmed",
+  "note": "115,000 estate sale. 2nd floor unit rented $1,140/mo, 1st floor needs rehab | Cell 440-796-2593, direct 440-255-1111, steve.baird7@gmail.com. Baird-Baur Team"
+ },
+ "10209 Elwell Ave": {
+  "agent": "Mason Ferrer",
+  "brokerage": "Keller Williams Legacy Group Realty",
+  "phone": "330-904-8512",
+  "email": "masonferrer@kw.com",
+  "mls": "5206008",
+  "conf": "confirmed",
+  "note": "110,000, vacant, renovated. Bought 93,958 Aug 2025"
+ },
+ "4101 Germaine Ave": {
+  "agent": "April Tomson",
+  "brokerage": "BHHS Lucien Realty",
+  "phone": "216-832-0934",
+  "email": "",
+  "mls": "",
+  "conf": "confirmed",
+  "note": "124,900 estate sale, 2/1 804 sqft but 2 more bedrooms framed upstairs. 2.5 bay garage 2015"
+ },
+ "3305 W 33rd St": {
+  "agent": "Ciji Newman",
+  "brokerage": "BHR & Associates / Brick House Realty",
+  "phone": "216-773-7969",
+  "email": "cijibrickhouse@gmail.com",
+  "mls": "5241501",
+  "conf": "confirmed",
+  "note": "130,000 AS-IS duplex, 2/1 per unit, listed 135,000 then 130,000. Office 216-220-7886"
+ },
+ "3552 W 45th St": {
+  "agent": "Justin Duffey",
+  "brokerage": "Keller Williams Greater Metropolitan",
+  "phone": "216-554-3848",
+  "email": "j.duffey@kw.com",
+  "mls": "5194225",
+  "conf": "confirmed",
+  "note": "PORTFOLIO PLAY: seller prefers bundles with 15125 Naples, 3261 E 140th, 4324 Riverside. Listing pulled Jul 2026, relisted. Tenant $1,550/mo, Sec8 certified"
+ },
+ "9514 Silk Ave": {
+  "agent": "Veronica V Marica",
+  "brokerage": "CENTURY 21 DePiero & Associates",
+  "phone": "440-842-7010",
+  "email": "topc21ohioagent@aol.com",
+  "mls": "5252043",
+  "conf": "confirmed",
+  "note": "139,000 fixer. New roof 2026, new garage/porch/deck/doors already paid. Mobile 440-212-4950"
+ },
+ "3185 W 58th St": {
+  "agent": "Michael Magno",
+  "brokerage": "Keller Williams Living",
+  "phone": "",
+  "email": "",
+  "mls": "5238299",
+  "conf": "agent_named",
+  "note": "89,000 (cut from 99,000). SHORT SALE subject to lender approval. Cash only, END BUYERS ONLY, no wholesalers. Assignment dead on arrival"
+ },
+ "2166 W 93rd St": {
+  "agent": "Tera Somogyi",
+  "brokerage": "Keller Williams Living",
+  "phone": "561-901-9331",
+  "email": "",
+  "mls": "5233606",
+  "conf": "confirmed",
+  "note": "PRICE CONFLICT: 99,995/109,995/110,000/125,000 across portals. Crexi markets as 8% CAP multifamily at $110,000"
+ },
+ "3646 Independence Rd": {
+  "agent": "",
+  "brokerage": "Realuxe Ohio",
+  "phone": "216-346-5560 (office)",
+  "email": "",
+  "mls": "5219490",
+  "conf": "office_line",
+  "note": "THE MISSING PRICE IS NOW KNOWN: 75,000 (also 5176856, 2,578 sqft not 1,510). Updaed tier decision needed | Realuxe Ohio switchboard"
+ },
+ "4403 Fenwick Ave": {
+  "agent": "Charles D Medalie",
+  "brokerage": "ListWithFreedom",
+  "phone": "855-456-4945",
+  "email": "cmedalie@listwithfreedom.com",
+  "mls": "5206014",
+  "conf": "confirmed",
+  "note": "Flat-fee listing service, 290-315 DOM across two listings, cut 129,000 -> 108,900 -> 98,900. Ohio City. As-is, renovation plans included, central air, taxes 361-684/yr."
+ }
+}
