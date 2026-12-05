@@ -126,3 +126,66 @@ would a contractor charge?* Under $25/sq ft - likely a deal. At $40/sq ft or
 more - walk.
 
 Sheet columns R, S, T carry this per row. Verified after write.
+
+## CORRECTION: condition and size were both missing
+
+The client caught a real screening failure: the sweep pulled only
+fixer-upper and under-$100k feeds, so fair-condition underpriced houses were
+never in the sample, and every house was modelled as a shell.
+
+Re-screening found a **second** error underneath it. The model used a flat
+ZIP $/sf, which is the ZIP *average* and is dragged down by big houses.
+Small houses sell at a large premium per square foot.
+
+**Evidence, all 38109, all 800-916 sq ft:**
+
+| Address | State | Price | $/sf |
+|---|---|---|---|
+| 3953 McCain Rd | sold as shell | $54,900 | $69 |
+| 3981 Maynard Dr | sold as shell | $55,000 | $64 |
+| 3759 McCain Rd | sold as shell | $65,000 | $72 |
+| 3867 W Valley Cir | asking | $87,000 | $95 |
+| 3759 McCain Rd | **remodeled ask** | $130,000 | $145 |
+| 3981 Hammett Dr | **remodeled ask** | $134,000 | $150 |
+| 3759 McCain Rd | **remodeled ask** | $140,000 | $156 |
+
+The same 899 sq ft house on McCain Rd sold as a shell for $65,000 and now
+lists remodeled at $130,000-$140,000. The ZIP median of ~$91/sf understated
+a renovated 900 sq ft house by about 65%.
+
+### Corrected model (`memphis/model.py`)
+
+```
+ARV    = sqft x ZIP band x size_factor(sqft)
+profit = 0.70 x ARV - (sqft x tier_rehab) - ask - 4,500
+```
+
+Size factor: <=900sf 1.60, <=1,100 1.45, <=1,300 1.30, <=1,400 1.00,
+<=1,700 0.92, <=2,000 0.85, else 0.78.
+
+Tier rehab: TURNKEY $10/sf, FAIR $20, LIGHT $30, DISTRESSED $45, SHELL $60.
+
+### Result: 9 of 23 pass a double close
+
+| Address | Ask | Sqft | Tier | Profit low-high |
+|---|---|---|---|---|
+| 993 Alaska St | $27,000 | 1,000 | LIGHT | **$29,850-$55,225** |
+| 3044 Green Rd | $29,999 | 840 | LIGHT | $15,565-$39,085 |
+| 80 E Bodley Ave | $39,900 | 1,067 | LIGHT | $10,230-$37,306 |
+| 119 Dove Ave | $30,949 | 1,092 | LIGHT | $9,378-$31,545 |
+| 432 W Peebles Rd | $42,000 | 1,041 | LIGHT | $6,799-$33,215 |
+| 743 S Prescott St | $65,000 | 1,137 | FAIR | $6,054-$37,094 |
+| 941 Jehl Ave | $35,000 | 1,330 | LIGHT | $4,390-$27,665 |
+| 2495 Winnona Ave | $39,900 | 1,050 | LIGHT | $4,031-$30,675 |
+| 250 E Alston Ave | $25,000 | 1,299 | DISTRESSED | $702-$24,344 |
+
+### What this changes about the buy box
+
+**Small + fair condition is the profitable shape**, not cheap + distressed.
+Rehab scales with square footage while $/sf falls, so a small tired house
+wins both ways and a big shell loses both ways. That is why 1240 Louisville
+(1,879sf) and 1785 Homedale (1,887sf) both go negative on the corrected math
+despite large headline spreads.
+
+**Still owed:** a proper sweep of fair-condition listings in the 800-1,100 sq ft
+band. The model is now right; the inventory behind it is not yet complete.
