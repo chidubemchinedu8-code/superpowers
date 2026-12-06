@@ -1,0 +1,14 @@
+# EXHAUSTED capture of Zillow 38117 under $100k (1 result total, chunk 0, End of matching results)
+# URL: https://www.zillow.com/memphis-tn-38117/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$79,900](https://www.zillow.com/homedetails/1485-Sea-Isle-Rd-Memphis-TN-38117/42210964_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **969** sqft
+
+House for sale
+[1485 Sea Isle Rd, Memphis, TN 38117](https://www.zillow.com/homedetails/1485-Sea-Isle-Rd-Memphis-TN-38117/42210964_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Price cut: $10,000 (11/24)

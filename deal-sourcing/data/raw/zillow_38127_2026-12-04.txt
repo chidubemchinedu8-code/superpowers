@@ -1,0 +1,97 @@
+# PARTIAL capture of Zillow 38127 under $100k (138 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38127/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$80,000](https://www.zillow.com/homedetails/3672-Belleau-St-Memphis-TN-38127/42225793_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,134** sqft
+
+House for sale
+[3672 Belleau St, Memphis, TN 38127](https://www.zillow.com/homedetails/3672-Belleau-St-Memphis-TN-38127/42225793_zpid/)
+TALLY REAL ESTATE GROUP, LLC. Listing provided by MAAR
+More
+Functional single-level layout
+
+- [$81,500](https://www.zillow.com/homedetails/2495-Hargrove-Ave-Memphis-TN-38127/42228263_zpid/)
+
+  - **3** bds
+  - **3** ba
+  - **1,401** sqft
+
+House for sale
+[2495 Hargrove Ave, Memphis, TN 38127](https://www.zillow.com/homedetails/2495-Hargrove-Ave-Memphis-TN-38127/42228263_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Plenty of living space
+
+- [$49,000](https://www.zillow.com/homedetails/2055-Burnham-Ave-Memphis-TN-38127/42225801_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **1,574** sqft
+
+House for sale
+[2055 Burnham Ave, Memphis, TN 38127](https://www.zillow.com/homedetails/2055-Burnham-Ave-Memphis-TN-38127/42225801_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+
+- [$52,000](https://www.zillow.com/homedetails/3506-Kensett-Dr-Memphis-TN-38127/42225693_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,025** sqft
+
+House for sale
+[3506 Kensett Dr, Memphis, TN 38127](https://www.zillow.com/homedetails/3506-Kensett-Dr-Memphis-TN-38127/42225693_zpid/)
+REALHOME SERVICES & SOLUTIONS,. Listing provided by MAAR
+More
+Good curb appeal
+
+- [$80,000](https://www.zillow.com/homedetails/2508-Durham-Ave-Memphis-TN-38127/42224712_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,214** sqft
+
+House for sale
+[2508 Durham Ave, Memphis, TN 38127](https://www.zillow.com/homedetails/2508-Durham-Ave-Memphis-TN-38127/42224712_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Convenient one-level living
+
+- [$65,000](https://www.zillow.com/homedetails/1854-The-Oaks-Ave-Memphis-TN-38127/42222609_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,146** sqft
+
+House for sale
+[1854 The Oaks Ave, Memphis, TN 38127](https://www.zillow.com/homedetails/1854-The-Oaks-Ave-Memphis-TN-38127/42222609_zpid/)
+GROOME & CO.. Listing provided by MAAR
+More
+11 hours ago
+
+- [$99,900](https://www.zillow.com/homedetails/2446-Durham-Dr-Memphis-TN-38127/42224702_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,248** sqft
+
+For sale by owner
+[2446 Durham Dr, Memphis, TN 38127](https://www.zillow.com/homedetails/2446-Durham-Dr-Memphis-TN-38127/42224702_zpid/)
+More
+Hardwood floors throughout
+
+- [$54,900](https://www.zillow.com/homedetails/4171-Cliffdale-St-Memphis-TN-38127/42224566_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,223** sqft
+
+House for sale
+[4171 Cliffdale St, Memphis, TN 38127](https://www.zillow.com/homedetails/4171-Cliffdale-St-Memphis-TN-38127/42224566_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)

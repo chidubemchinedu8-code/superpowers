@@ -1,0 +1,85 @@
+# PARTIAL capture of Zillow 38116 under $100k (20 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38116/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$65,000](https://www.zillow.com/homedetails/890-Craft-Rd-Memphis-TN-38116/42253671_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **2,999** sqft
+
+House for sale
+[890 Craft Rd, Memphis, TN 38116](https://www.zillow.com/homedetails/890-Craft-Rd-Memphis-TN-38116/42253671_zpid/)
+SELL YOUR HOME SERVICES LLC, Daniel Demers. Listing provided by My State MLS
+More
+Price cut: $24,900 (11/24)
+
+- [$69,900](https://www.zillow.com/homedetails/5443-Whitworth-St-Memphis-TN-38116/42262421_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,198** sqft
+
+House for sale
+[5443 Whitworth St, Memphis, TN 38116](https://www.zillow.com/homedetails/5443-Whitworth-St-Memphis-TN-38116/42262421_zpid/)
+More
+Eat-in kitchen
+
+- [$69,900](https://www.zillow.com/homedetails/4254-Sidney-Rd-Memphis-TN-38116/42254402_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,144** sqft
+
+House for sale
+[4254 Sidney Rd, Memphis, TN 38116](https://www.zillow.com/homedetails/4254-Sidney-Rd-Memphis-TN-38116/42254402_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (11/19)
+
+- [$65,000](https://www.zillow.com/homedetails/5433-Loch-Lomond-Rd-Memphis-TN-38116/42262304_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,109** sqft
+
+House for sale
+[5433 Loch Lomond Rd, Memphis, TN 38116](https://www.zillow.com/homedetails/5433-Loch-Lomond-Rd-Memphis-TN-38116/42262304_zpid/)
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $25,000 (11/27)
+
+- [$82,500](https://www.zillow.com/homedetails/5039-Childs-Dr-Memphis-TN-38116/42260191_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,136** sqft
+
+House for sale
+[5039 Childs Dr, Memphis, TN 38116](https://www.zillow.com/homedetails/5039-Childs-Dr-Memphis-TN-38116/42260191_zpid/)
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+More
+All brick
+
+- [$74,900](https://www.zillow.com/homedetails/5423-Lexie-St-Memphis-TN-38116/42262373_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **964** sqft
+
+House for sale
+[5423 Lexie St, Memphis, TN 38116](https://www.zillow.com/homedetails/5423-Lexie-St-Memphis-TN-38116/42262373_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (11/14)
+
+- [$89,900](https://www.zillow.com/homedetails/5597-Loch-Lomond-Rd-Memphis-TN-38116/42262340_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **975** sqft
+
+House for sale
+[5597 Loch Lomond Rd, Memphis, TN 38116](https://www.zillow.com/homedetails/5597-Loch-Lomond-Rd-Memphis-TN-38116/42262340_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+86 days on Zillow

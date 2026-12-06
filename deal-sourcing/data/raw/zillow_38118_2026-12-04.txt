@@ -1,0 +1,86 @@
+# PARTIAL capture of Zillow 38118 under $100k (29 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38118/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$89,900](https://www.zillow.com/homedetails/3958-Bishops-Bridge-Rd-Memphis-TN-38118/42202044_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,553** sqft
+
+House for sale
+[3958 Bishops Bridge Rd, Memphis, TN 38118](https://www.zillow.com/homedetails/3958-Bishops-Bridge-Rd-Memphis-TN-38118/42202044_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+
+- [$46,000](https://www.zillow.com/homedetails/4721-Queens-Lace-Ct-56-Memphis-TN-38118/456195796_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **1,079** sqft
+
+Condo for sale
+[4721 Queens Lace Ct #56, Memphis, TN 38118](https://www.zillow.com/homedetails/4721-Queens-Lace-Ct-56-Memphis-TN-38118/456195796_zpid/)
+C21 PATTERSON & ASSOC. REAL ES. Listing provided by MAAR
+More
+Ample natural light throughout
+
+- [$49,900](https://www.zillow.com/homedetails/3451-Birdsong-Ferry-Rd-Memphis-TN-38118/42234820_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,002** sqft
+
+House for sale
+[3451 Birdsong Ferry Rd, Memphis, TN 38118](https://www.zillow.com/homedetails/3451-Birdsong-Ferry-Rd-Memphis-TN-38118/42234820_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+
+- [$74,900](https://www.zillow.com/homedetails/3433-Beech-Grove-Rd-Memphis-TN-38118/42234782_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,260** sqft
+
+House for sale
+[3433 Beech Grove Rd, Memphis, TN 38118](https://www.zillow.com/homedetails/3433-Beech-Grove-Rd-Memphis-TN-38118/42234782_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+
+- [$95,000](https://www.zillow.com/homedetails/3562-Fuller-Rd-Memphis-TN-38118/42231197_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,901** sqft
+
+House for sale
+[3562 Fuller Rd, Memphis, TN 38118](https://www.zillow.com/homedetails/3562-Fuller-Rd-Memphis-TN-38118/42231197_zpid/)
+BESPOKE REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (11/17)
+
+- [$59,900](https://www.zillow.com/homedetails/4797-Myrlen-Way-Memphis-TN-38118/42236565_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,685** sqft
+
+Townhouse for sale
+[4797 Myrlen Way, Memphis, TN 38118](https://www.zillow.com/homedetails/4797-Myrlen-Way-Memphis-TN-38118/42236565_zpid/)
+ONE STOP GLOBAL REALTY. Listing provided by MAAR
+More
+Private fenced-in patio
+
+- [$89,900](https://www.zillow.com/homedetails/4528-Sugar-Creek-Rd-Memphis-TN-38118/42234545_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,046** sqft
+
+House for sale
+[4528 Sugar Creek Rd, Memphis, TN 38118](https://www.zillow.com/homedetails/4528-Sugar-Creek-Rd-Memphis-TN-38118/42234545_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+388 days on Zillow
