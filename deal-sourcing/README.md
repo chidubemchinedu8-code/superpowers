@@ -1,10 +1,10 @@
 # ATL Wholesale Deal Sourcing
 
-An on-market deal sourcing engine for Atlanta wholesale: it ingests listings from
-an MLS/RESO feed or a CSV export, scores how motivated each seller is, prices the
-ARV from nearby sold comps, applies the IBUYHOMES acquisition criteria rule by
-rule, underwrites a max allowable offer, checks contact compliance, and publishes
-a ranked pipeline to Google Sheets.
+An on-market deal sourcing engine for Memphis wholesale. It ingests listings
+**from public listing sites only** — no MLS, no RESO feed — parses each listing's
+description for the language that kills an assignment, prices ARV from the ZIP's
+own sold-comp band, states the rehab budget a spread can absorb (never what work
+costs), and publishes a ranked worklist plus a per-ZIP matrix to Google Sheets.
 
 Zero dependencies. Python 3.11+, stdlib only.
 
@@ -33,50 +33,80 @@ python3 -m unittest discover tests
 | `out/run_log.csv` | counts and method |
 | `out/run.json` | the same tabs as connector-ready JSON |
 
-## Live data
+## Live data: public sources only
 
-The engine reads whatever you are licensed to read. It does not scrape portals.
+There is **no MLS and no RESO feed.** Do not add one back. The inventory comes
+from public listing sites, and the pipeline is built around what those sites
+actually publish.
+
+### What each source is for
+
+Audited against Memphis, December 2026. Recorded here so nobody re-runs the
+dead ones.
+
+| Source | URL pattern | Verdict |
+|---|---|---|
+| **Redfin** | `redfin.com/zipcode/<ZIP>/filter/max-price=<N>k` | **Primary.** Carries days-on-market inline ("Listed 2 days"), the full remarks paragraph, and a stable per-listing URL — the three things a verified, dated row needs. |
+| **Homes.com** | `homes.com/memphis-tn/<ZIP>/under-<N>k/` | **Primary.** Deepest inventory (74 homes in 38108 under $100k vs Realtor's 18). Prints price drops and the assignment bans verbatim. |
+| **Xome** | `xome.com/realestate/tn/memphis/<ZIP>` | **Works.** Adds the auction/traditional split per ZIP. The *city* path is worthless — it returns national listings — so always go ZIP-scoped. |
+| **Foreclosure.com** | `foreclosure.com/listings/memphis-tn/` | **Works, richest channel.** 5,494 Memphis listings split by channel: bank-owned 344, shadow inventory 266, preforeclosure 410, sheriff sales 131, city-owned 1,186, auctions 256, short sales 93. Syndicates Hubzu/HUD/Fannie/Freddie, so it stands in for those sites. |
+| **Realtor.com** | `realtor.com/realestateandhomes-search/<ZIP>/type-single-family-home/price-na-<N>k` | **Works, but under-reports.** Fine for confirming a specific address; never treat its count as the market. Detail pages remain the best DOM source ("87 days on Realtor.com"). |
+
+**Failed — do not retry:** movoto, coldwellbankerhomes, century21, estately,
+point2homes, hudhomestore.gov, auction.com, `hubzu.com/realestate/tn/memphis`.
+Trulia ignores price filters; Zillow keeps dead listings.
+
+### Capture, then parse
+
+Portal pages are **not** reachable from this environment — outbound requests are
+allowlisted, so a script that calls `urlopen` on Homes.com dies at the TLS
+handshake. A "scraper" here would return zero rows and the screen would look
+healthy on an empty market. So the pipeline splits at the boundary that is real:
 
 ```bash
-export RESO_BASE_URL="https://api.mlsgrid.com/v2/Property"
-export RESO_API_KEY="..."                 # sent as Authorization: Bearer
-export RESO_FILTER="StandardStatus eq 'Active' and StandardStatus ne 'Closed'"
-python3 -m atl_deals run --reso
+# 1. capture the page text (whatever fetches pages), one file per ZIP per source
+#    data/raw/redfin_38108_2026-12-04.txt
+#    data/raw/xome_38108_2026-12-04.txt
+
+# 2. parse it — deterministic, re-runnable from the repo
+python3 -m atl_deals ingest --capture "data/raw/redfin_*.txt" --out data/inventory_from_public.csv
+
+# 3. screen as usual
+python3 -m atl_deals screen --config config/buybox.memphis.json \
+    --listings data/inventory_from_public.csv --out reports/memphis_ranked.csv
 ```
 
-Your RESO endpoint may want a subscription key instead of a bearer token:
+The filename prefix selects the parser (`redfin_`, `xome_`). Merging is by
+normalised address, ignoring the street suffix so `1550 Oakwood St` and
+`1550 Oakwood Street` collapse.
 
-```bash
-export RESO_AUTH_HEADER="Ocp-Apim-Subscription-Key"
-export RESO_API_KEY="..."
-```
+### Why the description text is the whole ballgame
 
-**Fixture mode** (offline, and how the tests prove the adapter works):
+The first Memphis inventory had **890 rows with a completely empty `remarks`
+column**. The assignment screen had nothing to read, and every row passed by
+default. That is not a cosmetic gap:
 
-```bash
-python3 -m atl_deals run --fixture data/reso_property.sample.json
-```
+> "No seller financing. **No assignable offers.**" — Homes.com, 1633 Orr St
 
-**CSV mode** accepts RESO-flat exports, portal exports, and our own column
-names. Headers are matched fuzzily (`ListPrice`, `list_price`, `Price`,
-`ListingPrice` all land in the same field), so a portal download usually works
-as-is:
+A wholesaler who signs that contract has bought a house, not a spread. The
+original lexicon missed that exact phrasing, so the deal came back assignable.
+`remarks.screen_remarks()` now reports three levels:
 
-```bash
-python3 -m atl_deals run --csv ~/Downloads/export.csv
-```
+| Level | Meaning | Effect |
+|---|---|---|
+| **hard fail** | "no assignable offers", "no wholesalers", "not assignable", "end buyer must sign" | Cannot be assigned. Drop it. |
+| **restriction** | "no seller financing", "cash only", "owner occupants only" | Assignable in theory, your exit is gone. Rank it down. |
+| **unknown** | no description, or under 40 characters | *Not* a clean bill of health. Never counts as assignable. |
 
-To add a feed, write one adapter that returns `Listing` objects and pass them to
-`pipeline.run()`. See `atl_deals/reso.py` for the smallest possible example.
+`screen` stamps `assignable`, `assign_blockers`, and `assign_restrictions` onto
+every row, so a hard fail is visible in the CSV and cannot be quietly ranked.
 
 ### Coverage, honestly
 
 "Every niche syndication" is a licensing question, not a coding question. Any
-feed you can lawfully read can be added as an adapter in an afternoon. What this
-tool won't do is bypass a portal's terms to harvest contact data — that is how
-wholesalers get their numbers shut off and their deals unwound. Build the feed
-list from sources you're authorized for: your MLS, IDX/BROKER reciprocity,
-`RESO Web API`, and FSBO feeds that publish seller contact by design.
+public page you can lawfully read can be captured and parsed. What this tool
+won't do is bypass a portal's terms to harvest contact data — that is how
+wholesalers get their numbers shut off and their deals unwound.
 
 ## The buy box (from your acquisition criteria)
 
@@ -223,7 +253,8 @@ keeps the model honest. See `STANDARDS.md` §4 for the open questions
 atl_deals/
   core.py        normalized Listing/Comp/Deal dataclasses, parsing helpers
   ingest.py      CSV ingestion with header aliasing
-  reso.py        RESO Web API (OData) adapter + fixture loader
+  ingest_public.py  capture-then-parse for Redfin/Xome/Homes.com pages
+  remarks.py     assignment-block screen: hard fail vs restriction vs unknown
   distress.py    motivation scoring
   comps.py       comp selection + ARV estimation
   buybox.py      rule engine + underwriting

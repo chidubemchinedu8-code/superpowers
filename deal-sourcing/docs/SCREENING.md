@@ -34,6 +34,50 @@ answers *how much discount is required*, and never throws a row away.
 under $17,000 off the ask. Under the old gate every one of those was a
 rejection. They are the actual business.
 
+## Where the listings come from
+
+Public sources only. There is no MLS and no RESO feed, and that is a settled
+decision rather than a missing credential — see the source table in `README.md`
+for which sites work and which are dead.
+
+```bash
+python -m atl_deals ingest --capture "data/raw/redfin_*.txt" --out data/inventory_from_public.csv
+```
+
+Capture-then-parse, not scrape: portal pages are unreachable from the execution
+environment, so the parser runs on saved page text and the run is reproducible
+from the repo. Parsing is where the traps are, all of them live at least once:
+
+- **The description is the point.** 890 of the first 890 Memphis rows carried an
+  empty `remarks` field, which means the assignment screen was reading nothing
+  and passing everything. `ingest` now refuses to write an inventory with no
+  remarks parsed.
+- **Never split a description on `$`.** Remarks quote the rent ("leased at
+  $1,045 per month") and the ban on assignment usually follows it. Splitting on
+  the dollar sign cut "No wholesalers" off the end of a real listing and turned
+  a blocked deal into an assignable one.
+- **Bound each tile.** A fixed read window steals the next listing's "Listed 2
+  days" and invents days-on-market for a property that stated none.
+- **Never read "7,405 sq ft lot" as living area.** ARV is `sqft × band`, so the
+  parcel size would multiply every ARV by six. Lot figures are rejected; a tile
+  with no stated house size yields 0, not a guess.
+
+## Was it actually assignable?
+
+A spread you cannot assign is not a deal. `remarks.screen_remarks()` sorts the
+description into three levels, and `screen` writes them to three columns
+(`assignable`, `assign_blockers`, `assign_restrictions`):
+
+| Level | Examples | What it means |
+|---|---|---|
+| hard fail | no assignable offers · no wholesalers · not assignable · end buyer must sign · direct buyers only | The contract cannot be transferred. Drop it. |
+| restriction | no seller financing · cash only · owner occupants only | Assignable in theory; the exit you priced is gone. |
+| unknown | no description, or under 40 characters | **Not** approval. A blank description never passes as assignable. |
+
+The distinction matters because "no creative financing" and "no assignable
+offers" appear in the same sentence on the same site, and only one of them stops
+you closing.
+
 ## Why rehab is NOT modelled
 
 Rehab is the operator's number. This tool does not estimate it, deduct it, or

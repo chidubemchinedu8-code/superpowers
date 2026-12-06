@@ -208,6 +208,46 @@ def cmd_screen(args) -> int:
     ])
 
 
+def cmd_ingest(args) -> int:
+    """Parse captured public-portal pages into an inventory CSV."""
+    from . import ingest_public
+
+    caps = []
+    for pat in args.capture:
+        caps.extend(sorted(Path().glob(pat)) if any(c in pat for c in "*?[") else [Path(pat)])
+    if not caps:
+        print("no capture files matched", file=sys.stderr)
+        return 1
+
+    listings: list = []
+    for c in caps:
+        got = ingest_public.parse_capture(c)
+        print(f"  {c.name:44s} {len(got):4d} listings")
+        listings.extend(got)
+    if not listings:
+        print("parsed zero listings -- refusing to write an empty inventory", file=sys.stderr)
+        return 1
+
+    merged, stats = ingest_public.merge(listings)
+    rows = ingest_public.to_rows(merged)
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    import csv as _csv
+    with out.open("w", newline="", encoding="utf-8") as fh:
+        w = _csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+
+    # Assert the load-bearing column is actually populated: a fieldname or parse
+    # mismatch blanks remarks silently, and a blank remarks column means every
+    # deal passes the assignment screen by default.
+    assert any(r["remarks"].strip() for r in rows), "no remarks parsed -- assignment screen would be blind"
+    print(f"merged {stats['in']} -> {stats['out']} by address "
+          f"({stats['merged']} merged, {stats['with_remarks']} carry remarks)")
+    print(f"wrote {out} ({len(rows)} rows)")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="atl_deals", description="Wholesale deal sourcing")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -253,6 +293,12 @@ def main(argv: list[str] | None = None) -> int:
 
     p_post = sub.add_parser("postmortem", help="where deals actually die")
     p_post.set_defaults(func=cmd_postmortem)
+
+    p_ing = sub.add_parser("ingest", help="parse captured portal pages into inventory")
+    p_ing.add_argument("--capture", nargs="+", required=True,
+                       help="captured page text; globs ok, e.g. 'data/raw/redfin_38108_*.txt'")
+    p_ing.add_argument("--out", default=str(DATA / "inventory_from_public.csv"))
+    p_ing.set_defaults(func=cmd_ingest)
 
     p_screen = sub.add_parser(
         "screen",

@@ -24,7 +24,7 @@ import json
 from dataclasses import asdict
 from pathlib import Path
 
-from . import condition, opportunity
+from . import condition, opportunity, remarks
 from .dedupe import merge_rows
 from .condition import ConditionModel
 
@@ -128,7 +128,8 @@ def screen(cfg: dict, rows: list[dict]) -> tuple[list[opportunity.Opportunity], 
 # ---------------------------------------------------------------------------
 
 HEADERS = [
-    "band", "status", "status_evidence", "address", "zip", "ask", "sqft", "beds",
+    "band", "assignable", "assign_blockers", "assign_restrictions",
+    "status", "status_evidence", "address", "zip", "ask", "sqft", "beds",
     "tier", "tier_reason",
     "arv_low", "arv_high", "rehab_budget", "ceiling_assign", "ceiling_double_close",
     "profit_assign", "profit_double_close", "discount_needed", "exit_mode",
@@ -140,8 +141,12 @@ def to_rows(opps: list[opportunity.Opportunity], src: dict[str, dict]) -> list[d
     rows = []
     for o in opps:
         s = src.get(o.address, {})
+        a = remarks.screen_remarks(s.get("remarks", ""))
         rows.append({
             "band": o.band,
+            "assignable": a["assignable"],
+            "assign_blockers": "|".join(a["blockers"]),
+            "assign_restrictions": "|".join(a["restrictions"]),
             "status": o.status,
             "status_evidence": o.status_evidence,
             "address": o.address,

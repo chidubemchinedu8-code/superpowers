@@ -133,34 +133,37 @@
   ],
   "assignment_blockers": {
     "_note": "HARD FAIL. If any of these appear in the MLS remarks, the deal cannot be assigned. Found live on Cleveland MLS 5224461, which the operator's directive did not screen for.",
-    "severity": "fail",
+    "severity": "hard_fail",
     "terms": [
-      "no assignments",
+      "no assignable offers",
+      "not assignable",
       "no assignment",
+      "no assignments",
       "will not assign",
       "assignment not permitted",
+      "cannot be assigned",
+      "cannot assign",
+      "may not assign",
+      "not be assigned",
+      "shall not assign",
+      "no assignable contract",
+      "no assignment of contract",
+      "no contract transfers",
+      "no transfer of contract",
+      "contract assignments",
       "no wholesale contracts",
       "no wholesaling",
-      "not assignable",
-      "direct buyers only",
-      "principal buyers only",
-      "owner occupants only",
-      "no investors",
       "no wholesalers",
       "no third party",
       "no third-party",
-      "cannot be assigned",
-      "no assignable contract",
-      "may not assign",
-      "cannot assign",
-      "not be assigned",
-      "shall not assign",
-      "no transfer of contract",
-      "no contract transfers",
-      "no assignment of contract",
       "assignee must be the end buyer",
       "end buyer must sign",
-      "signed by the end buyer"
+      "signed by the end buyer",
+      "direct buyers only",
+      "principal buyers only",
+      "no assignment fee",
+      "no double close",
+      "no double closing"
     ],
     "companion_warnings": {
       "_note": "Not blockers by themselves, but each removes leverage.",
@@ -169,6 +172,31 @@
         "proof of funds required",
         "cash or hard money",
         "sold strictly as-is"
+      ]
+    },
+    "financing_restrictions": {
+      "_note": "Severe but not a hard fail: the contract may still be assignable to a cash buyer. Removes your exit though.",
+      "severity": "severe",
+      "terms": [
+        "no seller financing",
+        "seller financing not available",
+        "no owner financing",
+        "no creative financing",
+        "no creative finance offers",
+        "no creative finance",
+        "cash only",
+        "no financing",
+        "conventional financing only"
+      ]
+    },
+    "crowd_restrictions": {
+      "_note": "Restricts who may buy. A wholesaler generally cannot close as the end buyer.",
+      "severity": "severe",
+      "terms": [
+        "owner occupants only",
+        "no investors",
+        "primary residence only",
+        "no investor offers"
       ]
     }
   }

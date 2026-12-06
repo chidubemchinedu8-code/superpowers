@@ -127,3 +127,61 @@ class RealListingTapGapTests(unittest.TestCase):
             "Cash or hard money only. Easy to show."
         )
         self.assertFalse(blocked, hits)
+
+
+class PortalPhrasingTest(unittest.TestCase):
+    """The exact strings the public portals print, verbatim.
+
+    These are copied from live Homes.com and Redfin descriptions on Memphis
+    38108 listings. "No assignable offers" is the single most common phrasing on
+    Homes.com and it slipped through the original lexicon as assignable.
+    """
+
+    HARD = [
+        "No seller financing. No assignable offers.",
+        "No wholesalers, no creative financing.",
+        "No wholesalers, contract assignments, or seller financing.",
+        "No sellers financing, no wholesalers, no creative financing",
+        "Tenant occupied - please do not disturb the tenant. No wholesalers, contract assign",
+        "No assignable offers",
+    ]
+
+    def test_homes_com_phrasing_is_a_hard_fail(self):
+        for text in self.HARD:
+            with self.subTest(text=text):
+                blocked, hits = remarks.assignment_blocked(text)
+                self.assertTrue(blocked, f"{text!r} should block assignment")
+
+    def test_financing_ban_alone_does_not_block_assignment(self):
+        # A cash buyer can still close and assign: severe, not fatal.
+        blocked, _ = remarks.assignment_blocked("No creative finance offers.")
+        self.assertFalse(blocked)
+
+    def test_financing_ban_is_reported_as_a_restriction(self):
+        found = remarks.screen_remarks("No creative finance offers.")["restrictions"]
+        self.assertTrue(found)
+
+    def test_owner_occupant_only_is_a_restriction(self):
+        r = remarks.screen_remarks("Owner occupants only. Nice brick ranch, move in ready.")
+        self.assertIn("owner occupants only", r["restrictions"])
+
+    def test_overlapping_terms_are_not_double_counted(self):
+        r = remarks.screen_remarks("No creative finance offers. Solid brick ranch, needs work.")
+        self.assertEqual(len(r["restrictions"]), 1, r["restrictions"])
+
+    def test_blank_description_is_unknown_not_clean(self):
+        # A missing description is not a permission slip.
+        for blank in ("", "   ", "N/A"):
+            with self.subTest(blank=blank):
+                self.assertIsNone(remarks.screen_remarks(blank)["assignable"])
+
+    def test_a_real_description_with_no_ban_is_assignable(self):
+        r = remarks.screen_remarks(
+            "Solid brick ranch, needs cosmetics throughout, priced to sell fast."
+        )
+        self.assertTrue(r["assignable"])
+        self.assertEqual(r["blockers"], [])
+
+    def test_rehab_language_does_not_imply_assignment_ban(self):
+        r = remarks.screen_remarks("Requires a medium rehab. Bring your vision and your contractor.")
+        self.assertTrue(r["assignable"])
