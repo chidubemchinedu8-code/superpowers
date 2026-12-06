@@ -10,7 +10,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1563 Maplewood St,38108,25000,768,2,,,
 1592 Sydney St,38108,19000,993,2,active,"Live on Homes.com and a FSBO aggregator, $19,000 to $20,000 depending on source, 2bd/1ba 993sf.","price differs by source, confirm on the call"
 2356 Dexter Ave,38108,30000,1895,3,,,
-2331 Staten Ave,38108,29500,1148,4,,,need complete renovation
+2331 Staten Ave,38108,29500,1148,4,active,"ACTIVE $29,500 after an $11,000 drop, 1,148sqft, 4bd/1ba, REMAX Experts agent Christine Abston","Needs complete renovation. Redfin estimate $67,485 and rent estimate $1,090."
 2396 Golden Ave,38108,35000,1525,3,,,
 891 Meagher St,38108,9900,1080,2,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",new listing
 2396 Vandale Ave,38108,96000,1096,3,,,
@@ -25,31 +25,31 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 2100 Stovall Ave,38108,95000,1156,3,,,
 4051 Chelsea Ave,38108,59900,696,2,,,
 1715 Russwood Rd,38108,79000,1226,3,,,
-2481 Peres Ave,38108,35000,1044,4,,,
+2481 Peres Ave,38108,35000,1044,4,active,"ACTIVE $29,500 after a $6,000 drop, 1,044sf, 4bd/1ba, The Home Partners Realty agent Elliot Cerezo","VACANT and easy to show. The listing itself suggests reconfiguring to 3bd/2ba. Redfin estimate $44,935 and rent estimate $965."
 1444 Springdale St,38108,55000,1222,2,,,
 2242 Eldridge Ave,38108,55000,1000,3,,,
 1025 Richert St,38108,70000,1000,3,,,
 1316 Hyde Park Blvd,38108,82500,1000,3,,,
-2316 Eldridge Ave,38108,29900,1000,3,,,
-2226 Eldridge Ave,38108,30000,1000,3,,,
-2236 Stovall Ave,38108,27000,1000,2,,,
+2316 Eldridge Ave,38108,29900,1000,3,sold,"CLOSED 12/16/2022 for $20,000 after 574 days on market, MLS 10099633","Four years dead. Our row had $29,900."
+2226 Eldridge Ave,38108,30000,1000,3,sold,"SOLD 12/9/2022 for $26,000, MLS 3055769","Four years dead. Our row had $30,000."
+2236 Stovall Ave,38108,27000,1000,2,sold,MLS 10114764 last updated March 2022 and now shows OFF MARKET. Also bans wholesale and assignment,"Our row carried $27,000 as if live. That listing is four years cold."
 4099 Leroy Ave,38108,85000,1000,4,,,
 1345 Austin St,38108,65500,1000,3,,,
-2281 Alameda Cv,38108,35000,1000,3,,,
-1339 Stonewall St,38108,40000,800,3,,,partially renovated as is
+2281 Alameda Cv,38108,35000,1000,3,active,"ACTIVE $35,000, 3bd/1ba, 1,088sqft per public record",
+1339 Stonewall St,38108,40000,800,3,conflict,"Two records: Homes.com calls it OFF MARKET with a $21,350 estimate; a listing shows $40,000, 3bd/2ba, partially renovated, as-is","TRUST NEITHER until an agent confirms. Our row had $40,000 for 800sf."
 1621 Maplewood St,38108,84000,800,2,,,
 2146 Hunter Ave,38108,54995,1000,2,,,needs repairs cash only
 2347 Norman Ave,38108,65000,1000,3,,,as is does need repairs cash only
 2387 Norman Ave,38108,50000,1000,2,,,partially renovated
 1759 Marble Ave,38108,49500,1000,2,,,
-1011 Harrison St,38108,37439,1075,2,,,
+1011 Harrison St,38108,37439,1075,2,sold,"SOLD 7/9/2025 for between $35,001 and $40,000, 1,075sf, 2bd/2ba, MLS 8766910","Dead. Our row had $37,439."
 1579 Harrison St,38108,78900,1000,2,,,
 1552 Maplewood St,38108,79750,1400,4,,,
 1456 Britton St,38108,74900,800,2,,,
 2255 Alameda Cove,38108,81000,1000,2,,,
 1645 Ash St,38108,65000,1200,4,,,
 1489 Boxwood St,38108,65000,1400,3,,,
-2181 Brown Ave,38108,30000,1000,2,,,
+2181 Brown Ave,38108,30000,1000,2,sold,"SOLD 5/15/2025 for $50,000, MLS 10195174","Dead. Our row had $30,000."
 1584 Carpenter St,38108,90000,1000,2,,,
 2316 Norman Ave,38108,83000,1000,2,,,
 1149 Merchant St,38108,99900,1000,3,,,completely renovated tenant 984
@@ -84,7 +84,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3597 Baine Ave,38111,76000,875,2,,,rented 850
 759 Ellsworth St,38111,99000,1000,3,,,
 232 S Highland St Unit 606,38111,80000,719,1,,,condo updated kitchen
-2157 Wabash Ave,38114,28000,1108,3,,,as is vacant no contingencies
+2157 Wabash Ave,38114,28000,1108,3,not_assignable,"ACTIVE $42,000, 1,108sf, 3bd/2ba, MLS 10224870, Zach Taylor Real Estate, new listing","OUR ROW HAD $28,000. The real ask is $42,000, so the +$9,422 THIN grade was fiction. Also VACANT, no utilities on, no contingencies, and the listing bans wholesalers, assignments, seller financing, creative financing AND hard money."
 2452 Saratoga Ave,38114,120000,1107,2,,,turnkey tenant occupied duplex
 2606 Deadrick Ave,38114,105000,919,2,,,
 2174-2176 Carnes Ave,38114,74000,2666,6,,,
@@ -118,9 +118,9 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1496 Dunmoor St,38114,75000,1000,2,,,tenant
 2815 Alvin Ave,38114,74000,962,3,,,
 2717 Burns Ave,38114,82500,1000,3,,,long term tenant 700
-3108 Beaumont Ave,38114,39900,900,3,,,
+3108 Beaumont Ave,38114,39900,900,3,active,"ACTIVE $39,900, 912sf, 3bd/1ba, TRG Real Estate Services, listed 3 days",Built 1950. Owner is ready to sell. Sold as is
 2418 Arlington Ave,38114,75000,900,3,,,
-1049 S Willett Ave,38114,30000,2000,6,,,
+1049 S Willett Ave,38114,30000,2000,6,not_sfr,"ACTIVE $30,000, 6bd/4ba DUPLEX, 1,372sqft, MLS 10227498, Crye-Leike agent Tyler Tapley","NOT A SINGLE FAMILY HOUSE, it is a duplex. Exterior already repaired and a roof installed, but the interior needs major work. NO WHOLESALERS, NO ASSIGNMENTS. A duplex is a different model and a different buyer, so it is excluded from the SFR screening"
 1860 Fairmeade Ave,38114,87500,1000,3,,,
 1576 David St,38114,78900,900,2,,,
 2235 Charjean St,38114,79900,900,3,,,
@@ -194,7 +194,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 250 E Alston Ave,38126,25000,1299,3,active,"Live on Homes.com, Century 21 and HomeFinder at $25,000, 3bd/1ba 1,299sf, DIYFlatFee.Com. Confirmed.","remodel in progress, sold as-is. Seller assisted by an Attorney in Fact. Do not knock or approach without prior contact"
 817 Polk Ave,38126,74500,800,3,,,tenant 975 built 2000
 862 S Lauderdale St,38126,99500,1200,3,,,fully renovated tenant 1200
-341 E Mclemore Ave,38106,24900,1184,3,,,will require renovations
+341 E Mclemore Ave,38106,24900,1184,3,active,"ACTIVE $24,900 after a $5,000 drop, 1,184sf, 3bd/1ba, tin roof",THE LOT RUNS FROM MCLEMORE THROUGH TO SIMPSON. The agent has checked that the new owner could subdivide and build on the Simpson side or sell that lot. That is the real value here.
 749 E Trigg Ave,38106,35000,1400,3,,,as is
 1190 Cannon St,38106,68000,1000,3,,,as is where is no assignable
 1410 Hemlock St,38106,27000,1000,3,,,
@@ -203,21 +203,21 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1401 Michigan St,38106,60000,1300,3,,,
 761 Marywood Ave,38106,99000,1300,3,,,tenant occupied
 1408 Eloise Rd,38106,34500,1150,3,,,
-119 Dove Ave,38106,30949,1092,3,,,
+119 Dove Ave,38106,30949,1092,3,active,"ACTIVE, 3bd/2ba, 1,092sf, 6,900sf lot",
 1436 College St,38106,19200,1188,3,,,uninhabitable sold for lot value bank owned
 973 Doris Ave,38106,65000,1338,3,pending,active under contract,
 1373 South Ave,38106,44900,1116,4,,,
 1493 Alcy Rd,38106,48500,1200,3,,,boarded up cash as is
-817 S Parkway Ave E,38106,28900,1000,3,,,
-80 E Bodley Ave,38109,39900,1067,3,,,needs repairs no wholesale no assignment
+817 S Parkway Ave E,38106,28900,1000,3,active,"ACTIVE $28,900, 3bd/1ba",
+80 E Bodley Ave,38109,39900,1067,3,not_assignable,"ACTIVE $65,000, 1,067sf, 3bd/2ba brick, Crye-Leike agent Tyler Tapley, 2 days on market","Large front porch. Needs repairs, as-is. NO CREATIVE OR OWNER FINANCED, NO WHOLESALE OR ASSIGNMENT. Seller also has 599 Blackhawk, 4394 Janssen, 4973 Longtree, 4395 Ann"
 3044 Green Rd,38109,29999,840,3,conflict,"Zillow shows $29,999 (cut $5,001 on 11/7); Movoto shows $55,000 as of 6/2026 on MLS 10217430. Sold 8/30/2024 for $60,000.","rehabbed in prior years, needs cosmetics; no wholesale, no seller financing, no creative financing"
-432 W Peebles Rd,38109,42000,1041,3,,,
+432 W Peebles Rd,38109,42000,1041,3,active,"ACTIVE $42,000, 1,041sf, 3bd/1ba, built 1923, MLS 10231534, Crye-Leike agent Tyler Tapley, 61 days on market","SIXTEEN PRICE DROPS IN SIX WEEKS: $62,500 on Oct 22 down through $60,500, $59,000, $56,500, $55,000, $53,000, $51,500, $49,999, $47,599, $45,000, $43,500 to $42,000 on Nov 29. That is the most desperate seller in the whole file. A parallel REMAX record shows $67,000, so treat $42,000 as the live number and confirm. Sold 2022 at $88,161. Described as nothing to do but move in: new paint, carpet, water heater, kitchen cabinets"
 686 Delta Rd,38109,95000,948,3,,,tenant occupied rent 795
-400 Hazelwood Rd,38109,30000,1386,3,,,fsbo
+400 Hazelwood Rd,38109,30000,1386,3,unknown,,No live listing found. Treat as unverified
 3759 Mccain Rd,38109,130000,899,3,,,new roof new hvac new kitchen freshly remodeled move in ready
 3981 Hammett Dr,38109,134000,893,3,,,newly remodeled move in ready new roof updated kitchen
 3867 W Valley Cir,38109,87000,916,3,,,
-123 W Frank Ave,38109,28900,700,2,,,
+123 W Frank Ave,38109,28900,700,2,active,"ACTIVE $28,900, 700sf, 2bd/1ba, MLS 10235342, listed 12/5/2026",Brand new listing the same day as this pass. 700sf is small but the price is 2.5 percent of nothing.
 92 Silverage Ave,38109,20000,960,3,active,"Live FSBO on Zillow at $20,000, 3bd/2ba 960sf, 64 days on Zillow.","long days on market, seller likely flexible"
 1141 Margaret Rd,38109,75000,800,3,,,tenant moved out
 5181 Cana Rd,38109,119900,1198,3,,,
@@ -254,7 +254,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 4167 Windermere Rd,38128,79900,920,2,,,
 3762 Berry Ln,38128,79900,1013,3,,,
 3842 Tessland Rd,38128,79900,1100,3,,,
-808 Columbia St,38112,59000,808,2,,,
+808 Columbia St,38112,59000,808,2,not_assignable,"ACTIVE $59,000, 808sf, 2bd/1ba, built 1947, MLS 10234880, Memphis Metro Realty agent Randall Weatherall, listed 11/24/2026","GENUINE FAIR-CONDITION FIND: needs only paint and floor refinish to be rent-ready, market rent $850 to $900. Hardwood and tile, newer water heater. Right off Broad and Jackson. Seller is doing a 1031. NO SELLER FINANCING, NO WHOLESALER OR ASSIGNABLE OFFERS"
 3189 Yale Ave,38112,120000,1072,3,,,
 753 Lipford St,38112,77500,1100,3,,,
 3054 Coleman Ave,38112,90000,1200,3,,,
@@ -330,7 +330,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1269 Colonial Rd,38117,139900,1400,2,,,
 4794 Amboy Rd,38117,146000,1200,2,,,
 1718 S Perkins Rd,38117,159900,1400,3,,,
-4955 Amboy Rd,38117,90000,1200,3,,,
+4955 Amboy Rd,38117,270000,1200,3,active,"ACTIVE $270,000, 1,092sf, 3bd/2ba, MLS 10234735, Mossy Oak Properties, new listing","OUR ROW HAD $90,000. The real ask is $270,000, exactly three times higher. The THIN grade at +$5,960 was fiction. $247 per square foot in 38117 is a retail price, not a wholesale one."
 1707 Glenview Ave,38117,130000,1300,3,,,
 3015 S Mendenhall Rd,38117,145000,1400,3,,,
 5718 Quince Rd 4,38119,105000,1000,2,not_sfr,"Condo unit, confirmed. Yorkshire Gardens condo, complex lists $115,000 to $139,900. Not a house.","Yorkshire Gardens condo, complex lists $115,000 to $139,900. Not a house."
@@ -352,7 +352,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 941 Jehl Ave,38107,35000,1330,3,not_assignable,"MLS 10225350, $35,000, 3bd/1ba 1330sf. Also shown PENDING. Seller also selling 3115 Morningside, 3088 Harvester, 3522 Debby, 1571 Jackson, 3406 Buchanan.","listing states NO WHOLESALERS, NO ASSIGNMENTS, no creative financing or subject to offers. Plus it is pending. Dead on both counts."
 993 Alaska St,38107,27000,1000,3,sold,sold 9/18/2026,
 1240 Louisville Ave,38107,70000,1879,3,pending,under contract,tenant do not approach
-766 Hastings St,38107,45000,1026,3,,,needs repairs no wholesalers no assignments
+766 Hastings St,38107,45000,1026,3,not_assignable,"ACTIVE $45,000, 1,026sf, 3bd/1ba brick, MLS 10233120, Crye-Leike, 5 days on market","Roof in good shape, needs repairs. Seller will not turn utilities on and uses Memphis Title. NO WHOLESALERS, NO ASSIGNMENTS, no creative or subject-to."
 4643 Honeysuckle St,38109,115000,1200,3,,,
 386 Mcfarland Dr,38109,69000,1100,3,,,
 5001 Frankie Ln,38109,116000,1400,4,,,
@@ -371,12 +371,12 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3157 Tulip Poplar Dr,38115,70000,1551,3,active,"ACTIVE $70,000 to $75,000 depending on source, 1,551sf, 3bd/2.5ba, Assured Real Estate Services","24 days on market. Garage, built 1973"
 5991 Lofty Oak Rd,38115,110000,1666,3,,,
 3015 S Mendenhall Rd,38115,145000,1400,3,,,as is some tlc priced to sell
-77 Vance Ave 301,38103,55000,1250,3,,,condo unit downtown cond estate verify HOA and structural - OUTLIER price vs band
+77 Vance Ave 301,38103,250000,921,2,not_sfr,"ACTIVE $250,000, 921sf, 2bd/1ba DOWNTOWN CONDO, BHHS McLemore and Co, MLS 10230484","UNDERLYING RECORD WAS $55,000 FOR 1,250sf. Wrong price, wrong size, and a condo screened as a house. It graded VERIFY at +$89,188 profit, the single largest number in the whole file. That profit does not exist."
 1271 Harbert Ave,38104,263900,2065,3,,,1916 bungalow fixer upper needs renovation midtown
 5648 Rensslaer Dr,38135,209900,1719,3,,,dated but livable bartlett edge
 5702 Rensslaer Dr,38135,225000,1800,4,,,standard subdivision resale
 5533 Lacey Cv,38135,235000,1800,4,,,subdivision resale bartlett
-125 Lucy Ave,38106,9900,1000,3,,,as-is cash only needs full rehab
+125 Lucy Ave,38106,9900,1000,3,unknown,,"No live listing found for $9,900. Treat as unverified and do not call on price alone"
 318 Simpson Ave,38106,55000,1200,2,,,price dropped 35k
 1355 Ethlyn Ave,38106,48400,1000,2,,,
 1165 Cannon St,38106,38000,1600,4,,,will not qualify for financing no utilities no wholesaler no creative
@@ -386,14 +386,14 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 2067 Corry Rd,38106,69000,900,2,,,
 1654 Ely St,38106,95000,1250,3,,,
 878 Stafford Ave,38106,95000,1250,3,,,price cut 6k
-258 Cambridge Ave,38106,28900,1000,3,,,
+258 Cambridge Ave,38106,28900,1000,3,unknown,,"No live listing found. Public record shows a 2012 sale at $16,300 and 996sqft."
 948 Pearce St,38107,80000,1000,4,,,tenant occupied needs work
 1562 Preston St,38107,65000,1448,4,,,
 3702 Grey Rd,38108,25000,1232,2,active,"New listing at $25,000 on REMAX by Sell Your Home Services. Prior sale 12/5/2025 for $18,000.",bought Dec 2025 at 18k and now relisted at 25k. Zillow still shows the closed sale
 1510 N Merton St,38108,90000,1570,2,,,duplex both units remodeled 2024 cashflow
 1905 Parnassus St,38108,90000,1000,3,,,
 1764 Orr St,38108,45000,1000,3,,,
-2076 Farrington St,38109,18000,600,2,,,distressed near industrial cash preferred no creative offers
+2076 Farrington St,38109,18000,600,2,active,"ACTIVE $18,000 to $20,000 depending on source, 600 to 648sf, 2bd/1ba, Crye-Leike agents William Haynes and Tyler Tapley, MLS 10193465","Distressed, has a curb cut, near industrial employers. NO CREATIVE OR OWNER FINANCED, NO WHOLESALE OR ASSIGNMENT."
 1349 Longcrest Rd,38109,83500,800,2,,,vacant now prev rent 995 includes adjacent vacant lot
 4887 Peace St,38109,100000,1094,3,,,
 417 Charter Ave,38109,99900,1278,2,,,
@@ -425,7 +425,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 4669 Christyshire Dr,38128,116000,1456,3,unknown,,"HUD case 482-518640 insured escrow IE, MLS 10209817, 3bd/2.5ba 2005 build; listed 11/13/2025 at 145000 cut to 116000 on 12/6/2025"
 Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; cannot be called until resolved,2bd/2.1ba 1495sf; foreclosure.com listing without a street number
 3787 Fairmont Ave,38122,69900,1000,2,unknown,,as-is needs work cash only hardwood
-605 E Mallory Ave,38122,55000,1259,3,unknown,,fixer upper 3bd/1ba
+605 E Mallory Ave,38122,55000,1259,3,sold,"SOLD 07/09/2026 for $38,000 per Movoto sold list; Homes.com shows NOT LISTED FOR SALE","Dead. Our row had $55,000 and a THIN grade at +$11,799. Nothing to call."
 605 E Mallory Ave,38106,55000,1259,3,unknown,,fixer upper; check duplication vs 38122 listing
 1263 Dunnavant St,38106,20000,1200,3,unknown,,FORECLOSURE full rehab distressed cash only no wholesale
 1533 Doris Ave,38106,49900,1000,3,unknown,,vinyl siding needs work

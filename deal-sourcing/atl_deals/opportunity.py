@@ -208,6 +208,13 @@ def evaluate(
         )
         return opp
 
+    # UNVERIFIED GATE. An unverified row has never had its status confirmed, so
+    # it must never sit in the callable list. It is not DEAD either - nobody has
+    # checked yet. It caps at VERIFY: the numbers stay visible so the operator
+    # can see whether a confirmation call is worth making, but it cannot be a
+    # TAKE until someone proves the listing is live.
+    unverified = status == STATUS_UNKNOWN
+
     opp.ceiling_assign = _ceiling(
         cond.arv_low, cond.arv_high, cond.rehab, factor, fee, CLOSING_COST_ASSIGNMENT
     )
@@ -236,6 +243,14 @@ def evaluate(
         opp.reasons.append(
             f"modelled profit ${opp.profit_double_close:,} exceeds ${max_profit:,}"
             " - verify ARV and condition before calling"
+        )
+        opp.discount_needed = 0
+        return opp
+
+    if unverified:
+        opp.band = BAND_VERIFY
+        opp.reasons.append(
+            "status never verified - confirm the listing is still live before calling"
         )
         opp.discount_needed = 0
         return opp

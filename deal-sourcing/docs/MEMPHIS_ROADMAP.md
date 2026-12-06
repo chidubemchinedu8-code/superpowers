@@ -231,3 +231,58 @@ He also carries 2091/2097 Wooden Heart, 885 Blanchard, 890 Craft and
 - 38119 remains 0 verified houses - genuinely a condo market, no action.
 - Loose ends: real transactional funding quote; 1571 Jackson Ave price;
   890 Craft Rd sqft; confirm 3803 S Mendenhall is a house.
+
+## T13 - Verification pass. THREE BUGS FOUND. DONE 2026-12-04
+Verified the 21 highest-value unverified rows. That exposed defects worse than
+any bad listing.
+
+### BUG 1 (CRITICAL) - unverified rows could reach TAKE
+There was no gate on STATUS_UNKNOWN. 125 Lucy Ave had never been verified, has
+no findable live listing, and graded TAKE at +$21,150. This violated the core
+requirement that every surfaced property be verified active.
+FIXED: opportunity.py now caps unverified rows at BAND_VERIFY with the reason
+"status never verified". Numbers stay visible so the operator can judge whether
+a confirmation call is worth it. tests/test_unverified_gate.py, 4 tests.
+CONSEQUENCE: 347 rows moved into VERIFY. That is the honest classification.
+TAKE stayed at the same clean 8.
+
+### BUG 2 - listing wording read as house condition
+condition.py had the bare cue "brand new", which matched "brand new listing"
+in remarks. That inferred TURNKEY and cut 123 W Frank Ave's rehab from ~30/sf
+to 5/sf, manufacturing a TAKE at +$20,320.
+FIXED: cues narrowed to "brand new roof/hvac/windows/electrical/plumbing";
+_LISTING_PHRASES (new listing, just listed, price drop, back on market, days
+on market...) stripped before condition is read.
+tests/test_condition_listing_noise.py, 6 tests.
+
+### BUG 3 - duplicates (fixed in T12, still active)
+25 duplicate properties merged on every screen. 533 rows -> 508 properties.
+
+### WORST SINGLE DATA ERROR IN THE FILE
+77 Vance Ave 301: screened as a HOUSE at $55,000/1,250sqft, graded VERIFY at
++$89,188 - the largest number in the file. Reality: a DOWNTOWN CONDO at
+$250,000 for 921sqft, MLS 10230484, BHHS McLemore. Only 1 of 3 inputs was right.
+
+### Other corrections from this pass
+  2157 Wabash $28,000 -> $42,000, and bans hard money too
+  4955 Amboy $90,000 -> $270,000 (exactly 3x)
+  605 E Mallory SOLD 7/9/26 $38,000
+  2236 Stovall listing dead since 2022 | 2316 Eldridge SOLD 12/16/22 $20,000
+  2226 Eldridge SOLD 12/9/22 $26,000 | 2181 Brown SOLD 5/15/25 $50,000
+  1011 Harrison SOLD 7/9/25 | 1049 S Willett is a DUPLEX not a house
+  1339 Stonewall conflicts $21,350 off-market vs $40,000 live
+  432 W Peebles SIXTEEN price drops $62,500 -> $42,000 in 6 weeks
+Confirmed active adds: 766 Hastings, 341 E Mclemore (double lot), 817 S Parkway,
+119 Dove, 80 E Bodley, 123 W Frank, 2157 Wabash, 3108 Beaumont, 2281 Alameda,
+2481 Peres, 2331 Staten, 808 Columbia, 432 W Peebles, 2076 Farrington.
+
+FINAL: 507 properties | TAKE 8 | THIN 15 | NEGOTIATE 20 | WATCH 9 | PASS 34 |
+VERIFY 347 | DEAD 74 | confirmed active 86. 142 tests pass.
+
+## T14 - Next block
+- 347 unverified rows. This is the whole remaining job and it needs either
+  per-address verification at scale or a licensed data feed.
+- Highest-value unverified not yet checked: the 38108 and 38114 blocks.
+- Still open: real transactional funding quote; 1571 Jackson Ave price;
+  890 Craft Rd sqft (1,100 vs 2,999); confirm 3803 S Mendenhall is a house;
+  confirm 432 W Peebles live price (42k vs 67k).

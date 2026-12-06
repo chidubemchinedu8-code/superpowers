@@ -91,7 +91,9 @@ _TIER_CUES: list[tuple[str, tuple[str, ...]]] = [
     ("TURNKEY", (
         "move in ready", "move-in ready", "fully remodeled", "completely remodeled",
         "fully renovated", "completely renovated", "new roof", "new hvac",
-        "brand new", "turnkey", "turn key", "recently remodeled",
+        "brand new roof", "brand new hvac", "brand new windows",
+        "brand new electrical", "brand new plumbing",
+        "turnkey", "turn key", "recently remodeled",
     )),
     ("DISTRESSED", (
         "gutted", "gut ", "boarded", "uninhabitable", "fire damage",
@@ -113,13 +115,30 @@ _TIER_CUES: list[tuple[str, tuple[str, ...]]] = [
 ]
 
 
+# Listing language is about the ad, not the house. "Brand new listing" and
+# "new on market" once inferred TURNKEY and cut a rehab estimate by 83 percent,
+# which manufactured a TAKE. Strip these before reading condition cues.
+_LISTING_PHRASES = (
+    "brand new listing", "new listing", "newly listed", "just listed",
+    "back on market", "back on the market", "days on market", "new on zillow",
+    "listed today", "listed yesterday", "price dropped", "price drop",
+    "price reduced", "price cut",
+)
+
+
+def _strip_listing_noise(text: str) -> str:
+    for phrase in _LISTING_PHRASES:
+        text = text.replace(phrase, " ")
+    return text
+
+
 def infer_tier(remarks: str | None, default: str = "LIGHT") -> tuple[str, str]:
     """Guess the condition tier from remarks.
 
     Returns (tier, reason). Deliberately returns the *cue* that decided it so a
     human can override with evidence rather than argue with a score.
     """
-    text = (remarks or "").lower()
+    text = _strip_listing_noise((remarks or "").lower())
     if not text.strip():
         return default, "no remarks; assumed LIGHT"
     for tier, cues in _TIER_CUES:
