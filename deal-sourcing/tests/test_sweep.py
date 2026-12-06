@@ -54,9 +54,17 @@ class ValidatorRuleTests(unittest.TestCase):
         errs = sweep.validate([self._row(status_verified="SOLD", verdict="REVIEW")])
         self.assertTrue(any("SOLD" in e for e in errs))
 
-    def test_pass_requires_active_clean_and_priced_rehab(self):
+    def test_pass_requires_a_rehab_budget_not_a_repair_price(self):
+        """PASS must carry a budget. It must never carry an invented cost.
+
+        The old rule demanded rehab_total. That encoded the tool's fantasy that
+        it knew what repairs cost. A budget is a fact about the spread; a repair
+        price is a guess about a house nobody has walked.
+        """
         errs = sweep.validate([self._row(verdict="PASS")])
-        self.assertTrue(any("priced rehab" in e for e in errs))
+        self.assertTrue(any("rehab budget" in e for e in errs))
+        ok = sweep.validate([self._row(verdict="PASS", rehab_budget="32000")])
+        self.assertFalse(any("rehab" in e for e in ok))
 
     def test_duplicate_address_is_caught(self):
         a = self._row(id="X-1")

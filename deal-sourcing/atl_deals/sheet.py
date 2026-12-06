@@ -285,7 +285,7 @@ def render_dossier(d: dict) -> str:
     Field names map to their directive:
       address, list_price, dom, price_cuts, beds, baths, sqft, year_built,
       triggers, condition_note, arv_low, arv_high, comp_count, arv_psf,
-      comp1, comp2, rehab_class, rehab_total, rehab_psf, mao, anchor,
+      comp1, comp2, rehab_budget, condition_class, mao, anchor,
       agent, brokerage, phone, email, url, leverage, buyer_spread
     """
     def m(v):
@@ -321,12 +321,13 @@ def render_dossier(d: dict) -> str:
         if d.get(key):
             lines.append(f"  {i}. {d[key]}")
     lines += [
-        f"* **Rehab:** {d.get('rehab_class','NOT PRICED')}"
-        + (
-            f" \u2794 **{m(d.get('rehab_total'))}** (${d.get('rehab_psf',0):,.0f}/SqFt)"
-            if d.get("rehab_total")
-            else " \u2794 *operator to price*"
-        ),
+        # Budget, never cost. The sheet states what the spread can absorb and
+        # leaves the price of the work to whoever walks the house. Condition is
+        # already reported above as prose; it does not carry a number here.
+        f"* **Rehab Budget:** **{m(d.get('rehab_budget'))}**"
+        " \u2794 *you price the work*"
+        if d.get("rehab_budget") is not None
+        else "* **Rehab Budget:** **-** *(no ask supplied)*",
         f"* **MAO:** **{m(d.get('mao'))}**",
         f"* **Recommended Initial Offer (65% of ask):** **{m(d.get('anchor'))}**",
     ]

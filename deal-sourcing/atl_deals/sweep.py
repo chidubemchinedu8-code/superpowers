@@ -57,14 +57,20 @@ def validate(rows: list[dict]) -> list[str]:
         if r.get("status_verified") in {"SOLD", "CLOSED", "OFF MARKET"} and r.get("verdict") != "REJECT":
             errs.append(f"{rid}: {r.get('status_verified')} but verdict is {r.get('verdict')}")
 
-        # PASS requires a live, clean, priced property. Nothing qualifies yet.
+        # PASS requires a live, clean property that states its rehab budget.
+        #
+        # This used to demand a priced rehab_total. That was the same mistake the
+        # screener made: the tool was inventing a repair cost and then gating on
+        # it. Rehab is the operator's number. What the sweep must carry is a
+        # budget - the room the deal has before it stops paying - because a PASS
+        # row with no budget is a row nobody can act on either way.
         if r.get("verdict") == "PASS":
             if r.get("status_verified") != "Active":
                 errs.append(f"{rid}: PASS with status {r.get('status_verified')}")
             if r.get("assignment_screen") != "clean":
                 errs.append(f"{rid}: PASS with assignment screen {r.get('assignment_screen')}")
-            if not (r.get("rehab_total") or "").strip():
-                errs.append(f"{rid}: PASS without a priced rehab - repairs are not modelled")
+            if not (r.get("rehab_budget") or "").strip():
+                errs.append(f"{rid}: PASS without a rehab budget - the tool does not price repairs")
 
         if not (r.get("reason") or "").strip():
             errs.append(f"{rid}: no verdict reason")
