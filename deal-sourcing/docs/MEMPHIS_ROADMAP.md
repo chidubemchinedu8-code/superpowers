@@ -1,0 +1,41 @@
+# MEMPHIS ROADMAP - T1 to T6
+
+Status: ALL TASKS COMPLETE (2026-12-04). Written to survive context loss.
+
+## T1 - Resolve rows with no house number. DONE
+Two of five resolved to live listings, two were already sold, one is unresolvable.
+- Harvard Ave 38112 -> 2849 Harvard Ave. HUD case 482-416078, MLS 10206641, 2bd/2ba 1016sf.
+- Carr Ave 38104 -> 1276 Carr Ave. SOLD 5/1/2026 for $105,000. Dead.
+- Hanna Dr 38128 -> 3279 Hanna Dr. SOLD 5/29/2026 for $75,000. Dead.
+- Christyshire Dr 38128 -> 4669 Christyshire Dr. HUD case 482-518640, MLS 10209817, 1456sf.
+- Jardin Pl 38141 -> never published. Cannot be called. Marked pending, left in place.
+
+## T2 - Verify every TAKE. DONE
+Confirmed live: 57 W Frank Ave (FSBO $29,500 3bd/1ba 1147sf), 92 Silverage Ave (FSBO
+$20,000), 175 W Frank Ave (MLS 10233355 $17,680), 4028 Spring Hollow Dr (MLS $55,000).
+Corrected: 175 W Frank is 657sf not 900sf; 57 W Frank is 1147sf.
+Dropped as condos: four Claridge House units (109 N Main St) - the SFR model cannot price them.
+
+## T3 - Verify the THIN rows. DONE
+- 707 Craft Rd 38116 REMOVED. It is vacant land (0.717 acre corner lot), not a house.
+  1,100sf and 3 beds were fabricated by the earlier sourcing pass. This was the top THIN row.
+- 3044 Green Rd 38109 marked conflict: $29,999 on Zillow, $55,000 on MLS/Movoto.
+
+## T4 - Deepen 38104 and 38103. DONE
+- 38104: 4 -> 10 rows. Real single-family found (1585 Court, 1468 Faxon, 345 Malvern,
+  1196 Central, 1251 Lamar, 2006 Felix).
+- 38103: 3 -> 5 rows. Finding: 38103 is almost entirely condo inventory. 70 condos for sale,
+  median $278,000. Starter condos start around $59,900 with $415/mo HOA. Not wholesale stock.
+
+## T5 - Settle 38125 and 38132. DONE
+- 38125: 6 rows added. It is a retail market, $160,000 to $240,000. No wholesale spread.
+- 38132: 0 rows, and that is correct. Zillow reports 0 homes for sale in 38132. city-data
+  reports 36 households and 75 people in group quarters. It is the FedEx airport/industrial
+  zone. There is no single-family housing market to work.
+
+## T6 - Rebuild and ship. DONE
+Re-ran screener on 454 rows across 26 ZIPs. Rebuilt ranked CSV and per-ZIP matrix.
+36 screener tests pass.
+
+## Definition of Done
+A task is done only when the row is verified, written to the sheet, committed, and pushed.

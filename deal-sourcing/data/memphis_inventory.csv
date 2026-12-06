@@ -139,7 +139,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3755 Cambridge Station Dr,38115,62833,1312,3,,,package sale
 3760 Cambridge Station Dr,38115,60000,952,2,,,package sale
 3746 Clarke Rd,38115,100000,1451,3,,,auction needs full makeover
-4028 Spring Hollow Dr,38115,55000,1300,3,,,fully renovated
+4028 Spring Hollow Dr,38115,55000,1300,3,active,"confirmed live on Redfin 38115 fixer-upper page at $55,000, 8,712sf lot, built 1976",
 5250 Flowering Peach Dr 1,38115,85000,1200,3,,,totally remodeled move in ready new hvac
 5284 Flowering Peach Dr,38115,59900,973,2,,,
 5504 Elmhurst Ave,38115,229900,2402,3,,,completely refreshed move in ready new roof
@@ -159,7 +159,6 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3814 Windcrest Rd,38116,74900,1145,3,,,
 5247 Loch Lomond Rd,38116,74900,1000,3,,,
 890 Craft Rd,38116,89900,1100,3,,,
-707 Craft Rd,38116,40000,1100,3,,,
 2091 Wooden Heart Ct 26,38116,85000,1750,3,,,condo move in ready hvac replaced
 2097 Wooden Heart Ct 29,38116,85000,1640,2,,,condo
 2109 E Shelby Dr 11,38116,85000,1440,2,,,condo
@@ -211,7 +210,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1493 Alcy Rd,38106,48500,1200,3,,,boarded up cash as is
 817 S Parkway Ave E,38106,28900,1000,3,,,
 80 E Bodley Ave,38109,39900,1067,3,,,needs repairs no wholesale no assignment
-3044 Green Rd,38109,29999,840,3,,,
+3044 Green Rd,38109,29999,840,3,conflict,"Zillow shows $29,999 (cut $5,001 on 11/7); Movoto shows $55,000 as of 6/2026 on MLS 10217430. Sold 8/30/2024 for $60,000.","rehabbed in prior years, needs cosmetics; no wholesale, no seller financing, no creative financing"
 432 W Peebles Rd,38109,42000,1041,3,,,
 686 Delta Rd,38109,95000,948,3,,,tenant occupied rent 795
 400 Hazelwood Rd,38109,30000,1386,3,,,fsbo
@@ -219,7 +218,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3981 Hammett Dr,38109,134000,893,3,,,newly remodeled move in ready new roof updated kitchen
 3867 W Valley Cir,38109,87000,916,3,,,
 123 W Frank Ave,38109,28900,700,2,,,
-92 Silverage Ave,38109,20000,960,3,active,"verified live FSBO on Zillow at $20,000, 3bd/2ba, 960sf, 63 days on market",fsbo
+92 Silverage Ave,38109,20000,960,3,active,"confirmed live FSBO on Zillow at $20,000, 3bd/2ba, 960sf",
 1141 Margaret Rd,38109,75000,800,3,,,tenant moved out
 5181 Cana Rd,38109,119900,1198,3,,,
 4711 Dalton Rd,38109,89000,816,3,,,
@@ -415,16 +414,16 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3044 Egypt Central Rd,38128,100000,1639,3,,,acreage detached shop
 41 S Mclean Blvd,38104,95000,1600,4,unknown,,"4bd/4ba as-is; sqft estimated from bed count, verify"
 2277 Union Ave 206,38104,96550,710,1,unknown,,condo not SFR; 1bd
-Carr Ave,38104,144000,1500,3,unknown,,"fixer upper, exact house number not published; whole-street listing"
+1276 Carr Ave,38104,144000,3400,5,sold,"sold 5/1/2026 for $105,000; was listed 160k then 144k then 128k",5bd/1.5ba 1900 build; foreclosure.com showed it as a live fixer at 144k
 292 Decatur St,38105,100000,1000,2,unknown,,2bd/1ba house 25 days on market; sqft estimated
 290 Decatur St,38105,100000,1000,2,unknown,,2bd/1ba house 26 days on market; sqft estimated
 900 Faxon Ave,38105,90000,900,2,unknown,,2bd/1ba 108 days on market; sqft estimated
-109 N Main St 405,38103,99900,700,0,unknown,,"studio condo 29 days, price dropped 10k"
-109 N Main St 1502,38103,99900,700,0,unknown,,1bd condo 24 days
-Harvard Ave,38112,38700,900,2,unknown,,"fixer upper, exact number not published; sqft estimated"
-Hanna Dr,38128,100000,1200,3,unknown,,fixer upper from foreclosure list; exact number not published
-Christyshire Dr,38128,116000,1400,3,unknown,,fixer upper; exact number not published
-Jardin Pl,38141,105300,1300,3,unknown,,fixer upper; exact number not published
+109 N Main St 405,38103,99900,700,0,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,"studio condo 29 days, price dropped 10k | excluded from SFR screen"
+109 N Main St 1502,38103,99900,700,0,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,1bd condo 24 days | excluded from SFR screen
+2849 Harvard Ave,38112,38700,1016,2,unknown,,"HUD case 482-416078, uninsured UI, MLS 10206641, 2bd/2ba brick; listed 9/28/2025 at 43000 cut to 38700 on 11/12/2025"
+3279 Hanna Dr,38128,100000,1421,3,sold,"sold 5/29/2026 for $75,000 on MLS 10212280",3bd/1.5ba 1964 build
+4669 Christyshire Dr,38128,116000,1456,3,unknown,,"HUD case 482-518640 insured escrow IE, MLS 10209817, 3bd/2.5ba 2005 build; listed 11/13/2025 at 145000 cut to 116000 on 12/6/2025"
+Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; cannot be called until resolved,2bd/2.1ba 1495sf; foreclosure.com listing without a street number
 3787 Fairmont Ave,38122,69900,1000,2,unknown,,as-is needs work cash only hardwood
 605 E Mallory Ave,38122,55000,1259,3,unknown,,fixer upper 3bd/1ba
 605 E Mallory Ave,38106,55000,1259,3,unknown,,fixer upper; check duplication vs 38122 listing
@@ -435,8 +434,22 @@ Jardin Pl,38141,105300,1300,3,unknown,,fixer upper; exact number not published
 2219 Pratt St,38106,70000,1000,3,unknown,,
 1625 Patton St,38106,45000,900,2,unknown,,
 1876 S Lauderdale St,38106,54000,938,2,unknown,,brick
-175 W Frank Ave,38109,17680,900,2,unknown,,"listed 6 days, brick fixer needs interior drywall; reserve auction"
-57 W Frank Ave,38109,29500,1147,3,unknown,,brand new roof
-1732 Farrington St,38109,45000,969,2,unknown,,new roof
+175 W Frank Ave,38109,17680,657,2,active,"confirmed live on Redfin and REMAX MLS 10233355 at $17,680, 2bd/1ba, 657sf",RESERVE AUCTION PROPERTY sold as-is; brick fixer needs interior drywall; 1959 build
+57 W Frank Ave,38109,29500,1147,3,active,"confirmed live FSBO on Zillow at $29,500, 3bd/1ba, 1,147sf, brand new roof; also MLS 10209466 at $38,000","price cut $10,500 on 9/2 and again on 10/9; brand new roof per listing"
+1732 Farrington St,38109,45000,969,2,unknown,,FSBO on Zillow new roof; not independently re-confirmed in this pass
 402 Boston St,38111,59900,1100,2,unknown,,as-is needs work cash only no blind offers
 3673 S Deerwood Ave,38111,75000,1200,4,unknown,,
+1585 Court Ave,38104,149000,1157,3,unknown,,"mid-century ranch, move-in ready, carport, fenced; investor or owner"
+1468 Faxon Ave,38104,173901,1426,3,unknown,,"NEW roof, hardwood, walk-in attic and basement, cleared and contractor ready"
+345 Malvern St,38104,199900,1524,3,unknown,,inviting front porch
+1196 Central Ave,38104,199900,1411,3,unknown,,"refreshed bungalow, price cut 25k"
+1251 Lamar Ave,38104,107500,1390,3,conflict,"same address listed at $107,500 as COMPLETE REHAB NEEDED and at $199,999 as HOME COMPLETELY UPDATED",coming soon; treat both prices as unreliable until verified
+2006 Felix Ave,38104,259900,2274,3,unknown,,Cooper Young bungalow sold AS-IS; 40k price drop
+109 N Main St 1202,38103,95000,433,1,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,CONDO studio Claridge House; no rentals allowed per one listing | excluded from SFR screen
+109 N Main St 603,38103,59900,400,1,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,CONDO studio Claridge House | excluded from SFR screen
+7778 Shadowland Dr,38125,160000,1160,2,unknown,,"estate sale, all offers subject to court approval; no blind offers"
+3804 Eddington Cv,38125,189900,1192,2,unknown,,
+7222 Newling Ln,38125,190000,1600,3,unknown,,price cut 10k on 10/20
+3924 Autumn Harvest Ln,38125,185000,1600,3,unknown,,spacious brick
+7317 Eggleston Rd,38125,214900,1420,3,unknown,,
+7893 Collins Wood Cv,38125,240000,1500,3,pending,listed as Pending on Homefinder,
