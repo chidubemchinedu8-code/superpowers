@@ -4,6 +4,7 @@ TAKE,,,,False,"$4,000 on 12/4",zillow,"price cut $4,000 on 12/4",active,zillow 3
 TAKE,,,,False,"$24,900 on 11/24",zillow,"price cut $24,900 on 11/24",active,zillow 38116 for-sale,890 Craft Rd,38116,65000,2999,4,LIGHT,no remarks; assumed LIGHT,198834,245618,64184,129184,122247,64184,57247,0,double_close
 TAKE,,,,True,,zillow,"FSBO: seller-direct, no listing broker",active,zillow 38115 for-sale,3240 S Mendenhall Rd APT 1,38115,20000,1200,2,LIGHT,no remarks; assumed LIGHT,124800,156000,57360,77360,72581,57360,52581,0,double_close
 TAKE,,,,False,,zillow,,active,zillow 38126 for-sale,953 Clack Pl,38126,15000,1205,2,LIGHT,no remarks; assumed LIGHT,117488,148818,57242,72242,67500,57242,52500,0,double_close
+TAKE,,,,False,,zillow,,active,zillow 38108 for-sale,2426 Hunter Ave,38108,5500,910,3,LIGHT,no remarks; assumed LIGHT,98962,131950,53773,59273,54628,53773,49128,0,double_close
 TAKE,,,,False,,zillow,,active,zillow 38106 for-sale,126 Lucy Ave,38106,9900,1511,3,LIGHT,no remarks; assumed LIGHT,97308,125111,48216,58116,53479,48216,43579,0,double_close
 TAKE,,,,True,,zillow,"FSBO: seller-direct, no listing broker",active,zillow 38109 for-sale,92 Silverage Ave,38109,20000,960,3,LIGHT,no remarks; assumed LIGHT,111360,146160,47952,67952,63242,47952,43242,0,double_close
 TAKE,,,,False,"$3,000 on 12/2",zillow,"price cut $3,000 on 12/2",active,zillow 38114 for-sale,2157 Wabash Ave,38114,23000,1108,3,LIGHT,no remarks; assumed LIGHT,115232,151242,47662,70662,65932,47662,42932,0,double_close
