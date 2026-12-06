@@ -1,0 +1,84 @@
+# PARTIAL capture of Zillow 38107 under $100k (61 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38107/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$75,000](https://www.zillow.com/homedetails/775-Leath-St-Memphis-TN-38107/42137906_zpid/)
+
+  - **4** bds
+  - **4** ba
+  - **2,160** sqft
+
+Multi-family home for sale
+[775 Leath St, Memphis, TN 38107](https://www.zillow.com/homedetails/775-Leath-St-Memphis-TN-38107/42137906_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+83 days on Zillow
+
+- [$20,000](https://www.zillow.com/homedetails/212-Vollintine-Ave-Memphis-TN-38107/466617147_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **755** sqft
+
+For sale by owner
+[212 Vollintine Ave, Memphis, TN 38107](https://www.zillow.com/homedetails/212-Vollintine-Ave-Memphis-TN-38107/466617147_zpid/)
+More
+22 days on Zillow
+
+- [$85,000](https://www.zillow.com/homedetails/914-Crockett-St-Memphis-TN-38107/42132781_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,599** sqft
+
+House for sale
+[914 Crockett St, Memphis, TN 38107](https://www.zillow.com/homedetails/914-Crockett-St-Memphis-TN-38107/42132781_zpid/)
+GROOME & CO.. Listing provided by MAAR
+More
+Brand-new ac condenser
+
+- [$86,000](https://www.zillow.com/homedetails/855-Dickinson-St-Memphis-TN-38107/42149701_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,215** sqft
+
+House for sale
+[855 Dickinson St, Memphis, TN 38107](https://www.zillow.com/homedetails/855-Dickinson-St-Memphis-TN-38107/42149701_zpid/)
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $10,000 (11/24)
+
+- [$49,900](https://www.zillow.com/homedetails/738-Olympic-St-Memphis-TN-38107/42133694_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,192** sqft
+
+House for sale
+[738 Olympic St, Memphis, TN 38107](https://www.zillow.com/homedetails/738-Olympic-St-Memphis-TN-38107/42133694_zpid/)
+WEICHERT, REALTORS-BENCHMARK. Listing provided by MAAR
+More
+18 days on Zillow
+
+- [$3,500](https://www.zillow.com/homedetails/1204-Bammel-Ave-Memphis-TN-38107/42155125_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **784** sqft
+
+House for sale
+[1204 Bammel Ave, Memphis, TN 38107](https://www.zillow.com/homedetails/1204-Bammel-Ave-Memphis-TN-38107/42155125_zpid/)
+More
+Price cut: $4,000 (12/4)
+
+- [$45,000](https://www.zillow.com/homedetails/766-Hastings-St-Memphis-TN-38107/42132377_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,026** sqft
+
+House for sale
+[766 Hastings St, Memphis, TN 38107](https://www.zillow.com/homedetails/766-Hastings-St-Memphis-TN-38107/42132377_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Brick home

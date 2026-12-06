@@ -1,0 +1,192 @@
+# PARTIAL capture of Zillow 38109 under $50k (71 results total, chunks 0 and 2)
+# URL: https://www.zillow.com/memphis-tn-38109/?searchQueryState={"regionSelection":[{"regionId":74647,"regionType":7}],"filterState":{"price":{"max":50000}}}
+
+- [$42,000](https://www.zillow.com/homedetails/432-W-Peebles-Rd-Memphis-TN-38109/42241516_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,041** sqft
+
+House for sale
+[432 W Peebles Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/432-W-Peebles-Rd-Memphis-TN-38109/42241516_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $1,500 (11/29)
+
+- [$45,000](https://www.zillow.com/homedetails/1732-Farrington-St-Memphis-TN-38109/42147661_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **969** sqft
+
+For sale by owner
+[1732 Farrington St, Memphis, TN 38109](https://www.zillow.com/homedetails/1732-Farrington-St-Memphis-TN-38109/42147661_zpid/)
+More
+New roof
+
+- [$20,000](https://www.zillow.com/homedetails/92-Silverage-Ave-Memphis-TN-38109/42148084_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **960** sqft
+
+For sale by owner
+[92 Silverage Ave, Memphis, TN 38109](https://www.zillow.com/homedetails/92-Silverage-Ave-Memphis-TN-38109/42148084_zpid/)
+More
+64 days on Zillow
+
+- [$25,000](https://www.zillow.com/homedetails/3044-Green-Rd-Memphis-TN-38109/42241942_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **840** sqft
+
+House for sale
+[3044 Green Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/3044-Green-Rd-Memphis-TN-38109/42241942_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $4,999 (12/4)
+
+- [$29,500](https://www.zillow.com/homedetails/57-W-Frank-Ave-Memphis-TN-38109/42176456_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,147** sqft
+
+For sale by owner
+[57 W Frank Ave, Memphis, TN 38109](https://www.zillow.com/homedetails/57-W-Frank-Ave-Memphis-TN-38109/42176456_zpid/)
+More
+Brand new roof
+
+- [$49,900](https://www.zillow.com/homedetails/4975-Tulane-Rd-Memphis-TN-38109/42251849_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,127** sqft
+
+House for sale
+[4975 Tulane Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/4975-Tulane-Rd-Memphis-TN-38109/42251849_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Price cut: $15,000 (12/3)
+
+- [$39,900](https://www.zillow.com/homedetails/80-E-Bodley-Ave-Memphis-TN-38109/42177184_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,067** sqft
+
+House for sale
+[80 E Bodley Ave, Memphis, TN 38109](https://www.zillow.com/homedetails/80-E-Bodley-Ave-Memphis-TN-38109/42177184_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Large front porch
+
+- [$50,000](https://www.zillow.com/homedetails/433-Blanche-Rd-Memphis-TN-38109/42246457_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **986** sqft
+
+House for sale
+[433 Blanche Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/433-Blanche-Rd-Memphis-TN-38109/42246457_zpid/)
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $5,000 (11/18)
+
+- [$35,000](https://www.zillow.com/homedetails/1926-Riverside-Blvd-Memphis-TN-38109/42147819_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,316** sqft
+
+House for sale
+[1926 Riverside Blvd, Memphis, TN 38109](https://www.zillow.com/homedetails/1926-Riverside-Blvd-Memphis-TN-38109/42147819_zpid/)
+MY HOME REALTY, LLC. Listing provided by MAAR
+More
+29 days on Zillow
+
+- [$17,680](https://www.zillow.com/homedetails/175-W-Frank-Ave-Memphis-TN-38109/42176583_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **657** sqft
+
+House for sale
+[175 W Frank Ave, Memphis, TN 38109](https://www.zillow.com/homedetails/175-W-Frank-Ave-Memphis-TN-38109/42176583_zpid/)
+REALHOME SERVICES & SOLUTIONS,. Listing provided by MAAR
+More
+38 days on Zillow
+
+- [$39,000](https://www.zillow.com/homedetails/4619-Percy-Rd-Memphis-TN-38109/42246446_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **768** sqft
+
+Auction
+[4619 Percy Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/4619-Percy-Rd-Memphis-TN-38109/42246446_zpid/)
+WILLIAMS & WILLIAMS REAL ESTATE AUCTIONS, Emerson Jerry King. Listing provided by My State MLS
+More
+66 days on Zillow
+
+- [$22,500](https://www.zillow.com/homedetails/4854-High-Point-Cv-LOT-13-Memphis-TN-38109/466948240_zpid/)
+
+  - **0.49 acres lot**
+
+Lot / Land for sale
+[4854 High Point Cv Lot 13, Memphis, TN 38109](https://www.zillow.com/homedetails/4854-High-Point-Cv-LOT-13-Memphis-TN-38109/466948240_zpid/)
+CRYE-LEIKE OF MS. Listing provided by MAAR
+More
+16 hours ago
+
+- [$49,900](https://www.zillow.com/homedetails/3731-Horn-Lake-Rd-Memphis-TN-38109/2062285236_zpid/)
+
+  - **15 acres lot**
+
+Lot / Land for sale
+[3731 Horn Lake Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/3731-Horn-Lake-Rd-Memphis-TN-38109/2062285236_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Peaceful setting
+
+- [$19,000](https://www.zillow.com/homedetails/3446-Cook-Rd-Memphis-TN-38109/42269515_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **840** sqft
+
+Auction
+[3446 Cook Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/3446-Cook-Rd-Memphis-TN-38109/42269515_zpid/)
+WILLIAMS & WILLIAMS REAL ESTATE AUCTIONS, Emerson Jerry King. Listing provided by My State MLS
+More
+66 days on Zillow
+
+- [$5,000](https://www.zillow.com/homedetails/3273-S-Gill-Rd-338-Memphis-TN-38109/348738277_zpid/)
+
+  - **0.82 acres lot**
+
+Lot / Land for sale
+[3273 S Gill Rd #338, Memphis, TN 38109](https://www.zillow.com/homedetails/3273-S-Gill-Rd-338-Memphis-TN-38109/348738277_zpid/)
+WELCH REALTY, LLC. Listing provided by MAAR
+More
+951 days on Zillow
+
+- [$12,500](https://www.zillow.com/homedetails/733737-Flynn-Rd-Memphis-TN-38109/466916185_zpid/)
+
+  - **0.66 acres lot**
+
+Lot / Land for sale
+[733&737 Flynn Rd, Memphis, TN 38109](https://www.zillow.com/homedetails/733737-Flynn-Rd-Memphis-TN-38109/466916185_zpid/)
+REALTY STAR GROUP SC LLC, Jeanette Mckendry. Listing provided by My State MLS
+More
+2 days on Zillow
+
+- [$44,000](https://www.zillow.com/homedetails/114-W-Dison-Ave-Memphis-TN-38109/42148278_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **746** sqft
+
+House for sale
+[114 W Dison Ave, Memphis, TN 38109](https://www.zillow.com/homedetails/114-W-Dison-Ave-Memphis-TN-38109/42148278_zpid/)

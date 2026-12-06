@@ -1,0 +1,95 @@
+# PARTIAL capture of Zillow 38106 under $100k (160 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38106/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$80,000](https://www.zillow.com/homedetails/1123-Rozelle-St-Memphis-TN-38106/42142326_zpid/)
+
+  - **6** bds
+  - **2** ba
+  - **2,300** sqft
+
+For sale by owner
+[1123 Rozelle St, Memphis, TN 38106](https://www.zillow.com/homedetails/1123-Rozelle-St-Memphis-TN-38106/42142326_zpid/)
+More
+New roof
+
+- [$55,000](https://www.zillow.com/homedetails/1482-Cameron-St-Memphis-TN-38106/42145876_zpid/)
+
+  - **6** bds
+  - **2** ba
+  - **1,650** sqft
+
+For sale by owner
+[1482 Cameron St, Memphis, TN 38106](https://www.zillow.com/homedetails/1482-Cameron-St-Memphis-TN-38106/42145876_zpid/)
+More
+New windows
+
+- [$60,000](https://www.zillow.com/homedetails/688-E-McKellar-Ave-Memphis-TN-38106/42175055_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,309** sqft
+
+House for sale
+[688 E McKellar Ave, Memphis, TN 38106](https://www.zillow.com/homedetails/688-E-McKellar-Ave-Memphis-TN-38106/42175055_zpid/)
+BESPOKE REALTY. Listing provided by MAAR
+More
+New roof
+
+- [$4,000](https://www.zillow.com/homedetails/1431-Gaither-Pkwy-Memphis-TN-38106/42127607_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,265** sqft
+
+House for sale
+[1431 Gaither Pkwy, Memphis, TN 38106](https://www.zillow.com/homedetails/1431-Gaither-Pkwy-Memphis-TN-38106/42127607_zpid/)
+UNITED REAL ESTATE MID SOUTH. Listing provided by MAAR
+More
+29 days on Zillow
+
+- [$9,900](https://www.zillow.com/homedetails/126-Lucy-Ave-Memphis-TN-38106/42135103_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,511** sqft
+
+House for sale
+[126 Lucy Ave, Memphis, TN 38106](https://www.zillow.com/homedetails/126-Lucy-Ave-Memphis-TN-38106/42135103_zpid/)
+PROCESS REALTY SERVICES. Listing provided by MAAR
+More
+Large majority brick home
+
+- [$49,900](https://www.zillow.com/homedetails/1654-Ely-St-Memphis-TN-38106/42146474_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **831** sqft
+
+House for sale
+[1654 Ely St, Memphis, TN 38106](https://www.zillow.com/homedetails/1654-Ely-St-Memphis-TN-38106/42146474_zpid/)
+More
+Price cut: $5,000 (12/4)
+
+- [$40,900](https://www.zillow.com/homedetails/720-Lucille-Ave-Memphis-TN-38106/42174797_zpid/)
+
+  - **4** bds
+  - **3** ba
+  - **1,564** sqft
+
+House for sale
+[720 Lucille Ave, Memphis, TN 38106](https://www.zillow.com/homedetails/720-Lucille-Ave-Memphis-TN-38106/42174797_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+124 days on Zillow
+
+- [$55,000](https://www.zillow.com/homedetails/1368-Kerr-Ave-Memphis-TN-38106/42173274_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,110** sqft
+
+House for sale
+[1368 Kerr Ave, Memphis, TN 38106](https://www.zillow.com/homedetails/1368-Kerr-Ave-Memphis-TN-38106/42173274_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $15,000 (12/1)
