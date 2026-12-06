@@ -109,3 +109,35 @@ ACTIVE rows citywide: 18 -> 38. Rows: 459 -> 481.
 - 38109 has 26 unverified against 4 verified.
 - Call Harris & Harris for 1571 Jackson Ave pricing and for the whole package.
 - Get a real transactional funding quote to replace FundingTerms defaults.
+
+## T10 - 38106 and 38111 walked. DONE 2026-12-04
+- 38106: was 39 rows, zero verified. Now 52 rows, 9 confirmed active.
+  Best: 1410 Hemlock $27,000 (cheapest gut rehab, brick, newer roof, stripped
+  to studs, but bans assignment), 1165 Cannon $38,000 for 1,600sf (best size
+  per dollar south of the river, cash only, bans wholesalers), 1455 Doris
+  $75,000 (new 220 wiring, sheetrock, ducts, insulation, 5 year roof),
+  1388 Preston $65,000 after a $50,000 cut, 2219 Pratt $70,000 WITH AN ACRE
+  OF LAND, 1380 Quinn $50,000 (finish job not a gut), 1355 Ethlyn $48,400
+  (listing cites renovated comps $110k-$145k and rents $900-$1,300).
+- 38111: was 31 rows, 1 verified. Now 40 rows, 9 confirmed active.
+  Best: 530 Marianna $84,900 for 2,169sf and 5 bed (biggest house for the
+  money), 3078 Chisca $95,000 near University of Memphis, 776 Newell $95,000
+  (fire damaged but ALREADY GUTTED with studs repaired - demolition done),
+  761 Moon $79,900 cosmetic only - the fair-condition tier.
+
+IMPORTANT FINDING - assignment bans are widespread. Seven active listings now
+carry not_assignable: 1410 Hemlock, 1165 Cannon, 1190 Cannon, 1827 S Wellington,
+3246 Chisca (38106/38111) plus 941 Jehl and 3160 Range Line from earlier. These
+can only ever be a double close. The screen now refuses to present them as
+assignable.
+
+ACTIVE rows citywide: 38 -> 55. Rows: 481 -> 502.
+
+## T11 - Next block (not started)
+- 417 of 502 rows still unverified.
+- Largest remaining unverified blocks: 38108 (55 unverified), 38118 (51),
+  38114 (47), 38106 (38), 38127 (33), 38111 (28), 38109 (26).
+- 38116 has 22 rows and ZERO verified. That is now the worst-covered ZIP.
+- 38134 has 8 rows and zero. 38119 has 7 and zero.
+- Still need a real transactional funding quote for FundingTerms.
+- Still need 1571 Jackson Ave pricing from Harris & Harris.
