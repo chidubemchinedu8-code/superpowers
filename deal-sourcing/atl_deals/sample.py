@@ -215,7 +215,7 @@ def generate(today_iso: str = "2026-12-04") -> tuple[list[dict], list[dict]]:
         # Distressed sellers list below ARV; turnkey lists at or above.
         # A distressed seller lists below ARV; a turnkey owner lists at or above.
         # The spread bands are deliberately wide enough that real wholesale maths
-        # (70% ARV − repairs − fee) still produces losers: not every cheap house is
+        # (70% ARV - repairs - fee) still produces losers: not every cheap house is
         # a deal, and the pipeline must say so.
         ratio = {
             "hot": rng.uniform(0.36, 0.58),

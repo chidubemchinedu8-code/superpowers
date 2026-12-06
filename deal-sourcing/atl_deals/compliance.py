@@ -2,9 +2,9 @@
 
 Two lists gate outreach, both plain CSV you maintain:
 
-- `data/dnc.csv`     — phone/email that must never be dialed/mailed (federal +
+- `data/dnc.csv`     - phone/email that must never be dialed/mailed (federal +
                        state DNC, prior opt-outs, your own do-not-contact list)
-- `data/consent.csv` — optional ledger: `phone_or_email,status,date,note` where
+- `data/consent.csv` - optional ledger: `phone_or_email,status,date,note` where
                        status is `opt_in`, `opt_out`, or `existing_relationship`
 
 The pipeline never fabricates consent. A listing with no ledger entry is still

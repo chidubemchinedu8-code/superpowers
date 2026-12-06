@@ -1,7 +1,7 @@
 """Exit-side tests: a deal with no buyer spread is not a deal.
 
 These encode the two real losses. If someone loosens the threshold to make a
-listing "pass", these tests break — which is the point.
+listing "pass", these tests break - which is the point.
 """
 
 from __future__ import annotations
@@ -78,7 +78,7 @@ class WorkableDealTests(unittest.TestCase):
         self.assertTrue(r.workable, r.reason)
 
     def test_unknown_repairs_should_not_pass(self):
-        """With repairs at zero the test is optimistic — callers must know that."""
+        """With repairs at zero the test is optimistic - callers must know that."""
         r = test_exit(arv=157_000, contract_price=85_000, repairs=0, assignment_price=95_000)
         # Even with zero repairs this one is marginal, proving repairs drive it.
         self.assertLess(r.buyer_spread, 20_000)

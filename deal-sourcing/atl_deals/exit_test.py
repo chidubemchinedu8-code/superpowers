@@ -1,10 +1,10 @@
-"""End-buyer spread test — the gate that decides whether a deal can be sold.
+"""End-buyer spread test - the gate that decides whether a deal can be sold.
 
 A wholesale deal has two customers. The seller must accept a discount, and the
 end buyer must still make money after repairs. The acquisition buy box only
 tests the first. This module tests the second, because deals die there.
 
-Worked example — the Columbus deal that died:
+Worked example - the Columbus deal that died:
 
     ARV                       $219,100
     buyer ceiling (70%)       $153,370   <- what a flipper will pay, all-in

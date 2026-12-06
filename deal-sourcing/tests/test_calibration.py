@@ -46,7 +46,7 @@ class CalibrationHarnessTests(unittest.TestCase):
             self.assertTrue(
                 r.open_below_close,
                 f"{r.deal.deal_id}: open {r.open_offer:,} >= closed "
-                f"{r.deal.contracted:,} — anchor leaves no room",
+                f"{r.deal.contracted:,} - anchor leaves no room",
             )
 
     def test_anchor_is_near_65pct_of_asking(self):
@@ -61,7 +61,7 @@ class CalibrationHarnessTests(unittest.TestCase):
             self.assertLess(r.deal.close_pct_of_asking, 0.95, r.deal.deal_id)
 
     def test_lift_needed_is_negotiable(self):
-        """A 65% anchor must be reachable — average lift under 50%."""
+        """A 65% anchor must be reachable - average lift under 50%."""
         s = calibration.summary(self.results)
         self.assertLess(s["avg_lift_needed"], 0.50)
 
@@ -83,7 +83,7 @@ class AnchorDriftTests(unittest.TestCase):
                 overshot.append(d.deal_id)
         self.assertTrue(
             overshot,
-            "MAO x 85% no longer exceeds asking on any deal — "
+            "MAO x 85% no longer exceeds asking on any deal - "
             "re-check whether the old formula should be reconsidered",
         )
 

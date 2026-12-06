@@ -68,7 +68,7 @@ def band_for(cfg: dict, zipc: str) -> tuple[float, float] | None:
 # ---------------------------------------------------------------------------
 
 def _int(value, default=0) -> int:
-    if value in (None, "", "—", "-"):
+    if value in (None, "", "-", "-"):
         return default
     try:
         return int(round(float(str(value).replace("$", "").replace(",", "").strip())))

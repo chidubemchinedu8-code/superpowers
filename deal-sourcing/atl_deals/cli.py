@@ -165,7 +165,7 @@ def cmd_postmortem(args) -> int:
         print("No losses recorded.")
         return 0
     s = calibration.failure_summary(losses)
-    print("POSTMORTEM — deals recorded as lost\n")
+    print("POSTMORTEM - deals recorded as lost\n")
     print(f"{'deal':12} {'market':12} {'ask':>8} {'contract':>9} {'disc%':>6} "
           f"{'band':>9} {'buyer$':>9} {'died at':>10}")
     print("-" * 86)
@@ -189,7 +189,7 @@ def cmd_postmortem(args) -> int:
     print()
     thin = [x for x in losses if x.asking and x.contract / x.asking > 0.90]
     if thin:
-        print("PATTERN — contract price was within 10% of asking:")
+        print("PATTERN - contract price was within 10% of asking:")
         for x in thin:
             print(f"  {x.deal_id}: {x.contract / x.asking:.0%} of asking "
                   f"(${x.asking - x.contract:,} off list). "

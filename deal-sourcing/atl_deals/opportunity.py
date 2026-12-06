@@ -60,6 +60,7 @@ STATUS_OFF_MARKET = "off_market"
 STATUS_UNKNOWN = "unknown"    # never verified - not callable at face value
 STATUS_CONFLICT = "conflict"  # a sold record AND a live listing: trust neither
 STATUS_NOT_SFR = "not_sfr"    # condo or vacant land: the single-family ARV model cannot price it
+STATUS_NOT_ASSIGNABLE = "not_assignable"  # listing bans assignment of contract: cannot wholesale it
 
 STATUS_LABEL = {
     STATUS_ACTIVE: "For sale",
@@ -70,6 +71,7 @@ STATUS_LABEL = {
     STATUS_UNKNOWN: "Unverified",
     STATUS_CONFLICT: "Conflicting records",
     STATUS_NOT_SFR: "Not single-family (condo/land)",
+    STATUS_NOT_ASSIGNABLE: "Listing bans assignment",
 }
 
 # Statuses that mean there is no seller to negotiate with today.
@@ -78,7 +80,7 @@ STATUS_LABEL = {
 # have sold records, so the safe reading of a conflict is "assume gone".
 NOT_BUYABLE = {
     STATUS_PENDING, STATUS_SOLD, STATUS_RENTAL, STATUS_OFF_MARKET, STATUS_CONFLICT,
-    STATUS_NOT_SFR,
+    STATUS_NOT_SFR, STATUS_NOT_ASSIGNABLE,
 }
 
 

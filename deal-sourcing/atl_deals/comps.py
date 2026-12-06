@@ -170,7 +170,7 @@ def estimate_arv(
         weights = [w for _, w, _ in picked]
         ppsf = _weighted_median(values, weights)
         arv = int(round(ppsf * listing.sqft, -3))
-        method = f"weighted median ${ppsf:,.0f}/sqft × {listing.sqft:,} sqft"
+        method = f"weighted median ${ppsf:,.0f}/sqft x {listing.sqft:,} sqft"
         if len(picked) >= 2:
             sd = statistics.pstdev(values)
             cv = sd / ppsf if ppsf else 1.0

@@ -157,7 +157,7 @@ class Contact:
 
     def label(self) -> str:
         bits = [b for b in (self.name, self.phone, self.email) if b]
-        return " · ".join(bits)
+        return " | ".join(bits)
 
 
 @dataclass

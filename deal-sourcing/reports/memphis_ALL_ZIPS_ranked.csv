@@ -1,140 +1,140 @@
 #,BAND,STATUS,WHY STATUS,ADDRESS,ZIP,ASK,SQFT,BEDS,TIER,ARV,REHAB,CEILING,PROFIT,OFF_ASK,EXIT,CONDITION_EVIDENCE
 1,VERIFY,unknown,,77 Vance Ave 301,38103,55000,1250,3,DISTRESSED,300625,56250,0,84688,,,"remarks say ""structural"""
-2,TAKE,active,"confirmed live FSBO on Zillow at $29,500, 3bd/1ba, 1,147sf, brand new roof; also MLS 10209466 at $38,000",57 W Frank Ave,38109,29500,1147,3,TURNKEY,119288,5735,0,33767,,,"remarks say ""new roof"""
-3,TAKE,unknown,,2849 Harvard Ave,38112,38700,1016,2,LIGHT,154686,30480,0,24600,,,no condition language; assumed LIGHT
-4,TAKE,unknown,,3203 Seminole Rd,38111,48000,1038,2,FAIR,142984,20760,0,16829,,,"remarks say ""tenant occupied"""
-5,TAKE,active,"confirmed live FSBO on Zillow at $20,000, 3bd/2ba, 960sf",92 Silverage Ave,38109,20000,960,3,LIGHT,111360,28800,0,14652,,,no remarks; assumed LIGHT
-6,TAKE,unknown,,1732 Farrington St,38109,45000,969,2,TURNKEY,112404,4845,0,14338,,,"remarks say ""new roof"""
-7,TAKE,unknown,,3160 Range Line Ave,38127,15000,1000,3,LIGHT,101500,30000,0,11550,,,no remarks; assumed LIGHT
-8,TAKE,unknown,,1592 Sydney St,38108,20000,993,2,LIGHT,107989,29790,0,11302,,,"remarks say ""as-is"""
-9,TAKE,unknown,,250 E Alston Ave,38126,25000,1299,3,LIGHT,126652,38970,0,10186,,,"remarks say ""as is"""
-10,TAKE,unknown,,3497 Mayflower Ave,38122,49900,1200,3,LIGHT,156000,36000,0,8800,,,no remarks; assumed LIGHT
-11,TAKE,unknown,,3702 Grey Rd,38108,25000,1232,2,LIGHT,120120,36960,0,7624,,,no remarks; assumed LIGHT
-12,TAKE,unknown,,2139 Lyon Ave,38108,22000,817,2,LIGHT,98040,24510,0,7618,,,no condition language; assumed LIGHT
-13,THIN,unknown,,605 E Mallory Ave,38106,55000,1259,3,LIGHT,163670,37770,0,7299,,,"remarks say ""fixer"""
-14,THIN,active,"confirmed live on Redfin and REMAX MLS 10233355 at $17,680, 2bd/1ba, 657sf",175 W Frank Ave,38109,17680,657,2,LIGHT,84096,19710,0,6977,,,"remarks say ""fixer"""
-15,THIN,unknown,,2157 Wabash Ave,38114,28000,1108,3,LIGHT,115232,33240,0,4922,,,"remarks say ""as is"""
-16,THIN,unknown,,2236 Stovall Ave,38108,27000,1000,2,LIGHT,108750,30000,0,4625,,,no remarks; assumed LIGHT
-17,THIN,unknown,,766 Hastings St,38107,45000,1026,3,LIGHT,133893,30780,0,3445,,,no condition language; assumed LIGHT
-18,THIN,unknown,,2076 Farrington St,38109,18000,600,2,LIGHT,76800,18000,0,3260,,,no condition language; assumed LIGHT
-19,THIN,unknown,,1563 Maplewood St,38108,25000,768,2,LIGHT,92160,23040,0,1972,,,no remarks; assumed LIGHT
-20,THIN,unknown,,2316 Eldridge Ave,38108,29900,1000,3,LIGHT,108750,30000,0,1725,,,no remarks; assumed LIGHT
-21,THIN,unknown,,125 Lucy Ave,38106,9900,1000,3,DISTRESSED,101500,45000,0,1650,,,"remarks say ""full rehab"""
-22,THIN,unknown,,2226 Eldridge Ave,38108,30000,1000,3,LIGHT,108750,30000,0,1625,,,no remarks; assumed LIGHT
-23,THIN,unknown,,2181 Brown Ave,38108,30000,1000,2,LIGHT,108750,30000,0,1625,,,no remarks; assumed LIGHT
-24,THIN,unknown,,4955 Amboy Rd,38117,90000,1200,3,LIGHT,202800,36000,0,1460,,,no remarks; assumed LIGHT
-25,THIN,unknown,,341 E Mclemore Ave,38106,24900,1184,3,LIGHT,107744,35520,0,501,,,no condition language; assumed LIGHT
-26,THIN,unknown,,80 E Bodley Ave,38109,39900,1067,3,LIGHT,123772,32010,0,230,,,no condition language; assumed LIGHT
-27,DEAD,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",891 Meagher St,38108,9900,1080,2,LIGHT,117450,32400,0,0,,,no condition language; assumed LIGHT
-28,DEAD,sold,"sold twice on record: $16,000 on 12/8/2025 and $25,000 on 3/27/2026",2633 Midland Ave,38111,25000,800,2,LIGHT,121600,24000,0,0,,,no remarks; assumed LIGHT
-29,DEAD,rental,"sold 12/1/2025 for $70,000; now listed for rent at $1,075/mo",1106 Parkland Rd,38111,79000,843,2,FAIR,128136,16860,0,0,,,"remarks say ""newer roof"""
-30,DEAD,sold,"sold; also the known comp trap, allow_multi false",1987 Murley Ave,38114,95000,3000,6,LIGHT,187200,90000,0,0,,,no condition language; assumed LIGHT
-31,DEAD,pending,active under contract,973 Doris Ave,38106,65000,1338,3,LIGHT,93660,40140,0,0,,,no remarks; assumed LIGHT
-32,DEAD,conflict,"Zillow shows $29,999 (cut $5,001 on 11/7); Movoto shows $55,000 as of 6/2026 on MLS 10217430. Sold 8/30/2024 for $60,000.",3044 Green Rd,38109,29999,840,3,FAIR,107520,16800,0,0,,,"remarks say ""cosmetic"""
-33,DEAD,sold,"sold 10/2/2026 for $18,750; was part of an 8-unit duplex package, all 8 sold together",1074 Overton Park Ave,38105,25000,1200,2,FAIR,182520,24000,0,0,,,"remarks say ""cosmetic"""
-34,DEAD,conflict,"$55,000 on Redfin but $36,500 on a later Redfin page and $199,000 on REMAX; a McLemore Auction sold record also exists",509 Leath St,38105,45000,1000,3,LIGHT,169650,30000,0,0,,,no remarks; assumed LIGHT
-35,DEAD,sold,sold 9/18/2026,993 Alaska St,38107,27000,1000,3,LIGHT,130500,30000,0,0,,,no remarks; assumed LIGHT
-36,DEAD,pending,under contract,1240 Louisville Ave,38107,70000,1879,3,LIGHT,143744,56370,0,0,,,no condition language; assumed LIGHT
-37,DEAD,conflict,"sold record at $30,000; now listed at $195,000 as a 1,524sf renovation. Our $20,000 / 1,000sf row matches neither",341 Laclede Ave,38126,20000,1000,3,LIGHT,108750,30000,0,0,,,no remarks; assumed LIGHT
-38,DEAD,sold,"sold 5/1/2026 for $105,000; was listed 160k then 144k then 128k",1276 Carr Ave,38104,144000,3400,5,LIGHT,376584,102000,0,0,,,"remarks say ""fixer"""
-39,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 405,38103,99900,700,0,LIGHT,207200,21000,0,0,,,no condition language; assumed LIGHT
-40,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 1502,38103,99900,700,0,LIGHT,207200,21000,0,0,,,no condition language; assumed LIGHT
-41,DEAD,sold,"sold 5/29/2026 for $75,000 on MLS 10212280",3279 Hanna Dr,38128,100000,1421,3,LIGHT,111122,42630,0,0,,,no condition language; assumed LIGHT
-42,DEAD,pending,house number never published; cannot be called until resolved,Jardin Pl UNRESOLVED,38141,105300,1495,2,LIGHT,144417,44850,0,0,,,no condition language; assumed LIGHT
-43,DEAD,conflict,"same address listed at $107,500 as COMPLETE REHAB NEEDED and at $199,999 as HOME COMPLETELY UPDATED",1251 Lamar Ave,38104,107500,1390,3,LIGHT,197380,41700,0,0,,,no condition language; assumed LIGHT
-44,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 1202,38103,95000,433,1,LIGHT,128168,12990,0,0,,,no condition language; assumed LIGHT
-45,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 603,38103,59900,400,1,LIGHT,118400,12000,0,0,,,no condition language; assumed LIGHT
-46,DEAD,pending,listed as Pending on Homefinder,7893 Collins Wood Cv,38125,240000,1500,3,LIGHT,158700,45000,0,0,,,no remarks; assumed LIGHT
-47,THIN,unknown,,2331 Staten Ave,38108,29500,1148,4,LIGHT,111930,34440,0,-89,,,no condition language; assumed LIGHT
-48,THIN,unknown,,1410 Hemlock St,38106,27000,1000,3,LIGHT,101500,30000,0,-450,,,no remarks; assumed LIGHT
-49,THIN,unknown,,119 Dove Ave,38106,30949,1092,3,LIGHT,110838,32760,0,-622,,,no remarks; assumed LIGHT
-50,THIN,unknown,,3108 Beaumont Ave,38114,39900,900,3,LIGHT,115200,27000,0,-760,,,no remarks; assumed LIGHT
-51,THIN,unknown,,402 Boston St,38111,59900,1100,2,LIGHT,151525,33000,0,-1332,,,"remarks say ""needs work"""
-52,THIN,unknown,,2481 Peres Ave,38108,35000,1044,4,LIGHT,113535,31320,0,-1346,,,no remarks; assumed LIGHT
-53,THIN,unknown,,123 W Frank Ave,38109,28900,700,2,LIGHT,89600,21000,0,-1680,,,no remarks; assumed LIGHT
-54,THIN,unknown,,817 S Parkway Ave E,38106,28900,1000,3,LIGHT,101500,30000,0,-2350,,,no remarks; assumed LIGHT
-55,THIN,unknown,,258 Cambridge Ave,38106,28900,1000,3,LIGHT,101500,30000,0,-2350,,,no remarks; assumed LIGHT
-56,THIN,unknown,,1011 Harrison St,38108,37439,1075,2,LIGHT,116906,32250,0,-2355,,,no remarks; assumed LIGHT
-57,THIN,unknown,,808 Columbia St,38112,59000,808,2,LIGHT,135744,24240,0,-2719,,,no remarks; assumed LIGHT
-58,THIN,unknown,,432 W Peebles Rd,38109,42000,1041,3,LIGHT,120756,31230,0,-3201,,,no remarks; assumed LIGHT
-59,THIN,unknown,,1339 Stonewall St,38108,40000,800,3,FAIR,96000,16000,0,-3300,,,"remarks say ""renovated"""
-60,THIN,unknown,,2281 Alameda Cv,38108,35000,1000,3,LIGHT,108750,30000,0,-3375,,,no remarks; assumed LIGHT
-61,NEGOTIATE,unknown,,1021 Chelsea Ave,38107,37500,2000,4,LIGHT,153000,60000,0,-4900,,,no condition language; assumed LIGHT
-62,NEGOTIATE,unknown,,4721 Queens Lace Ct 56,38118,46000,1079,2,LIGHT,125164,32370,0,-5255,,,no remarks; assumed LIGHT
-63,NEGOTIATE,unknown,,941 Jehl Ave,38107,35000,1330,3,LIGHT,119700,39900,0,-5610,,,no remarks; assumed LIGHT
-64,NEGOTIATE,unknown,,2352 Shasta Ave,38108,39500,1259,3,LIGHT,122752,37770,0,-5844,,,no remarks; assumed LIGHT
-65,NEGOTIATE,unknown,,1501 Hamilton St,38114,45000,900,2,LIGHT,115200,27000,0,-5860,,,no remarks; assumed LIGHT
-66,NEGOTIATE,unknown,,1594 Maplewood St,38108,35000,806,2,LIGHT,96720,24180,0,-5976,,,no condition language; assumed LIGHT
-67,NEGOTIATE,unknown,,753 Lipford St,38112,77500,1100,3,LIGHT,167475,33000,0,-7768,,,no remarks; assumed LIGHT
-68,NEGOTIATE,unknown,,3430 Hendricks Ave,38111,65000,825,2,FAIR,125400,16500,0,-8220,,,"remarks say ""rented"""
-69,NEGOTIATE,unknown,,3142 Harvester Ln E,38127,34900,1000,2,LIGHT,101500,30000,0,-8350,,,no condition language; assumed LIGHT
-70,NEGOTIATE,unknown,,2387 Norman Ave,38108,50000,1000,2,FAIR,108750,20000,0,-8375,,,"remarks say ""renovated"""
-71,NEGOTIATE,unknown,,400 Hazelwood Rd,38109,30000,1386,3,LIGHT,110880,41580,0,-8464,,,no condition language; assumed LIGHT
-72,NEGOTIATE,unknown,,268 E Alston Ave,38126,40000,1200,2,LIGHT,117000,36000,0,-8600,,,no condition language; assumed LIGHT
-73,NEGOTIATE,unknown,,1049 S Willett Ave,38114,30000,2000,6,LIGHT,136000,60000,0,-9300,,,no remarks; assumed LIGHT
-74,NEGOTIATE,unknown,,3243 Thirteen Colony Mall 2B,38115,62500,1452,3,TURNKEY,106867,7260,0,-9453,,,"remarks say ""new roof"""
-75,NEGOTIATE,unknown,,6692 Whispering Oak Pl 2,38120,99000,900,1,LIGHT,187200,27000,0,-9460,,,no remarks; assumed LIGHT
-76,NEGOTIATE,unknown,,3061 Southern Ave,38111,59900,840,3,LIGHT,127680,25200,0,-10224,,,no remarks; assumed LIGHT
-77,NEGOTIATE,unknown,,1408 Eloise Rd,38106,34500,1150,3,LIGHT,104650,34500,0,-10245,,,no remarks; assumed LIGHT
-78,NEGOTIATE,unknown,,3621 Royal Wood Dr,38128,55000,1043,3,LIGHT,128550,31290,0,-10805,,,no remarks; assumed LIGHT
-79,NEGOTIATE,unknown,,41 S Mclean Blvd,38104,95000,1600,4,LIGHT,209024,48000,0,-11183,,,"remarks say ""as-is"""
-80,NEGOTIATE,unknown,,1377 Wabash Ave,38106,63000,1000,1,TURNKEY,101500,5000,0,-11450,,,"remarks say ""completely renovated"""
-81,WATCH,unknown,,1436 College St,38106,19200,1188,3,DISTRESSED,108108,53460,0,-11484,,,"remarks say ""uninhabitable"""
-82,WATCH,unknown,,1263 Dunnavant St,38106,20000,1200,3,DISTRESSED,109200,54000,0,-12060,,,"remarks say ""full rehab"""
-83,NEGOTIATE,unknown,,2609 Dunn Ave,38114,60000,894,2,FAIR,114432,17880,0,-12278,,,"remarks say ""newer roof"""
-84,WATCH,unknown,,3218 Thirteen Colony Mall 4B,38115,29000,1450,3,LIGHT,106720,43500,0,-12296,,,"remarks say ""as is"""
-85,NEGOTIATE,unknown,,674 Edith Ave,38126,44000,1000,3,LIGHT,108750,30000,0,-12375,,,no condition language; assumed LIGHT
-86,NEGOTIATE,unknown,,761 Moon St,38111,79900,1233,2,FAIR,152276,24660,0,-12467,,,"remarks say ""cosmetic"""
-87,NEGOTIATE,unknown,,3787 Fairmont Ave,38122,69900,1000,2,LIGHT,145000,30000,0,-12900,,,"remarks say ""needs work"""
-88,NEGOTIATE,unknown,,1764 Orr St,38108,45000,1000,3,LIGHT,108750,30000,0,-13375,,,no remarks; assumed LIGHT
-89,NEGOTIATE,unknown,,573 Stephens Place,38126,44900,1200,3,LIGHT,117000,36000,0,-13500,,,no condition language; assumed LIGHT
-90,NEGOTIATE,unknown,,900 Faxon Ave,38105,90000,900,2,LIGHT,168480,27000,0,-13564,,,no condition language; assumed LIGHT
-91,WATCH,unknown,,1386 Lambert St,38108,36900,696,2,LIGHT,83520,20880,0,-13816,,,no condition language; assumed LIGHT
-92,NEGOTIATE,active,"confirmed live on Redfin 38115 fixer-upper page at $55,000, 8,712sf lot, built 1976",4028 Spring Hollow Dr,38115,55000,1300,3,LIGHT,135200,39000,0,-13860,,,no remarks; assumed LIGHT
-93,NEGOTIATE,unknown,,3597 Baine Ave,38111,76000,875,2,FAIR,133000,17500,0,-14900,,,"remarks say ""rented"""
-94,NEGOTIATE,unknown,,3983 Grahamdale Cir 3983A,38122,70000,1140,2,LIGHT,148200,34200,0,-14960,,,no condition language; assumed LIGHT
-95,NEGOTIATE,unknown,,743 S Prescott St,38111,65000,1137,3,LIGHT,140420,34110,0,-15316,,,no condition language; assumed LIGHT
-96,NEGOTIATE,unknown,,2397 Shasta Ave,38108,54900,962,3,FAIR,104618,19240,0,-15407,,,"remarks say ""rented"""
-97,NEGOTIATE,unknown,,552 Stanley Dr,38122,75000,900,2,LIGHT,144000,27000,0,-15700,,,no remarks; assumed LIGHT
-98,WATCH,unknown,,1625 Patton St,38106,45000,900,2,LIGHT,100800,27000,0,-15940,,,no remarks; assumed LIGHT
-99,NEGOTIATE,unknown,,4171 Cliffdale St,38127,54900,1223,3,FAIR,111293,24460,0,-15955,,,"remarks say ""updated kitchen"""
-100,NEGOTIATE,unknown,,1463 S Willett St,38106,54500,1200,2,FAIR,109200,24000,0,-16560,,,"remarks say ""tenant occupied"""
-101,PASS,unknown,,2356 Dexter Ave,38108,30000,1895,3,LIGHT,120806,56850,0,-16786,,,no remarks; assumed LIGHT
-102,NEGOTIATE,unknown,,2997 Walnut Grove Rd 3,38111,59900,745,2,LIGHT,113240,22350,0,-17482,,,no remarks; assumed LIGHT
-103,WATCH,unknown,,1759 Marble Ave,38108,49500,1000,2,LIGHT,108750,30000,0,-17875,,,no remarks; assumed LIGHT
-104,NEGOTIATE,unknown,,838 Ioka Ave,38126,70000,1400,3,TURNKEY,105000,7000,0,-18000,,,"remarks say ""new roof"""
-105,NEGOTIATE,unknown,,5250 Flowering Peach Dr 1,38115,85000,1200,3,TURNKEY,124800,6000,0,-18140,,,"remarks say ""move in ready"""
-106,NEGOTIATE,unknown,,958 Semmes St,38111,95000,900,2,TURNKEY,136800,4500,0,-18240,,,"remarks say ""turnkey"""
-107,NEGOTIATE,unknown,,2277 Union Ave 206,38104,96550,710,1,LIGHT,161312,21300,0,-19432,,,no condition language; assumed LIGHT
-108,NEGOTIATE,unknown,,2091 Wooden Heart Ct 26,38116,85000,1750,3,TURNKEY,126438,8750,0,-19743,,,"remarks say ""move in ready"""
-109,NEGOTIATE,unknown,,3482 Hadley Rd,38111,85000,1200,2,FAIR,148200,24000,0,-19760,,,"remarks say ""rented"""
-110,NEGOTIATE,unknown,,1585 Court Ave,38104,149000,1157,3,TURNKEY,213582,5785,0,-19778,,,"remarks say ""move-in ready"""
-111,NEGOTIATE,unknown,,1297 Aubra Rd,38111,76000,1250,3,LIGHT,154375,37500,0,-19938,,,"remarks say ""as is"""
-112,WATCH,unknown,,1969 Dupont Ave,38127,45000,956,2,LIGHT,97034,28680,0,-20256,,,no condition language; assumed LIGHT
-113,NEGOTIATE,unknown,,3334 Given Ave,38122,79900,900,2,LIGHT,144000,27000,0,-20600,,,no remarks; assumed LIGHT
-114,NEGOTIATE,unknown,,3981 Grahamdale Cir 3981B,38122,80000,1200,3,LIGHT,156000,36000,0,-21300,,,no remarks; assumed LIGHT
-115,WATCH,unknown,,2681 Donna Ave,38114,55000,804,2,LIGHT,102912,24120,0,-21582,,,no remarks; assumed LIGHT
-116,PASS,unknown,,2396 Golden Ave,38108,35000,1525,3,LIGHT,105225,45750,0,-21592,,,no remarks; assumed LIGHT
-117,NEGOTIATE,unknown,,3673 S Deerwood Ave,38111,75000,1200,4,LIGHT,148200,36000,0,-21760,,,no remarks; assumed LIGHT
-118,WATCH,unknown,,1373 South Ave,38106,44900,1116,4,LIGHT,101556,33480,0,-21791,,,no remarks; assumed LIGHT
-119,WATCH,unknown,,1355 Ethlyn Ave,38106,48400,1000,2,LIGHT,101500,30000,0,-21850,,,no remarks; assumed LIGHT
-120,NEGOTIATE,unknown,,1657 S Perkins Rd,38117,109500,1000,2,LIGHT,188500,30000,0,-22050,,,"remarks say ""fixer"""
-121,WATCH,unknown,,3602 Ladue St,38127,49000,1008,3,LIGHT,102312,30240,0,-22122,,,"remarks say ""as is"""
-122,WATCH,unknown,,1444 Springdale St,38108,55000,1222,2,LIGHT,119145,36660,0,-22758,,,no remarks; assumed LIGHT
-123,PASS,unknown,,5022 Harrington Ave,38118,39900,1465,3,LIGHT,107824,43950,0,-22873,,,"remarks say ""handyman"""
-124,PASS,unknown,,749 E Trigg Ave,38106,35000,1400,3,LIGHT,98000,42000,0,-22900,,,"remarks say ""as is"""
-125,NEGOTIATE,unknown,,948 Pearce St,38107,80000,1000,4,FAIR,130500,20000,0,-23150,,,"remarks say ""tenant occupied"""
-126,NEGOTIATE,unknown,,2607 Barron Ave,38114,76000,1100,3,FAIR,127600,22000,0,-23180,,,"remarks say ""tenant occupied"""
-127,NEGOTIATE,unknown,,2637 Arlington Ave,38114,85000,1000,2,TURNKEY,116000,5000,0,-23300,,,"remarks say ""new roof"""
-128,WATCH,unknown,,1533 Doris Ave,38106,49900,1000,3,LIGHT,101500,30000,0,-23350,,,"remarks say ""needs work"""
-129,WATCH,unknown,,2146 Hunter Ave,38108,54995,1000,2,LIGHT,108750,30000,0,-23370,,,no condition language; assumed LIGHT
-130,WATCH,unknown,,2242 Eldridge Ave,38108,55000,1000,3,LIGHT,108750,30000,0,-23375,,,no remarks; assumed LIGHT
-131,WATCH,unknown,,3083 Mt Olive Rd,38108,55000,1000,3,LIGHT,108750,30000,0,-23375,,,no remarks; assumed LIGHT
-132,WATCH,unknown,,1574 Leland St,38106,50000,1000,2,LIGHT,101500,30000,0,-23450,,,no remarks; assumed LIGHT
-133,NEGOTIATE,unknown,,3706 Townes Ave,38122,82500,893,2,LIGHT,142880,26790,0,-23774,,,no remarks; assumed LIGHT
-134,NEGOTIATE,unknown,,679 Miles Dr,38111,90000,1054,2,FAIR,145188,21080,0,-23948,,,"remarks say ""cosmetic"""
-135,NEGOTIATE,unknown,,6774 Enchanted Oak Pl 4,38120,122000,1100,2,LIGHT,207350,33000,0,-24355,,,no remarks; assumed LIGHT
-136,WATCH,unknown,,5284 Flowering Peach Dr,38115,59900,973,2,LIGHT,112868,29190,0,-24582,,,no remarks; assumed LIGHT
+2,TAKE,active,"Live FSBO on Zillow and Trulia at $10,000, contact William 615-349-0378. Our $45,000 was wrong by 4.5x.",1732 Farrington St,38109,10000,969,2,TURNKEY,112404,4845,0,49338,,,"remarks say ""new roof"""
+3,TAKE,active,"confirmed live FSBO on Zillow at $29,500, 3bd/1ba, 1,147sf, brand new roof; also MLS 10209466 at $38,000",57 W Frank Ave,38109,29500,1147,3,TURNKEY,119288,5735,0,33767,,,"remarks say ""new roof"""
+4,TAKE,active,"Live on Homes.com, Movoto, BHHS and Benchmark, MLS 10206641, HUD case 482-416078, agent Juan Brooks. Status Active.",2849 Harvard Ave,38112,38700,1016,2,LIGHT,154686,30480,0,24600,,,no condition language; assumed LIGHT
+5,TAKE,active,"Live FSBO on Zillow at $20,000, 3bd/2ba 960sf, 64 days on Zillow.",92 Silverage Ave,38109,20000,960,3,LIGHT,111360,28800,0,14652,,,no condition language; assumed LIGHT
+6,TAKE,unknown,,1592 Sydney St,38108,20000,993,2,LIGHT,107989,29790,0,11302,,,"remarks say ""as-is"""
+7,TAKE,active,"Live on Homes.com, Century 21 and HomeFinder at $25,000, 3bd/1ba 1,299sf, DIYFlatFee.Com. Confirmed.",250 E Alston Ave,38126,25000,1299,3,LIGHT,126652,38970,0,10186,,,"remarks say ""as-is"""
+8,TAKE,active,"New listing at $25,000 on REMAX by Sell Your Home Services. Prior sale 12/5/2025 for $18,000.",3702 Grey Rd,38108,25000,1232,2,LIGHT,120120,36960,0,7624,,,no condition language; assumed LIGHT
+9,TAKE,unknown,,2139 Lyon Ave,38108,22000,817,2,LIGHT,98040,24510,0,7618,,,no condition language; assumed LIGHT
+10,THIN,unknown,,605 E Mallory Ave,38106,55000,1259,3,LIGHT,163670,37770,0,7299,,,"remarks say ""fixer"""
+11,THIN,active,"confirmed live on Redfin and REMAX MLS 10233355 at $17,680, 2bd/1ba, 657sf",175 W Frank Ave,38109,17680,657,2,LIGHT,84096,19710,0,6977,,,"remarks say ""fixer"""
+12,THIN,unknown,,2157 Wabash Ave,38114,28000,1108,3,LIGHT,115232,33240,0,4922,,,"remarks say ""as is"""
+13,THIN,unknown,,2236 Stovall Ave,38108,27000,1000,2,LIGHT,108750,30000,0,4625,,,no remarks; assumed LIGHT
+14,THIN,unknown,,766 Hastings St,38107,45000,1026,3,LIGHT,133893,30780,0,3445,,,no condition language; assumed LIGHT
+15,THIN,unknown,,2076 Farrington St,38109,18000,600,2,LIGHT,76800,18000,0,3260,,,no condition language; assumed LIGHT
+16,THIN,unknown,,1563 Maplewood St,38108,25000,768,2,LIGHT,92160,23040,0,1972,,,no remarks; assumed LIGHT
+17,THIN,unknown,,2316 Eldridge Ave,38108,29900,1000,3,LIGHT,108750,30000,0,1725,,,no remarks; assumed LIGHT
+18,THIN,unknown,,125 Lucy Ave,38106,9900,1000,3,DISTRESSED,101500,45000,0,1650,,,"remarks say ""full rehab"""
+19,THIN,unknown,,2226 Eldridge Ave,38108,30000,1000,3,LIGHT,108750,30000,0,1625,,,no remarks; assumed LIGHT
+20,THIN,unknown,,2181 Brown Ave,38108,30000,1000,2,LIGHT,108750,30000,0,1625,,,no remarks; assumed LIGHT
+21,THIN,unknown,,4955 Amboy Rd,38117,90000,1200,3,LIGHT,202800,36000,0,1460,,,no remarks; assumed LIGHT
+22,THIN,unknown,,341 E Mclemore Ave,38106,24900,1184,3,LIGHT,107744,35520,0,501,,,no condition language; assumed LIGHT
+23,THIN,unknown,,80 E Bodley Ave,38109,39900,1067,3,LIGHT,123772,32010,0,230,,,no condition language; assumed LIGHT
+24,DEAD,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",891 Meagher St,38108,9900,1080,2,LIGHT,117450,32400,0,0,,,no condition language; assumed LIGHT
+25,DEAD,sold,"sold twice on record: $16,000 on 12/8/2025 and $25,000 on 3/27/2026",2633 Midland Ave,38111,25000,800,2,LIGHT,121600,24000,0,0,,,no remarks; assumed LIGHT
+26,DEAD,rental,"sold 12/1/2025 for $70,000; now listed for rent at $1,075/mo",1106 Parkland Rd,38111,79000,843,2,FAIR,128136,16860,0,0,,,"remarks say ""newer roof"""
+27,DEAD,sold,"sold; also the known comp trap, allow_multi false",1987 Murley Ave,38114,95000,3000,6,LIGHT,187200,90000,0,0,,,no condition language; assumed LIGHT
+28,DEAD,pending,"Live on REMAX and Crye-Leike but marked PENDING, MLS 10234670, The Home Partners Realty.",3497 Mayflower Ave,38122,49900,1628,3,LIGHT,149776,48840,0,0,,,no condition language; assumed LIGHT
+29,DEAD,pending,active under contract,973 Doris Ave,38106,65000,1338,3,LIGHT,93660,40140,0,0,,,no remarks; assumed LIGHT
+30,DEAD,conflict,"Zillow shows $29,999 (cut $5,001 on 11/7); Movoto shows $55,000 as of 6/2026 on MLS 10217430. Sold 8/30/2024 for $60,000.",3044 Green Rd,38109,29999,840,3,FAIR,107520,16800,0,0,,,"remarks say ""cosmetic"""
+31,DEAD,not_assignable,"Live on MLS 10128242 at $85,000, Zach Taylor Real Estate. Our $15,000 was wrong by 5.7x.",3160 Range Line Ave,38127,85000,1799,3,DISTRESSED,107040,80955,0,0,,,"remarks say ""fire damage"""
+32,DEAD,sold,"sold 10/2/2026 for $18,750; was part of an 8-unit duplex package, all 8 sold together",1074 Overton Park Ave,38105,25000,1200,2,FAIR,182520,24000,0,0,,,"remarks say ""cosmetic"""
+33,DEAD,conflict,"$55,000 on Redfin but $36,500 on a later Redfin page and $199,000 on REMAX; a McLemore Auction sold record also exists",509 Leath St,38105,45000,1000,3,LIGHT,169650,30000,0,0,,,no remarks; assumed LIGHT
+34,DEAD,sold,sold 9/18/2026,993 Alaska St,38107,27000,1000,3,LIGHT,130500,30000,0,0,,,no remarks; assumed LIGHT
+35,DEAD,pending,under contract,1240 Louisville Ave,38107,70000,1879,3,LIGHT,143744,56370,0,0,,,no condition language; assumed LIGHT
+36,DEAD,conflict,"sold record at $30,000; now listed at $195,000 as a 1,524sf renovation. Our $20,000 / 1,000sf row matches neither",341 Laclede Ave,38126,20000,1000,3,LIGHT,108750,30000,0,0,,,no remarks; assumed LIGHT
+37,DEAD,sold,"sold 5/1/2026 for $105,000; was listed 160k then 144k then 128k",1276 Carr Ave,38104,144000,3400,5,LIGHT,376584,102000,0,0,,,"remarks say ""fixer"""
+38,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 405,38103,99900,700,0,LIGHT,207200,21000,0,0,,,no condition language; assumed LIGHT
+39,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 1502,38103,99900,700,0,LIGHT,207200,21000,0,0,,,no condition language; assumed LIGHT
+40,DEAD,sold,"sold 5/29/2026 for $75,000 on MLS 10212280",3279 Hanna Dr,38128,100000,1421,3,LIGHT,111122,42630,0,0,,,no condition language; assumed LIGHT
+41,DEAD,pending,house number never published; cannot be called until resolved,Jardin Pl UNRESOLVED,38141,105300,1495,2,LIGHT,144417,44850,0,0,,,no condition language; assumed LIGHT
+42,DEAD,conflict,"same address listed at $107,500 as COMPLETE REHAB NEEDED and at $199,999 as HOME COMPLETELY UPDATED",1251 Lamar Ave,38104,107500,1390,3,LIGHT,197380,41700,0,0,,,no condition language; assumed LIGHT
+43,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 1202,38103,95000,433,1,LIGHT,128168,12990,0,0,,,no condition language; assumed LIGHT
+44,DEAD,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,109 N Main St 603,38103,59900,400,1,LIGHT,118400,12000,0,0,,,no condition language; assumed LIGHT
+45,DEAD,pending,listed as Pending on Homefinder,7893 Collins Wood Cv,38125,240000,1500,3,LIGHT,158700,45000,0,0,,,no remarks; assumed LIGHT
+46,THIN,unknown,,2331 Staten Ave,38108,29500,1148,4,LIGHT,111930,34440,0,-89,,,no condition language; assumed LIGHT
+47,THIN,unknown,,1410 Hemlock St,38106,27000,1000,3,LIGHT,101500,30000,0,-450,,,no remarks; assumed LIGHT
+48,THIN,unknown,,119 Dove Ave,38106,30949,1092,3,LIGHT,110838,32760,0,-622,,,no remarks; assumed LIGHT
+49,THIN,unknown,,3108 Beaumont Ave,38114,39900,900,3,LIGHT,115200,27000,0,-760,,,no remarks; assumed LIGHT
+50,THIN,unknown,,402 Boston St,38111,59900,1100,2,LIGHT,151525,33000,0,-1332,,,"remarks say ""needs work"""
+51,THIN,unknown,,2481 Peres Ave,38108,35000,1044,4,LIGHT,113535,31320,0,-1346,,,no remarks; assumed LIGHT
+52,THIN,unknown,,123 W Frank Ave,38109,28900,700,2,LIGHT,89600,21000,0,-1680,,,no remarks; assumed LIGHT
+53,THIN,unknown,,817 S Parkway Ave E,38106,28900,1000,3,LIGHT,101500,30000,0,-2350,,,no remarks; assumed LIGHT
+54,THIN,unknown,,258 Cambridge Ave,38106,28900,1000,3,LIGHT,101500,30000,0,-2350,,,no remarks; assumed LIGHT
+55,THIN,unknown,,1011 Harrison St,38108,37439,1075,2,LIGHT,116906,32250,0,-2355,,,no remarks; assumed LIGHT
+56,THIN,unknown,,808 Columbia St,38112,59000,808,2,LIGHT,135744,24240,0,-2719,,,no remarks; assumed LIGHT
+57,THIN,unknown,,432 W Peebles Rd,38109,42000,1041,3,LIGHT,120756,31230,0,-3201,,,no remarks; assumed LIGHT
+58,THIN,unknown,,1339 Stonewall St,38108,40000,800,3,FAIR,96000,16000,0,-3300,,,"remarks say ""renovated"""
+59,THIN,unknown,,2281 Alameda Cv,38108,35000,1000,3,LIGHT,108750,30000,0,-3375,,,no remarks; assumed LIGHT
+60,NEGOTIATE,unknown,,1021 Chelsea Ave,38107,37500,2000,4,LIGHT,153000,60000,0,-4900,,,no condition language; assumed LIGHT
+61,NEGOTIATE,unknown,,4721 Queens Lace Ct 56,38118,46000,1079,2,LIGHT,125164,32370,0,-5255,,,no remarks; assumed LIGHT
+62,NEGOTIATE,unknown,,941 Jehl Ave,38107,35000,1330,3,LIGHT,119700,39900,0,-5610,,,no remarks; assumed LIGHT
+63,NEGOTIATE,unknown,,2352 Shasta Ave,38108,39500,1259,3,LIGHT,122752,37770,0,-5844,,,no remarks; assumed LIGHT
+64,NEGOTIATE,unknown,,1501 Hamilton St,38114,45000,900,2,LIGHT,115200,27000,0,-5860,,,no remarks; assumed LIGHT
+65,NEGOTIATE,unknown,,1594 Maplewood St,38108,35000,806,2,LIGHT,96720,24180,0,-5976,,,no condition language; assumed LIGHT
+66,NEGOTIATE,unknown,,753 Lipford St,38112,77500,1100,3,LIGHT,167475,33000,0,-7768,,,no remarks; assumed LIGHT
+67,NEGOTIATE,unknown,,3430 Hendricks Ave,38111,65000,825,2,FAIR,125400,16500,0,-8220,,,"remarks say ""rented"""
+68,NEGOTIATE,unknown,,3142 Harvester Ln E,38127,34900,1000,2,LIGHT,101500,30000,0,-8350,,,no condition language; assumed LIGHT
+69,NEGOTIATE,unknown,,2387 Norman Ave,38108,50000,1000,2,FAIR,108750,20000,0,-8375,,,"remarks say ""renovated"""
+70,NEGOTIATE,unknown,,400 Hazelwood Rd,38109,30000,1386,3,LIGHT,110880,41580,0,-8464,,,no condition language; assumed LIGHT
+71,NEGOTIATE,unknown,,268 E Alston Ave,38126,40000,1200,2,LIGHT,117000,36000,0,-8600,,,no condition language; assumed LIGHT
+72,NEGOTIATE,unknown,,1049 S Willett Ave,38114,30000,2000,6,LIGHT,136000,60000,0,-9300,,,no remarks; assumed LIGHT
+73,NEGOTIATE,unknown,,3243 Thirteen Colony Mall 2B,38115,62500,1452,3,TURNKEY,106867,7260,0,-9453,,,"remarks say ""new roof"""
+74,NEGOTIATE,unknown,,6692 Whispering Oak Pl 2,38120,99000,900,1,LIGHT,187200,27000,0,-9460,,,no remarks; assumed LIGHT
+75,NEGOTIATE,unknown,,3061 Southern Ave,38111,59900,840,3,LIGHT,127680,25200,0,-10224,,,no remarks; assumed LIGHT
+76,NEGOTIATE,unknown,,1408 Eloise Rd,38106,34500,1150,3,LIGHT,104650,34500,0,-10245,,,no remarks; assumed LIGHT
+77,NEGOTIATE,unknown,,3621 Royal Wood Dr,38128,55000,1043,3,LIGHT,128550,31290,0,-10805,,,no remarks; assumed LIGHT
+78,NEGOTIATE,unknown,,41 S Mclean Blvd,38104,95000,1600,4,LIGHT,209024,48000,0,-11183,,,"remarks say ""as-is"""
+79,NEGOTIATE,unknown,,1377 Wabash Ave,38106,63000,1000,1,TURNKEY,101500,5000,0,-11450,,,"remarks say ""completely renovated"""
+80,WATCH,unknown,,1436 College St,38106,19200,1188,3,DISTRESSED,108108,53460,0,-11484,,,"remarks say ""uninhabitable"""
+81,WATCH,unknown,,1263 Dunnavant St,38106,20000,1200,3,DISTRESSED,109200,54000,0,-12060,,,"remarks say ""full rehab"""
+82,NEGOTIATE,unknown,,2609 Dunn Ave,38114,60000,894,2,FAIR,114432,17880,0,-12278,,,"remarks say ""newer roof"""
+83,WATCH,unknown,,3218 Thirteen Colony Mall 4B,38115,29000,1450,3,LIGHT,106720,43500,0,-12296,,,"remarks say ""as is"""
+84,NEGOTIATE,unknown,,674 Edith Ave,38126,44000,1000,3,LIGHT,108750,30000,0,-12375,,,no condition language; assumed LIGHT
+85,NEGOTIATE,unknown,,761 Moon St,38111,79900,1233,2,FAIR,152276,24660,0,-12467,,,"remarks say ""cosmetic"""
+86,NEGOTIATE,unknown,,3787 Fairmont Ave,38122,69900,1000,2,LIGHT,145000,30000,0,-12900,,,"remarks say ""needs work"""
+87,NEGOTIATE,unknown,,1764 Orr St,38108,45000,1000,3,LIGHT,108750,30000,0,-13375,,,no remarks; assumed LIGHT
+88,NEGOTIATE,unknown,,573 Stephens Place,38126,44900,1200,3,LIGHT,117000,36000,0,-13500,,,no condition language; assumed LIGHT
+89,NEGOTIATE,unknown,,900 Faxon Ave,38105,90000,900,2,LIGHT,168480,27000,0,-13564,,,no condition language; assumed LIGHT
+90,WATCH,unknown,,1386 Lambert St,38108,36900,696,2,LIGHT,83520,20880,0,-13816,,,no condition language; assumed LIGHT
+91,NEGOTIATE,active,"confirmed live on Redfin 38115 fixer-upper page at $55,000, 8,712sf lot, built 1976",4028 Spring Hollow Dr,38115,55000,1300,3,LIGHT,135200,39000,0,-13860,,,no remarks; assumed LIGHT
+92,NEGOTIATE,unknown,,3597 Baine Ave,38111,76000,875,2,FAIR,133000,17500,0,-14900,,,"remarks say ""rented"""
+93,NEGOTIATE,unknown,,3983 Grahamdale Cir 3983A,38122,70000,1140,2,LIGHT,148200,34200,0,-14960,,,no condition language; assumed LIGHT
+94,NEGOTIATE,unknown,,743 S Prescott St,38111,65000,1137,3,LIGHT,140420,34110,0,-15316,,,no condition language; assumed LIGHT
+95,NEGOTIATE,unknown,,2397 Shasta Ave,38108,54900,962,3,FAIR,104618,19240,0,-15407,,,"remarks say ""rented"""
+96,NEGOTIATE,unknown,,552 Stanley Dr,38122,75000,900,2,LIGHT,144000,27000,0,-15700,,,no remarks; assumed LIGHT
+97,WATCH,unknown,,1625 Patton St,38106,45000,900,2,LIGHT,100800,27000,0,-15940,,,no remarks; assumed LIGHT
+98,NEGOTIATE,unknown,,4171 Cliffdale St,38127,54900,1223,3,FAIR,111293,24460,0,-15955,,,"remarks say ""updated kitchen"""
+99,NEGOTIATE,unknown,,1463 S Willett St,38106,54500,1200,2,FAIR,109200,24000,0,-16560,,,"remarks say ""tenant occupied"""
+100,PASS,unknown,,2356 Dexter Ave,38108,30000,1895,3,LIGHT,120806,56850,0,-16786,,,no remarks; assumed LIGHT
+101,NEGOTIATE,unknown,,2997 Walnut Grove Rd 3,38111,59900,745,2,LIGHT,113240,22350,0,-17482,,,no remarks; assumed LIGHT
+102,WATCH,unknown,,1759 Marble Ave,38108,49500,1000,2,LIGHT,108750,30000,0,-17875,,,no remarks; assumed LIGHT
+103,NEGOTIATE,unknown,,838 Ioka Ave,38126,70000,1400,3,TURNKEY,105000,7000,0,-18000,,,"remarks say ""new roof"""
+104,NEGOTIATE,unknown,,5250 Flowering Peach Dr 1,38115,85000,1200,3,TURNKEY,124800,6000,0,-18140,,,"remarks say ""move in ready"""
+105,NEGOTIATE,unknown,,958 Semmes St,38111,95000,900,2,TURNKEY,136800,4500,0,-18240,,,"remarks say ""turnkey"""
+106,NEGOTIATE,unknown,,2277 Union Ave 206,38104,96550,710,1,LIGHT,161312,21300,0,-19432,,,no condition language; assumed LIGHT
+107,NEGOTIATE,unknown,,2091 Wooden Heart Ct 26,38116,85000,1750,3,TURNKEY,126438,8750,0,-19743,,,"remarks say ""move in ready"""
+108,NEGOTIATE,unknown,,3482 Hadley Rd,38111,85000,1200,2,FAIR,148200,24000,0,-19760,,,"remarks say ""rented"""
+109,NEGOTIATE,unknown,,1585 Court Ave,38104,149000,1157,3,TURNKEY,213582,5785,0,-19778,,,"remarks say ""move-in ready"""
+110,NEGOTIATE,unknown,,1297 Aubra Rd,38111,76000,1250,3,LIGHT,154375,37500,0,-19938,,,"remarks say ""as is"""
+111,WATCH,unknown,,1969 Dupont Ave,38127,45000,956,2,LIGHT,97034,28680,0,-20256,,,no condition language; assumed LIGHT
+112,NEGOTIATE,unknown,,3334 Given Ave,38122,79900,900,2,LIGHT,144000,27000,0,-20600,,,no remarks; assumed LIGHT
+113,NEGOTIATE,unknown,,3981 Grahamdale Cir 3981B,38122,80000,1200,3,LIGHT,156000,36000,0,-21300,,,no remarks; assumed LIGHT
+114,WATCH,unknown,,2681 Donna Ave,38114,55000,804,2,LIGHT,102912,24120,0,-21582,,,no remarks; assumed LIGHT
+115,PASS,unknown,,2396 Golden Ave,38108,35000,1525,3,LIGHT,105225,45750,0,-21592,,,no remarks; assumed LIGHT
+116,NEGOTIATE,unknown,,3673 S Deerwood Ave,38111,75000,1200,4,LIGHT,148200,36000,0,-21760,,,no remarks; assumed LIGHT
+117,WATCH,unknown,,1373 South Ave,38106,44900,1116,4,LIGHT,101556,33480,0,-21791,,,no remarks; assumed LIGHT
+118,WATCH,unknown,,1355 Ethlyn Ave,38106,48400,1000,2,LIGHT,101500,30000,0,-21850,,,no remarks; assumed LIGHT
+119,NEGOTIATE,unknown,,1657 S Perkins Rd,38117,109500,1000,2,LIGHT,188500,30000,0,-22050,,,"remarks say ""fixer"""
+120,WATCH,unknown,,3602 Ladue St,38127,49000,1008,3,LIGHT,102312,30240,0,-22122,,,"remarks say ""as is"""
+121,WATCH,unknown,,1444 Springdale St,38108,55000,1222,2,LIGHT,119145,36660,0,-22758,,,no remarks; assumed LIGHT
+122,PASS,unknown,,5022 Harrington Ave,38118,39900,1465,3,LIGHT,107824,43950,0,-22873,,,"remarks say ""handyman"""
+123,PASS,unknown,,749 E Trigg Ave,38106,35000,1400,3,LIGHT,98000,42000,0,-22900,,,"remarks say ""as is"""
+124,NEGOTIATE,unknown,,948 Pearce St,38107,80000,1000,4,FAIR,130500,20000,0,-23150,,,"remarks say ""tenant occupied"""
+125,NEGOTIATE,unknown,,2607 Barron Ave,38114,76000,1100,3,FAIR,127600,22000,0,-23180,,,"remarks say ""tenant occupied"""
+126,NEGOTIATE,unknown,,2637 Arlington Ave,38114,85000,1000,2,TURNKEY,116000,5000,0,-23300,,,"remarks say ""new roof"""
+127,WATCH,unknown,,1533 Doris Ave,38106,49900,1000,3,LIGHT,101500,30000,0,-23350,,,"remarks say ""needs work"""
+128,WATCH,unknown,,2146 Hunter Ave,38108,54995,1000,2,LIGHT,108750,30000,0,-23370,,,no condition language; assumed LIGHT
+129,WATCH,unknown,,2242 Eldridge Ave,38108,55000,1000,3,LIGHT,108750,30000,0,-23375,,,no remarks; assumed LIGHT
+130,WATCH,unknown,,3083 Mt Olive Rd,38108,55000,1000,3,LIGHT,108750,30000,0,-23375,,,no remarks; assumed LIGHT
+131,WATCH,unknown,,1574 Leland St,38106,50000,1000,2,LIGHT,101500,30000,0,-23450,,,no remarks; assumed LIGHT
+132,NEGOTIATE,unknown,,3706 Townes Ave,38122,82500,893,2,LIGHT,142880,26790,0,-23774,,,no remarks; assumed LIGHT
+133,NEGOTIATE,unknown,,679 Miles Dr,38111,90000,1054,2,FAIR,145188,21080,0,-23948,,,"remarks say ""cosmetic"""
+134,NEGOTIATE,unknown,,6774 Enchanted Oak Pl 4,38120,122000,1100,2,LIGHT,207350,33000,0,-24355,,,no remarks; assumed LIGHT
+135,WATCH,unknown,,5284 Flowering Peach Dr,38115,59900,973,2,LIGHT,112868,29190,0,-24582,,,no remarks; assumed LIGHT
+136,NEGOTIATE,active,"Live on Homes.com and MLS 10211346 at $90,000, eXp Realty agent Kayla Luu. Our $48,000 was wrong.",3203 Seminole Rd,38111,90000,1038,2,FAIR,142984,20760,0,-25171,,,"remarks say ""tenant occupied"""
 137,PASS,unknown,,3506 Kensett Dr,38127,52000,1000,3,LIGHT,101500,30000,0,-25450,,,no remarks; assumed LIGHT
 138,NEGOTIATE,unknown,,292 Decatur St,38105,100000,1000,2,LIGHT,169650,30000,0,-25745,,,no condition language; assumed LIGHT
 139,NEGOTIATE,unknown,,290 Decatur St,38105,100000,1000,2,LIGHT,169650,30000,0,-25745,,,no condition language; assumed LIGHT

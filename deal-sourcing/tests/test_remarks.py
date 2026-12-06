@@ -20,7 +20,7 @@ CLE_5224461 = (
     "Location does the heavy lifting here. This 3 bedroom, 1 bath, 1,513 sq ft "
     "two-story with partial basement is a total gut renovation opportunity "
     "priced to reflect exactly that. The interior is stripped to the studs "
-    "mostly throughout. Every system — electrical, plumbing, HVAC — should be "
+    "mostly throughout. Every system - electrical, plumbing, HVAC - should be "
     "considered unknown and budgeted accordingly. The seller makes no "
     "representations regarding condition of any mechanicals, roof, or "
     "structural components. Direct buyers only. No assignments. No wholesale "

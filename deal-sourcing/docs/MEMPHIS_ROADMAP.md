@@ -39,3 +39,18 @@ Re-ran screener on 454 rows across 26 ZIPs. Rebuilt ranked CSV and per-ZIP matri
 
 ## Definition of Done
 A task is done only when the row is verified, written to the sheet, committed, and pushed.
+
+## T7 - Second verification pass. DONE 2026-12-04
+Re-checked all 11 TAKEs against live listings. Four asks were wrong.
+- 3160 Range Line Ave: was $15,000, actually $85,000 (5.7x). Burnout, and the
+  listing bans assignment of contract -> new status not_assignable, cannot wholesale.
+- 1732 Farrington St: was $45,000, actually $10,000 (4.5x). Now the #1 deal, +$49,338.
+- 3203 Seminole Rd: was $48,000, actually $90,000. Tenant occupied, not wholesale stock.
+- 3497 Mayflower Ave: was ACTIVE, actually PENDING. Dead.
+- Confirmed correct: 250 E Alston $25,000, 3702 Grey Rd $25,000, 2849 Harvard $38,700.
+Result: TAKE 11 -> 8, of which 6 confirmed live. DEAD 20 -> 22.
+Also converted 12 source files to ASCII (removed en/em dashes, >=, x, |).
+
+## T8 - Next pass (not started)
+Only 6 of 8 TAKEs are confirmed. Verify 1592 Sydney St and 2139 Lyon Ave,
+then move to the NEGOTIATE band (60 rows) which has never been verified at all.

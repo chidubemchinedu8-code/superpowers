@@ -230,8 +230,8 @@ def build_tabs(result: RunResult, cfg: dict) -> dict[str, list[list[str]]]:
                                   f"(full list in out/review.csv)"],
         ["Comps tab", "comps behind the Deals tab only (all in out/comps.csv)"],
         [""],
-        ["Method", "ARV = weighted median comp $/sqft × subject sqft"],
-        ["", "MAO = ARV factor × ARV − wholesale fee (no repair model)"],
+        ["Method", "ARV = weighted median comp $/sqft x subject sqft"],
+        ["", "MAO = ARV factor x ARV - wholesale fee (no repair model)"],
         ["", "Open offer = 65% of asking, then negotiate upward"],
         ["", "Comps: 5 in liquid markets, 3 where the market is thin"],
         ["", "Rank = spread% + distress + comp confidence"],
@@ -289,11 +289,11 @@ def render_dossier(d: dict) -> str:
       agent, brokerage, phone, email, url, leverage, buyer_spread
     """
     def m(v):
-        return f"${v:,.0f}" if isinstance(v, (int, float)) and v else "—"
+        return f"${v:,.0f}" if isinstance(v, (int, float)) and v else "-"
 
     def c(k):
         v = d.get(k)
-        return f"{v:,}" if isinstance(v, (int, float)) and v else "—"
+        return f"{v:,}" if isinstance(v, (int, float)) and v else "-"
 
     low, high = d.get("arv_low"), d.get("arv_high")
     arv_txt = (
@@ -305,11 +305,11 @@ def render_dossier(d: dict) -> str:
     lines = [
         f"### \U0001F4CD {d.get('address','')}",
         f"* **List Price:** {m(d.get('list_price'))} | "
-        f"**DOM:** {d.get('dom','—')} | **Price Reductions:** {cut_txt}",
-        f"* **Property Details:** {d.get('beds','—')} Beds | {d.get('baths','—')} Baths "
-        f"| {c(d.get('sqft'))} SqFt | Year Built: {d.get('year_built','—')}",
-        f"* **Distress Triggers:** {', '.join(d.get('triggers') or []) or '—'}",
-        f"* **Condition:** {d.get('condition_note','—')}",
+        f"**DOM:** {d.get('dom','-')} | **Price Reductions:** {cut_txt}",
+        f"* **Property Details:** {d.get('beds','-')} Beds | {d.get('baths','-')} Baths "
+        f"| {c(d.get('sqft'))} SqFt | Year Built: {d.get('year_built','-')}",
+        f"* **Distress Triggers:** {', '.join(d.get('triggers') or []) or '-'}",
+        f"* **Condition:** {d.get('condition_note','-')}",
         "",
         "#### \U0001F4CA UNDERWRITING BREAKDOWN",
         f"* **Estimated ARV:** {arv_txt} *(from {d.get('comp_count','?')} comps, "
@@ -338,12 +338,12 @@ def render_dossier(d: dict) -> str:
     lines += [
         "",
         "#### \U0001F464 LISTING AGENT & DEAL CONTACT",
-        f"* **Listing Agent:** {d.get('agent','—')}",
-        f"* **Brokerage:** {d.get('brokerage','—')}",
-        f"* **Phone:** {d.get('phone','—')} | **Email:** {d.get('email','—')}",
-        f"* **Listing URL:** {d.get('url','—')}",
+        f"* **Listing Agent:** {d.get('agent','-')}",
+        f"* **Brokerage:** {d.get('brokerage','-')}",
+        f"* **Phone:** {d.get('phone','-')} | **Email:** {d.get('email','-')}",
+        f"* **Listing URL:** {d.get('url','-')}",
         "",
         "#### \U0001F3AF TACTICAL NEGOTIATION ANGLE",
-        f"* **The Leverage Point:** {d.get('leverage','—')}",
+        f"* **The Leverage Point:** {d.get('leverage','-')}",
     ]
     return "\n".join(lines)

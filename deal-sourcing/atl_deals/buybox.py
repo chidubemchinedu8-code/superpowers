@@ -101,7 +101,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
         rules.append(RuleResult("bedrooms", False, f"{beds} bed: 1-bed never allowed"))
         rules.append(RuleResult("2-bed overlay", True, "n/a"))
     elif beds >= min_beds:
-        rules.append(RuleResult("bedrooms", True, f"{beds} beds ≥ {min_beds}"))
+        rules.append(RuleResult("bedrooms", True, f"{beds} beds >= {min_beds}"))
         rules.append(RuleResult("2-bed overlay", True, "n/a"))
     else:  # exactly 2
         # A 2-bed is neither a pass nor a fail here: the overlay rules below
@@ -115,7 +115,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
 
         if arv is None:
             rules.append(
-                RuleResult("2-bed ARV floor", False, f"ARV unknown, needs ≥ ${min_arv:,}",
+                RuleResult("2-bed ARV floor", False, f"ARV unknown, needs >= ${min_arv:,}",
                            severity="review")
             )
         elif arv < min_arv:
@@ -123,7 +123,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
                 RuleResult("2-bed ARV floor", False, f"ARV ${arv:,} < ${min_arv:,}")
             )
         else:
-            rules.append(RuleResult("2-bed ARV floor", True, f"ARV ${arv:,} ≥ ${min_arv:,}"))
+            rules.append(RuleResult("2-bed ARV floor", True, f"ARV ${arv:,} >= ${min_arv:,}"))
 
         sqft = listing.sqft or 0
         if sqft < min_sqft:
@@ -132,7 +132,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
             )
         else:
             rules.append(
-                RuleResult("2-bed sqft floor", True, f"{sqft:,} sqft ≥ {min_sqft:,}")
+                RuleResult("2-bed sqft floor", True, f"{sqft:,} sqft >= {min_sqft:,}")
             )
 
         if comps.two_bed_comps_1mi >= min_comps:
@@ -140,7 +140,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
                 RuleResult(
                     "2-bed comps within 1 mi",
                     True,
-                    f"{comps.two_bed_comps_1mi} comps ≥ {min_comps}",
+                    f"{comps.two_bed_comps_1mi} comps >= {min_comps}",
                 )
             )
         else:
@@ -161,7 +161,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
             RuleResult("max sqft", False, f"{listing.sqft:,} sqft > {max_sqft:,}")
         )
     else:
-        rules.append(RuleResult("max sqft", True, f"{listing.sqft:,} sqft ≤ {max_sqft:,}"))
+        rules.append(RuleResult("max sqft", True, f"{listing.sqft:,} sqft <= {max_sqft:,}"))
 
     # --- ARV band --------------------------------------------------------
     min_arv_cfg = int(cfg.get("min_arv", 75_000))
@@ -175,12 +175,12 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
             RuleResult(
                 "ARV band",
                 False,
-                f"ARV ${arv:,} outside ${min_arv_cfg:,}–${max_arv:,}",
+                f"ARV ${arv:,} outside ${min_arv_cfg:,}-${max_arv:,}",
             )
         )
     else:
         rules.append(
-            RuleResult("ARV band", True, f"ARV ${arv:,} within ${min_arv_cfg:,}–${max_arv:,}")
+            RuleResult("ARV band", True, f"ARV ${arv:,} within ${min_arv_cfg:,}-${max_arv:,}")
         )
 
     # --- year built ------------------------------------------------------
@@ -198,7 +198,7 @@ def evaluate(listing: Listing, comps: CompResult, cfg: dict) -> list[RuleResult]
         )
     else:
         rules.append(
-            RuleResult("year built", True, f"built {listing.year_built} ≥ {min_year}")
+            RuleResult("year built", True, f"built {listing.year_built} >= {min_year}")
         )
 
     # --- condo/townhome direct comps ------------------------------------

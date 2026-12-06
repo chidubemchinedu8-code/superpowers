@@ -61,7 +61,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 4215 Boyce Ave,38111,99901,895,3,,,
 3889 Danny Ave,38111,100000,800,3,,,investor special
 2633 Midland Ave,38111,25000,800,2,sold,"sold twice on record: $16,000 on 12/8/2025 and $25,000 on 3/27/2026",
-3203 Seminole Rd,38111,48000,1038,2,,,tenant occupied as-is renovation project
+3203 Seminole Rd,38111,90000,1038,2,active,"Live on Homes.com and MLS 10211346 at $90,000, eXp Realty agent Kayla Luu. Our $48,000 was wrong.","TENANT OCCUPIED - do not disturb. Sold AS-IS, no showings until accepted offer"
 3472 Hadley Rd,38111,97000,955,3,,,
 776 Newell St,38111,95000,1465,3,,,fire gutted studs repaired
 679 Miles Dr,38111,90000,1054,2,,,cosmetic work needed
@@ -169,7 +169,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 5039 Childs Dr,38116,82500,1200,3,,,brick ranch eat in kitchen
 566 Hewlett Rd,38116,115000,1025,4,,,
 1404 Old Hickory Rd,38116,139900,1600,3,,,
-3497 Mayflower Ave,38122,49900,1200,3,,,
+3497 Mayflower Ave,38122,49900,1628,3,pending,"Live on REMAX and Crye-Leike but marked PENDING, MLS 10234670, The Home Partners Realty.",under contract - not available
 3967 Grahamdale Cir 3967B,38122,75900,1344,3,,,rentals permitted
 3983 Grahamdale Cir 3983A,38122,70000,1140,2,,,new carpet laminate
 3706 Townes Ave,38122,82500,893,2,,,
@@ -191,7 +191,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 838 Ioka Ave,38126,70000,1400,3,,,well maintained great condition new roof 2024
 743 E Pontotoc Ave,38126,75000,1000,3,,,
 573 Stephens Place,38126,44900,1200,3,,,no wholesaler no assignment
-250 E Alston Ave,38126,25000,1299,3,,,as is remodel started
+250 E Alston Ave,38126,25000,1299,3,active,"Live on Homes.com, Century 21 and HomeFinder at $25,000, 3bd/1ba 1,299sf, DIYFlatFee.Com. Confirmed.","remodel in progress, sold as-is. Seller assisted by an Attorney in Fact. Do not knock or approach without prior contact"
 817 Polk Ave,38126,74500,800,3,,,tenant 975 built 2000
 862 S Lauderdale St,38126,99500,1200,3,,,fully renovated tenant 1200
 341 E Mclemore Ave,38106,24900,1184,3,,,will require renovations
@@ -218,7 +218,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3981 Hammett Dr,38109,134000,893,3,,,newly remodeled move in ready new roof updated kitchen
 3867 W Valley Cir,38109,87000,916,3,,,
 123 W Frank Ave,38109,28900,700,2,,,
-92 Silverage Ave,38109,20000,960,3,active,"confirmed live FSBO on Zillow at $20,000, 3bd/2ba, 960sf",
+92 Silverage Ave,38109,20000,960,3,active,"Live FSBO on Zillow at $20,000, 3bd/2ba 960sf, 64 days on Zillow.","long days on market, seller likely flexible"
 1141 Margaret Rd,38109,75000,800,3,,,tenant moved out
 5181 Cana Rd,38109,119900,1198,3,,,
 4711 Dalton Rd,38109,89000,816,3,,,
@@ -246,7 +246,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 2287 Pamela Dr,38127,99900,1339,3,,,
 5096 Belfast Dr,38127,99900,1155,3,,,
 2755 Dalewood Ave,38127,94900,1085,3,,,
-3160 Range Line Ave,38127,15000,1000,3,,,
+3160 Range Line Ave,38127,85000,1799,3,not_assignable,"Live on MLS 10128242 at $85,000, Zach Taylor Real Estate. Our $15,000 was wrong by 5.7x.","BURNOUT - carport fire damaged the right side. Listing states NO ASSIGNMENT CONTRACTS, offer will not be accepted. Cannot be wholesaled. CASH only, proof of funds"
 1969 Dupont Ave,38127,45000,956,2,,,sale pending
 3621 Royal Wood Dr,38128,55000,1043,3,,,
 3639 Kerwin Dr,38128,79900,1178,3,,,hud as-is uninsured
@@ -389,7 +389,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 258 Cambridge Ave,38106,28900,1000,3,,,
 948 Pearce St,38107,80000,1000,4,,,tenant occupied needs work
 1562 Preston St,38107,65000,1448,4,,,
-3702 Grey Rd,38108,25000,1232,2,,,
+3702 Grey Rd,38108,25000,1232,2,active,"New listing at $25,000 on REMAX by Sell Your Home Services. Prior sale 12/5/2025 for $18,000.",bought Dec 2025 at 18k and now relisted at 25k. Zillow still shows the closed sale
 1510 N Merton St,38108,90000,1570,2,,,duplex both units remodeled 2024 cashflow
 1905 Parnassus St,38108,90000,1000,3,,,
 1764 Orr St,38108,45000,1000,3,,,
@@ -420,7 +420,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 900 Faxon Ave,38105,90000,900,2,unknown,,2bd/1ba 108 days on market; sqft estimated
 109 N Main St 405,38103,99900,700,0,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,"studio condo 29 days, price dropped 10k | excluded from SFR screen"
 109 N Main St 1502,38103,99900,700,0,not_sfr,CONDO in Claridge House; HOA approx $415/mo; single-family ARV model does not apply,1bd condo 24 days | excluded from SFR screen
-2849 Harvard Ave,38112,38700,1016,2,unknown,,"HUD case 482-416078, uninsured UI, MLS 10206641, 2bd/2ba brick; listed 9/28/2025 at 43000 cut to 38700 on 11/12/2025"
+2849 Harvard Ave,38112,38700,1016,2,active,"Live on Homes.com, Movoto, BHHS and Benchmark, MLS 10206641, HUD case 482-416078, agent Juan Brooks. Status Active.","HUD uninsured (UI) - inspections at buyer cost. Listed 9/28/2025 at $43,000, cut to $38,700 on 11/12/2025"
 3279 Hanna Dr,38128,100000,1421,3,sold,"sold 5/29/2026 for $75,000 on MLS 10212280",3bd/1.5ba 1964 build
 4669 Christyshire Dr,38128,116000,1456,3,unknown,,"HUD case 482-518640 insured escrow IE, MLS 10209817, 3bd/2.5ba 2005 build; listed 11/13/2025 at 145000 cut to 116000 on 12/6/2025"
 Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; cannot be called until resolved,2bd/2.1ba 1495sf; foreclosure.com listing without a street number
@@ -436,7 +436,7 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 1876 S Lauderdale St,38106,54000,938,2,unknown,,brick
 175 W Frank Ave,38109,17680,657,2,active,"confirmed live on Redfin and REMAX MLS 10233355 at $17,680, 2bd/1ba, 657sf",RESERVE AUCTION PROPERTY sold as-is; brick fixer needs interior drywall; 1959 build
 57 W Frank Ave,38109,29500,1147,3,active,"confirmed live FSBO on Zillow at $29,500, 3bd/1ba, 1,147sf, brand new roof; also MLS 10209466 at $38,000","price cut $10,500 on 9/2 and again on 10/9; brand new roof per listing"
-1732 Farrington St,38109,45000,969,2,unknown,,FSBO on Zillow new roof; not independently re-confirmed in this pass
+1732 Farrington St,38109,10000,969,2,active,"Live FSBO on Zillow and Trulia at $10,000, contact William 615-349-0378. Our $45,000 was wrong by 4.5x.","full gut rehab, new roof, siding and windows, interior stripped to studs. Sold as-is, no repairs"
 402 Boston St,38111,59900,1100,2,unknown,,as-is needs work cash only no blind offers
 3673 S Deerwood Ave,38111,75000,1200,4,unknown,,
 1585 Court Ave,38104,149000,1157,3,unknown,,"mid-century ranch, move-in ready, carport, fenced; investor or owner"
