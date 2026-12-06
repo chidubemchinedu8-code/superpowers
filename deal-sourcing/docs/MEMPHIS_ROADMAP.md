@@ -54,3 +54,32 @@ Also converted 12 source files to ASCII (removed en/em dashes, >=, x, |).
 ## T8 - Next pass (not started)
 Only 6 of 8 TAKEs are confirmed. Verify 1592 Sydney St and 2139 Lyon Ave,
 then move to the NEGOTIATE band (60 rows) which has never been verified at all.
+
+## T8 - Funding model rebuilt, NEGOTIATE band walked. DONE 2026-12-04
+The user ruled out the flat $4,500 assumption: a double close is transactional
+funding. Replaced the constant with atl_deals/funding.py, which prices the
+funding fee (1.5%, $1,200 floor), both title policies, TN transfer tax on both
+legs, two settlements, two recordings and two wires. Cost now runs $3,518 on a
+$10,000 buy to $8,758 on a $150,000 buy. See docs/FUNDING.md.
+
+Verified the last two unverified TAKEs and the top of the NEGOTIATE band:
+- 1592 Sydney St: ACTIVE, $19,000 (two sources say $19,000 and $20,000).
+- 2139 Lyon Ave: ACTIVE FSBO, $22,000, listed 2 days.
+- 1594 Maplewood St: ACTIVE with OWNER FINANCE 10% down, 7.5%, interest only,
+  5 year balloon. No transactional funding needed at all on this one.
+- 1021 Chelsea Ave: ACTIVE $37,500, 90 days on market, and it is 2,304sf not
+  2,000sf as previously held.
+- 2352 Shasta Ave: price conflict, $39,500 on Zillow vs $49,950 on Homes.com.
+- 941 Jehl Ave: DEAD twice over. Bans assignments AND is pending. The same
+  seller holds 3115 Morningside, 3088 Harvester, 3522 Debby, 1571 Jackson and
+  3406 Buchanan - a five property seller worth one call.
+- 999 Leath St: bought for $22,500 on 6/9/2026, relisted at $49,900.
+
+ALL 8 TAKEs now carry a live source. ACTIVE rows citywide went 9 -> 18.
+
+## T9 - Next block (not started)
+- 441 of 459 rows still unverified.
+- 38118 has 51 rows and zero verified. 38114 has 48 and zero verified. Those are
+  the two largest untouched blocks.
+- Chase the five-property seller behind 941 Jehl Ave.
+- Get a real transactional funding quote to replace FundingTerms defaults.
