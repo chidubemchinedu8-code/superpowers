@@ -37,9 +37,13 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .condition import ConditionModel
+from .funding import funding_cost
 
-# Two settlements, two title policies, TN transfer tax both legs, recording.
-CLOSING_COST_DOUBLE_CLOSE = 4500
+# A double close is funded by transactional funding: a short term loan that
+# carries settlement A so settlement A and B close back to back. The cost is
+# NOT flat. See atl_deals/funding.py for the line items. This constant is kept
+# only for the assignment path, which never takes title and so has no funding.
+CLOSING_COST_DOUBLE_CLOSE = 0
 CLOSING_COST_ASSIGNMENT = 0
 
 BAND_TAKE = "TAKE"
@@ -142,6 +146,29 @@ def _ceiling(arv_low: int, arv_high: int, rehab: int, factor: float, fee: int, c
     return int(round(arv_low * factor - fee - rehab - closing))
 
 
+def _ceiling_funded(arv_low: int, rehab: int, factor: float, fee: int,
+                    terms=None) -> int:
+    """Ceiling for a double close, net of real transactional funding cost.
+
+    The funding cost depends on the purchase price, which is the ceiling we
+    are solving for, so this iterates to a fixed point. It converges in a few
+    passes because the funding fee is a small share of the price.
+    """
+    from .funding import MODELLED
+    terms = terms or MODELLED
+    resale = int(round(arv_low * factor))
+    guess = int(round(resale - fee - rehab))
+    if guess <= 0:
+        return guess
+    for _ in range(8):
+        cost = funding_cost(guess, resale, terms)["total"]
+        nxt = int(round(resale - fee - rehab - cost))
+        if nxt == guess:
+            break
+        guess = nxt
+    return guess
+
+
 def evaluate(
     address: str,
     ask: int,
@@ -184,8 +211,8 @@ def evaluate(
     opp.ceiling_assign = _ceiling(
         cond.arv_low, cond.arv_high, cond.rehab, factor, fee, CLOSING_COST_ASSIGNMENT
     )
-    opp.ceiling_double_close = _ceiling(
-        cond.arv_low, cond.arv_high, cond.rehab, factor, fee, CLOSING_COST_DOUBLE_CLOSE
+    opp.ceiling_double_close = _ceiling_funded(
+        cond.arv_low, cond.rehab, factor, fee
     )
 
     # Assignment: the buyer pays MAO and you take `fee` on top, so the fee is

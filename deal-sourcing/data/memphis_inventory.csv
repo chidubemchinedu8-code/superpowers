@@ -1,14 +1,14 @@
 address,zip,ask,sqft,beds,status,status_evidence,remarks
 1456 N Hollywood St,38108,60000,912,2,,,
-2352 Shasta Ave,38108,39500,1259,3,,,
-2139 Lyon Ave,38108,22000,817,2,,,fsbo
+2352 Shasta Ave,38108,49950,1259,3,conflict,"Zillow shows $39,500 after a $10,450 cut on 10/27; Homes.com shows $49,950 after a $29K drop. Newly built, everything new.","price conflict across portals. Newly built 3bd/2ba, only final touches remain"
+2139 Lyon Ave,38108,22000,817,2,active,"Live FSBO on Zillow at $22,000, 2bd/1ba 817sf, 2 days on Zillow. Confirmed.","newly listed, seller motivated"
 1386 Lambert St,38108,36900,696,2,,,fsbo
 1752 Eldridge Ave,38108,60000,1032,2,,,
 2204 Clayton Ave,38108,50000,1553,3,,,
 2397 Shasta Ave,38108,54900,962,3,,,soft rehab rented no wholesalers
-1594 Maplewood St,38108,35000,806,2,,,in need of renovations vacant
+1594 Maplewood St,38108,35000,806,2,active,"Active, $35,000, 2bd/1ba 806sf, Renshaw Company agent Caleb Parr.","OWNER FINANCE: 10% down, 2 points, 7.5% interest, interest-only, 5 year balloon. No transactional funding needed at all"
 1563 Maplewood St,38108,25000,768,2,,,
-1592 Sydney St,38108,20000,993,2,,,as-is no sign
+1592 Sydney St,38108,19000,993,2,active,"Live on Homes.com and a FSBO aggregator, $19,000 to $20,000 depending on source, 2bd/1ba 993sf.","price differs by source, confirm on the call"
 2356 Dexter Ave,38108,30000,1895,3,,,
 2331 Staten Ave,38108,29500,1148,4,,,need complete renovation
 2396 Golden Ave,38108,35000,1525,3,,,
@@ -346,10 +346,10 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 5655 Falling Bark Dr,38134,230000,2650,4,,,
 3300 Airways Blvd,38131,65000,1000,2,,,"commercial-adjacent, verify use"
 934 N Willett St,38107,101400,1200,3,,,full rehab front porch
-1021 Chelsea Ave,38107,37500,2000,4,,,rooming house needs refresh no owner financing
+1021 Chelsea Ave,38107,37500,2304,4,active,"Active, $37,500, 4bd/1.1ba 2,304sf, built 1900, 90 days on market.","sat 90 days - strong negotiation position. We had 2000sf, actual is 2304sf"
 1961 Mignon Ave,38107,124900,1500,3,,,
 929 N N Mcneil St,38107,100000,1000,2,,,
-941 Jehl Ave,38107,35000,1330,3,,,
+941 Jehl Ave,38107,35000,1330,3,not_assignable,"MLS 10225350, $35,000, 3bd/1ba 1330sf. Also shown PENDING. Seller also selling 3115 Morningside, 3088 Harvester, 3522 Debby, 1571 Jackson, 3406 Buchanan.","listing states NO WHOLESALERS, NO ASSIGNMENTS, no creative financing or subject to offers. Plus it is pending. Dead on both counts."
 993 Alaska St,38107,27000,1000,3,sold,sold 9/18/2026,
 1240 Louisville Ave,38107,70000,1879,3,pending,under contract,tenant do not approach
 766 Hastings St,38107,45000,1026,3,,,needs repairs no wholesalers no assignments
@@ -453,3 +453,8 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 3924 Autumn Harvest Ln,38125,185000,1600,3,unknown,,spacious brick
 7317 Eggleston Rd,38125,214900,1420,3,unknown,,
 7893 Collins Wood Cv,38125,240000,1500,3,pending,listed as Pending on Homefinder,
+2396 Golden Ave,38108,35000,1525,3,active,"Active, $35,000, 3bd/2ba 1,525sf, Harris & Harris Realty",
+2323 Shasta Ave,38108,55000,946,3,active,"Active, $55,000, 3bd/1ba 946sf, roof recently replaced","needs repairs, priced accordingly"
+1563 Maplewood St,38108,25000,768,2,active,"Active, $25,000, 2bd/1ba 768sf, vacant, new windows","investor special, sold as is"
+999 Leath St,38107,49900,1157,2,active,"Active, $49,900, 2bd/1ba 1,157sf, 42 days on market. Sold 6/9/2026 for $22,500","flipped in 6 months, seller has room"
+1752 Eldridge Ave,38108,60000,1032,2,active,"Active, $60,000, 2bd/1ba 1,032sf, Keller Williams",
