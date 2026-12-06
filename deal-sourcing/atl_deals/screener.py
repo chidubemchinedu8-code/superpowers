@@ -98,6 +98,8 @@ def screen_row(cfg: dict, row: dict) -> opportunity.Opportunity | None:
         address=row.get("address", ""),
         ask=ask,
         cond=cond,
+        status=(row.get("status") or opportunity.STATUS_UNKNOWN).strip().lower(),
+        status_evidence=(row.get("status_evidence") or "").strip(),
         **th,
     )
 
@@ -120,7 +122,8 @@ def screen(cfg: dict, rows: list[dict]) -> tuple[list[opportunity.Opportunity], 
 # ---------------------------------------------------------------------------
 
 HEADERS = [
-    "band", "address", "zip", "ask", "sqft", "beds", "tier", "tier_reason",
+    "band", "status", "status_evidence", "address", "zip", "ask", "sqft", "beds",
+    "tier", "tier_reason",
     "arv_low", "arv_high", "rehab", "ceiling_assign", "ceiling_double_close",
     "profit_assign", "profit_double_close", "discount_needed", "exit_mode",
 ]
@@ -133,6 +136,8 @@ def to_rows(opps: list[opportunity.Opportunity], src: dict[str, dict]) -> list[d
         s = src.get(o.address, {})
         rows.append({
             "band": o.band,
+            "status": o.status,
+            "status_evidence": o.status_evidence,
             "address": o.address,
             "zip": s.get("zip", ""),
             "ask": o.ask,

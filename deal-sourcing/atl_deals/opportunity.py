@@ -48,6 +48,28 @@ BAND_NEGOTIATE = "NEGOTIATE"
 BAND_WATCH = "WATCH"
 BAND_PASS = "PASS"
 BAND_VERIFY = "VERIFY"   # too good to be true: data error or title problem
+BAND_DEAD = "DEAD"       # not buyable: sold, pending, or already a rental
+
+# Listing status. A listing is only callable if it is still for sale.
+# Everything else is kept in the output but can never be TAKE.
+STATUS_ACTIVE = "active"
+STATUS_PENDING = "pending"
+STATUS_SOLD = "sold"
+STATUS_RENTAL = "rental"      # sold and now leased out; nobody to call
+STATUS_OFF_MARKET = "off_market"
+STATUS_UNKNOWN = "unknown"    # never verified - decays to VERIFY, not TAKE
+
+STATUS_LABEL = {
+    STATUS_ACTIVE: "For sale",
+    STATUS_PENDING: "Under contract",
+    STATUS_SOLD: "Sold",
+    STATUS_RENTAL: "Sold, now a rental",
+    STATUS_OFF_MARKET: "Off market",
+    STATUS_UNKNOWN: "Unverified",
+}
+
+# Statuses that mean there is no seller to negotiate with today.
+NOT_BUYABLE = {STATUS_PENDING, STATUS_SOLD, STATUS_RENTAL, STATUS_OFF_MARKET}
 
 
 @dataclass
@@ -65,6 +87,8 @@ class Opportunity:
     haircut_double_close: float = 0.0
 
     band: str = BAND_PASS
+    status: str = STATUS_UNKNOWN
+    status_evidence: str = ""
     exit_mode: str = "double_close"
     discount_needed: int = 0
     reasons: list[str] = field(default_factory=list)
@@ -117,11 +141,32 @@ def evaluate(
     max_haircut: float = 0.25,
     watch_haircut: float = 0.40,
     max_profit: int = 75_000,
+    status: str = STATUS_UNKNOWN,
+    status_evidence: str = "",
 ) -> Opportunity:
     """Score one listing. Thresholds are config-driven, not hard-coded."""
-    opp = Opportunity(address=address, ask=ask, cond=cond)
+    opp = Opportunity(
+        address=address, ask=ask, cond=cond,
+        status=status, status_evidence=status_evidence,
+    )
     if ask <= 0:
         opp.reasons.append("no asking price")
+        return opp
+
+    # STATUS GATE - runs before any profit math and outranks it.
+    # A house that already sold cannot be wholesaled no matter how good the
+    # spread looks. This is the check that was missing: 1106 Parkland Rd sold
+    # 12/1/2025 for $70,000 and was sitting in the list at $79,000 as if live.
+    # A dead row is kept in the output so the operator can see it was checked,
+    # but it can never be TAKE, THIN or NEGOTIATE.
+    if status in NOT_BUYABLE:
+        opp.band = BAND_DEAD
+        opp.discount_needed = 0
+        opp.reasons.append(
+            f"{STATUS_LABEL.get(status, status)}"
+            + (f" - {status_evidence}" if status_evidence else "")
+            + " - no seller to negotiate with"
+        )
         return opp
 
     opp.ceiling_assign = _ceiling(
@@ -199,6 +244,7 @@ def rank(opps: list[Opportunity]) -> list[Opportunity]:
         BAND_VERIFY: 3,
         BAND_WATCH: 4,
         BAND_PASS: 5,
+        BAND_DEAD: 99,
     }
 
     def key(o: Opportunity):

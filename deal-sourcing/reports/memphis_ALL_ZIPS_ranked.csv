@@ -1,415 +1,415 @@
-#,BAND,ADDRESS,ZIP,ASK,SQFT,BEDS,TIER,ARV,REHAB,CEILING,PROFIT,OFF_ASK,EXIT,CONDITION_EVIDENCE
-1,TAKE,1074 Overton Park Ave,38105,25000,1200,2,FAIR,182520,24000,89264,64264,,double_close,"remarks say ""cosmetic"""
-2,TAKE,509 Leath St,38105,45000,1000,3,LIGHT,169650,30000,74255,29255,,double_close,no remarks; assumed LIGHT
-3,TAKE,891 Meagher St,38108,9900,1080,2,LIGHT,117450,32400,35315,25415,,double_close,no condition language; assumed LIGHT
-4,TAKE,2633 Midland Ave,38111,25000,800,2,LIGHT,121600,24000,46620,21620,,double_close,no remarks; assumed LIGHT
-5,TAKE,993 Alaska St,38107,27000,1000,3,LIGHT,130500,30000,46850,19850,,double_close,no remarks; assumed LIGHT
-6,TAKE,4028 Spring Hollow Dr,38115,55000,1300,3,TURNKEY,135200,6500,73640,18640,,double_close,"remarks say ""fully renovated"""
-7,TAKE,3203 Seminole Rd,38111,48000,1038,2,FAIR,142984,20760,64829,16829,,double_close,"remarks say ""tenant occupied"""
-8,TAKE,92 Silverage Ave,38109,20000,960,3,LIGHT,111360,28800,34652,14652,,double_close,no condition language; assumed LIGHT
-9,TAKE,341 Laclede Ave,38126,20000,1000,3,LIGHT,108750,30000,31625,11625,,assignment,no remarks; assumed LIGHT
-10,TAKE,3160 Range Line Ave,38127,15000,1000,3,LIGHT,101500,30000,26550,11550,,assignment,no remarks; assumed LIGHT
-11,TAKE,1592 Sydney St,38108,20000,993,2,LIGHT,107989,29790,31302,11302,,assignment,"remarks say ""as-is"""
-12,TAKE,250 E Alston Ave,38126,25000,1299,3,LIGHT,126652,38970,35186,10186,,assignment,"remarks say ""as is"""
-13,TAKE,3497 Mayflower Ave,38122,49900,1200,3,LIGHT,156000,36000,58700,8800,,assignment,no remarks; assumed LIGHT
-14,TAKE,3702 Grey Rd,38108,25000,1232,2,LIGHT,120120,36960,32624,7624,,assignment,no remarks; assumed LIGHT
-15,TAKE,2139 Lyon Ave,38108,22000,817,2,LIGHT,98040,24510,29618,7618,,assignment,no condition language; assumed LIGHT
-16,THIN,707 Craft Rd,38116,40000,1100,3,LIGHT,135575,33000,47402,7402,,assignment,no remarks; assumed LIGHT
-17,THIN,3044 Green Rd,38109,29999,840,3,LIGHT,107520,25200,35564,5565,,assignment,no remarks; assumed LIGHT
-18,THIN,2157 Wabash Ave,38114,28000,1108,3,LIGHT,115232,33240,32922,4922,,assignment,"remarks say ""as is"""
-19,THIN,2236 Stovall Ave,38108,27000,1000,2,LIGHT,108750,30000,31625,4625,,assignment,no remarks; assumed LIGHT
-20,THIN,766 Hastings St,38107,45000,1026,3,LIGHT,133893,30780,48445,3445,,assignment,no condition language; assumed LIGHT
-21,THIN,2076 Farrington St,38109,18000,600,2,LIGHT,76800,18000,21260,3260,,assignment,no condition language; assumed LIGHT
-22,THIN,1563 Maplewood St,38108,25000,768,2,LIGHT,92160,23040,26972,1972,,assignment,no remarks; assumed LIGHT
-23,THIN,2316 Eldridge Ave,38108,29900,1000,3,LIGHT,108750,30000,31625,1725,,assignment,no remarks; assumed LIGHT
-24,THIN,125 Lucy Ave,38106,9900,1000,3,DISTRESSED,101500,45000,11550,1650,,assignment,"remarks say ""full rehab"""
-25,THIN,2226 Eldridge Ave,38108,30000,1000,3,LIGHT,108750,30000,31625,1625,,assignment,no remarks; assumed LIGHT
-26,THIN,2181 Brown Ave,38108,30000,1000,2,LIGHT,108750,30000,31625,1625,,assignment,no remarks; assumed LIGHT
-27,THIN,4955 Amboy Rd,38117,90000,1200,3,LIGHT,202800,36000,91460,1460,,assignment,no remarks; assumed LIGHT
-28,THIN,341 E Mclemore Ave,38106,24900,1184,3,LIGHT,107744,35520,25401,501,,assignment,no condition language; assumed LIGHT
-29,THIN,80 E Bodley Ave,38109,39900,1067,3,LIGHT,123772,32010,40130,230,,assignment,no condition language; assumed LIGHT
-30,THIN,2331 Staten Ave,38108,29500,1148,4,LIGHT,111930,34440,29411,-89,,assignment,no condition language; assumed LIGHT
-31,THIN,1410 Hemlock St,38106,27000,1000,3,LIGHT,101500,30000,26550,-450,,assignment,no remarks; assumed LIGHT
-32,THIN,119 Dove Ave,38106,30949,1092,3,LIGHT,110838,32760,30327,-622,,assignment,no remarks; assumed LIGHT
-33,THIN,3108 Beaumont Ave,38114,39900,900,3,LIGHT,115200,27000,39140,-760,,assignment,no remarks; assumed LIGHT
-34,THIN,2481 Peres Ave,38108,35000,1044,4,LIGHT,113535,31320,33654,-1346,,assignment,no remarks; assumed LIGHT
-35,THIN,123 W Frank Ave,38109,28900,700,2,LIGHT,89600,21000,27220,-1680,,assignment,no remarks; assumed LIGHT
-36,THIN,817 S Parkway Ave E,38106,28900,1000,3,LIGHT,101500,30000,26550,-2350,,assignment,no remarks; assumed LIGHT
-37,THIN,258 Cambridge Ave,38106,28900,1000,3,LIGHT,101500,30000,26550,-2350,,assignment,no remarks; assumed LIGHT
-38,THIN,1011 Harrison St,38108,37439,1075,2,LIGHT,116906,32250,35084,-2355,,assignment,no remarks; assumed LIGHT
-39,THIN,808 Columbia St,38112,59000,808,2,LIGHT,135744,24240,56281,-2719,,assignment,no remarks; assumed LIGHT
-40,THIN,432 W Peebles Rd,38109,42000,1041,3,LIGHT,120756,31230,38799,-3201,,assignment,no remarks; assumed LIGHT
-41,THIN,1339 Stonewall St,38108,40000,800,3,FAIR,96000,16000,36700,-3300,,assignment,"remarks say ""renovated"""
-42,THIN,2281 Alameda Cv,38108,35000,1000,3,LIGHT,108750,30000,31625,-3375,,assignment,no remarks; assumed LIGHT
-43,NEGOTIATE,1021 Chelsea Ave,38107,37500,2000,4,LIGHT,153000,60000,32600,-4900,400,double_close,no condition language; assumed LIGHT
-44,NEGOTIATE,4721 Queens Lace Ct 56,38118,46000,1079,2,LIGHT,125164,32370,40745,-5255,755,double_close,no remarks; assumed LIGHT
-45,NEGOTIATE,941 Jehl Ave,38107,35000,1330,3,LIGHT,119700,39900,29390,-5610,1110,double_close,no remarks; assumed LIGHT
-46,NEGOTIATE,2352 Shasta Ave,38108,39500,1259,3,LIGHT,122752,37770,33656,-5844,1344,double_close,no remarks; assumed LIGHT
-47,NEGOTIATE,1501 Hamilton St,38114,45000,900,2,LIGHT,115200,27000,39140,-5860,1360,double_close,no remarks; assumed LIGHT
-48,NEGOTIATE,1594 Maplewood St,38108,35000,806,2,LIGHT,96720,24180,29024,-5976,1476,double_close,no condition language; assumed LIGHT
-49,NEGOTIATE,753 Lipford St,38112,77500,1100,3,LIGHT,167475,33000,69732,-7768,3268,double_close,no remarks; assumed LIGHT
-50,NEGOTIATE,3430 Hendricks Ave,38111,65000,825,2,FAIR,125400,16500,56780,-8220,3720,double_close,"remarks say ""rented"""
-51,NEGOTIATE,3142 Harvester Ln E,38127,34900,1000,2,LIGHT,101500,30000,26550,-8350,3850,double_close,no condition language; assumed LIGHT
-52,NEGOTIATE,2387 Norman Ave,38108,50000,1000,2,FAIR,108750,20000,41625,-8375,3875,double_close,"remarks say ""renovated"""
-53,NEGOTIATE,400 Hazelwood Rd,38109,30000,1386,3,LIGHT,110880,41580,21536,-8464,3964,double_close,no condition language; assumed LIGHT
-54,NEGOTIATE,268 E Alston Ave,38126,40000,1200,2,LIGHT,117000,36000,31400,-8600,4100,double_close,no condition language; assumed LIGHT
-55,NEGOTIATE,1049 S Willett Ave,38114,30000,2000,6,LIGHT,136000,60000,20700,-9300,4800,double_close,no remarks; assumed LIGHT
-56,NEGOTIATE,3243 Thirteen Colony Mall 2B,38115,62500,1452,3,TURNKEY,106867,7260,53047,-9453,4953,double_close,"remarks say ""new roof"""
-57,NEGOTIATE,6692 Whispering Oak Pl 2,38120,99000,900,1,LIGHT,187200,27000,89540,-9460,4960,double_close,no remarks; assumed LIGHT
-58,NEGOTIATE,3061 Southern Ave,38111,59900,840,3,LIGHT,127680,25200,49676,-10224,5724,double_close,no remarks; assumed LIGHT
-59,NEGOTIATE,1408 Eloise Rd,38106,34500,1150,3,LIGHT,104650,34500,24255,-10245,5745,double_close,no remarks; assumed LIGHT
-60,NEGOTIATE,3621 Royal Wood Dr,38128,55000,1043,3,LIGHT,128550,31290,44195,-10805,6305,double_close,no remarks; assumed LIGHT
-61,NEGOTIATE,1377 Wabash Ave,38106,63000,1000,1,TURNKEY,101500,5000,51550,-11450,6950,double_close,"remarks say ""completely renovated"""
-62,NEGOTIATE,2609 Dunn Ave,38114,60000,894,2,FAIR,114432,17880,47722,-12278,7778,double_close,"remarks say ""newer roof"""
-63,NEGOTIATE,674 Edith Ave,38126,44000,1000,3,LIGHT,108750,30000,31625,-12375,7875,double_close,no condition language; assumed LIGHT
-64,NEGOTIATE,761 Moon St,38111,79900,1233,2,FAIR,152276,24660,67433,-12467,7967,double_close,"remarks say ""cosmetic"""
-65,NEGOTIATE,1764 Orr St,38108,45000,1000,3,LIGHT,108750,30000,31625,-13375,8875,double_close,no remarks; assumed LIGHT
-66,NEGOTIATE,573 Stephens Place,38126,44900,1200,3,LIGHT,117000,36000,31400,-13500,9000,double_close,no condition language; assumed LIGHT
-67,NEGOTIATE,3597 Baine Ave,38111,76000,875,2,FAIR,133000,17500,61100,-14900,10400,double_close,"remarks say ""rented"""
-68,NEGOTIATE,3983 Grahamdale Cir 3983A,38122,70000,1140,2,LIGHT,148200,34200,55040,-14960,10460,double_close,no condition language; assumed LIGHT
-69,NEGOTIATE,743 S Prescott St,38111,65000,1137,3,LIGHT,140420,34110,49684,-15316,10816,double_close,no condition language; assumed LIGHT
-70,NEGOTIATE,2397 Shasta Ave,38108,54900,962,3,FAIR,104618,19240,39493,-15407,10907,double_close,"remarks say ""rented"""
-71,NEGOTIATE,552 Stanley Dr,38122,75000,900,2,LIGHT,144000,27000,59300,-15700,11200,double_close,no remarks; assumed LIGHT
-72,NEGOTIATE,4171 Cliffdale St,38127,54900,1223,3,FAIR,111293,24460,38945,-15955,11455,double_close,"remarks say ""updated kitchen"""
-73,NEGOTIATE,1463 S Willett St,38106,54500,1200,2,FAIR,109200,24000,37940,-16560,12060,double_close,"remarks say ""tenant occupied"""
-74,NEGOTIATE,2997 Walnut Grove Rd 3,38111,59900,745,2,LIGHT,113240,22350,42418,-17482,12982,double_close,no remarks; assumed LIGHT
-75,NEGOTIATE,838 Ioka Ave,38126,70000,1400,3,TURNKEY,105000,7000,52000,-18000,13500,double_close,"remarks say ""new roof"""
-76,NEGOTIATE,5250 Flowering Peach Dr 1,38115,85000,1200,3,TURNKEY,124800,6000,66860,-18140,13640,double_close,"remarks say ""move in ready"""
-77,NEGOTIATE,958 Semmes St,38111,95000,900,2,TURNKEY,136800,4500,76760,-18240,13740,double_close,"remarks say ""turnkey"""
-78,NEGOTIATE,2091 Wooden Heart Ct 26,38116,85000,1750,3,TURNKEY,126438,8750,65257,-19743,15243,double_close,"remarks say ""move in ready"""
-79,NEGOTIATE,3482 Hadley Rd,38111,85000,1200,2,FAIR,148200,24000,65240,-19760,15260,double_close,"remarks say ""rented"""
-80,NEGOTIATE,1297 Aubra Rd,38111,76000,1250,3,LIGHT,154375,37500,56062,-19938,15438,double_close,"remarks say ""as is"""
-81,NEGOTIATE,3334 Given Ave,38122,79900,900,2,LIGHT,144000,27000,59300,-20600,16100,double_close,no remarks; assumed LIGHT
-82,NEGOTIATE,1106 Parkland Rd,38111,79000,843,2,FAIR,128136,16860,58335,-20665,16165,double_close,"remarks say ""newer roof"""
-83,NEGOTIATE,3981 Grahamdale Cir 3981B,38122,80000,1200,3,LIGHT,156000,36000,58700,-21300,16800,double_close,no remarks; assumed LIGHT
-84,NEGOTIATE,1657 S Perkins Rd,38117,109500,1000,2,LIGHT,188500,30000,87450,-22050,17550,double_close,"remarks say ""fixer"""
-85,NEGOTIATE,948 Pearce St,38107,80000,1000,4,FAIR,130500,20000,56850,-23150,18650,double_close,"remarks say ""tenant occupied"""
-86,NEGOTIATE,2607 Barron Ave,38114,76000,1100,3,FAIR,127600,22000,52820,-23180,18680,double_close,"remarks say ""tenant occupied"""
-87,NEGOTIATE,2637 Arlington Ave,38114,85000,1000,2,TURNKEY,116000,5000,61700,-23300,18800,double_close,"remarks say ""new roof"""
-88,NEGOTIATE,3706 Townes Ave,38122,82500,893,2,LIGHT,142880,26790,58726,-23774,19274,double_close,no remarks; assumed LIGHT
-89,NEGOTIATE,679 Miles Dr,38111,90000,1054,2,FAIR,145188,21080,66052,-23948,19448,double_close,"remarks say ""cosmetic"""
-90,NEGOTIATE,6774 Enchanted Oak Pl 4,38120,122000,1100,2,LIGHT,207350,33000,97645,-24355,19855,double_close,no remarks; assumed LIGHT
-91,NEGOTIATE,3054 Coleman Ave,38112,90000,1200,3,LIGHT,163800,36000,64160,-25840,21340,double_close,no remarks; assumed LIGHT
-92,NEGOTIATE,1785 Homedale Ave,38116,99900,1887,4,TURNKEY,136336,9435,71500,-28400,23900,double_close,"remarks say ""new roof"""
-93,NEGOTIATE,1707 Glenview Ave,38106,130000,1300,3,LIGHT,219700,39000,100290,-29710,25210,double_close,no remarks; assumed LIGHT
-94,VERIFY,77 Vance Ave 301,38103,55000,1250,3,DISTRESSED,300625,56250,139688,84688,,double_close,"remarks say ""structural"""
-95,WATCH,1436 College St,38106,19200,1188,3,DISTRESSED,108108,53460,7716,-11484,6984,double_close,"remarks say ""uninhabitable"""
-96,WATCH,3218 Thirteen Colony Mall 4B,38115,29000,1450,3,LIGHT,106720,43500,16704,-12296,7796,double_close,"remarks say ""as is"""
-97,WATCH,1386 Lambert St,38108,36900,696,2,LIGHT,83520,20880,23084,-13816,9316,double_close,no condition language; assumed LIGHT
-98,WATCH,1759 Marble Ave,38108,49500,1000,2,LIGHT,108750,30000,31625,-17875,13375,double_close,no remarks; assumed LIGHT
-99,WATCH,1969 Dupont Ave,38127,45000,956,2,LIGHT,97034,28680,24744,-20256,15756,double_close,no condition language; assumed LIGHT
-100,WATCH,2681 Donna Ave,38114,55000,804,2,LIGHT,102912,24120,33418,-21582,17082,double_close,no remarks; assumed LIGHT
-101,WATCH,1373 South Ave,38106,44900,1116,4,LIGHT,101556,33480,23109,-21791,17291,double_close,no remarks; assumed LIGHT
-102,WATCH,1355 Ethlyn Ave,38106,48400,1000,2,LIGHT,101500,30000,26550,-21850,17350,double_close,no remarks; assumed LIGHT
-103,WATCH,3602 Ladue St,38127,49000,1008,3,LIGHT,102312,30240,26878,-22122,17622,double_close,"remarks say ""as is"""
-104,WATCH,1444 Springdale St,38108,55000,1222,2,LIGHT,119145,36660,32242,-22758,18258,double_close,no remarks; assumed LIGHT
-105,WATCH,2146 Hunter Ave,38108,54995,1000,2,LIGHT,108750,30000,31625,-23370,18870,double_close,no condition language; assumed LIGHT
-106,WATCH,2242 Eldridge Ave,38108,55000,1000,3,LIGHT,108750,30000,31625,-23375,18875,double_close,no remarks; assumed LIGHT
-107,WATCH,3083 Mt Olive Rd,38108,55000,1000,3,LIGHT,108750,30000,31625,-23375,18875,double_close,no remarks; assumed LIGHT
-108,WATCH,5284 Flowering Peach Dr,38115,59900,973,2,LIGHT,112868,29190,35318,-24582,20082,double_close,no remarks; assumed LIGHT
-109,WATCH,3760 Cambridge Station Dr,38115,60000,952,2,LIGHT,110432,28560,34242,-25758,21258,double_close,no condition language; assumed LIGHT
-110,WATCH,1455 Doris Ave,38106,55000,1295,3,LIGHT,117845,38850,29142,-25858,21358,double_close,no condition language; assumed LIGHT
-111,WATCH,2869 Heber Ave,38114,65000,900,2,LIGHT,115200,27000,39140,-25860,21360,double_close,no condition language; assumed LIGHT
-112,WATCH,2014 N Dianne Cir,38114,65000,900,2,LIGHT,115200,27000,39140,-25860,21360,double_close,no condition language; assumed LIGHT
-113,WATCH,2323 Shasta Ave,38108,55000,946,3,LIGHT,102878,28380,29135,-25865,21365,double_close,no condition language; assumed LIGHT
-114,WATCH,3780 E Mallory Ave,38111,79900,783,2,FAIR,119016,15660,53151,-26749,22249,double_close,"remarks say ""tenant occupied"""
-115,WATCH,1752 Eldridge Ave,38108,60000,1032,2,LIGHT,112230,30960,33101,-26899,22399,double_close,no remarks; assumed LIGHT
-116,WATCH,386 Mcfarland Dr,38109,69000,1100,3,LIGHT,127600,33000,41820,-27180,22680,double_close,no remarks; assumed LIGHT
-117,WATCH,5443 Whitworth St,38116,69900,1198,3,LIGHT,132379,35940,42225,-27675,23175,double_close,no remarks; assumed LIGHT
-118,WATCH,3406 Buchanan Ave,38122,85000,1000,3,LIGHT,145000,30000,57000,-28000,23500,double_close,no remarks; assumed LIGHT
-119,WATCH,3173 Chisca Ave,38111,80000,1000,2,LIGHT,137750,30000,51925,-28075,23575,double_close,no remarks; assumed LIGHT
-120,WATCH,3626 Outland Rd 86,38118,70000,1100,3,LIGHT,127600,33000,41820,-28180,23680,double_close,no remarks; assumed LIGHT
-121,WATCH,1593 Pope Cv,38108,60000,1000,4,LIGHT,108750,30000,31625,-28375,23875,double_close,no remarks; assumed LIGHT
-122,WATCH,2451 Douglass Ave,38114,70000,900,2,LIGHT,115200,27000,39140,-30860,26360,double_close,no condition language; assumed LIGHT
-123,WATCH,2481 Browning Ave,38114,70000,900,2,LIGHT,115200,27000,39140,-30860,26360,double_close,no condition language; assumed LIGHT
-124,WATCH,5350 Lochinvar Rd,38116,71900,984,3,LIGHT,121278,29520,40875,-31025,26525,double_close,no condition language; assumed LIGHT
-125,WATCH,362 Hewlett Rd,38109,98000,1066,3,TURNKEY,123656,5330,66729,-31271,26771,double_close,"remarks say ""fully renovated"""
-126,WATCH,2626 Larose Ave,38114,80000,900,2,FAIR,115200,18000,48140,-31860,27360,double_close,"remarks say ""good condition"""
-127,WATCH,232 S Highland St Unit 606,38111,80000,719,1,FAIR,109288,14380,47622,-32378,27878,double_close,"remarks say ""updated kitchen"""
-128,WATCH,3842 Tessland Rd,38128,79900,1100,3,LIGHT,135575,33000,47402,-32498,27998,double_close,no remarks; assumed LIGHT
-129,WATCH,1065 S Highland St,38111,86000,1020,2,LIGHT,140505,30600,53254,-32746,28246,double_close,"remarks say ""as is"""
-130,WATCH,5718 Quince Rd 4,38119,105000,1000,2,LIGHT,166750,30000,72225,-32775,28275,double_close,no remarks; assumed LIGHT
-131,WATCH,5726 Quince Rd 4,38119,105000,1000,2,LIGHT,166750,30000,72225,-32775,28275,double_close,no remarks; assumed LIGHT
-132,WATCH,3475 Hester Ave,38111,84900,870,2,LIGHT,132240,26100,51968,-32932,28432,double_close,no remarks; assumed LIGHT
-133,WATCH,5247 Loch Lomond Rd,38116,74900,1000,3,LIGHT,123250,30000,41775,-33125,28625,double_close,no remarks; assumed LIGHT
-134,WATCH,4130 Hobson Rd,38128,74900,1000,3,LIGHT,123250,30000,41775,-33125,28625,double_close,no remarks; assumed LIGHT
-135,WATCH,1972 Whitney Ave,38127,85000,1000,3,TURNKEY,101500,5000,51550,-33450,28950,double_close,"remarks say ""fully renovated"""
-136,WATCH,3727 Deerwood Cove,38111,84900,758,2,FAIR,115216,15160,50991,-33909,29409,double_close,"remarks say ""cosmetic"""
-137,WATCH,1228 Bristol Dr,38119,106900,1000,2,LIGHT,166750,30000,72225,-34675,30175,double_close,no remarks; assumed LIGHT
-138,WATCH,930 Faxon Ave,38105,90000,1754,3,LIGHT,174435,52620,54984,-35016,30516,double_close,no remarks; assumed LIGHT
-139,WATCH,3417 Rockwood Ave,38122,100000,1300,4,LIGHT,169000,39000,64800,-35200,30700,double_close,no remarks; assumed LIGHT
-140,WATCH,805 Marianna St,38114,96900,900,2,TURNKEY,115200,4500,61640,-35260,30760,double_close,"remarks say ""move in ready"""
-141,WATCH,1095 S Orleans St,38126,80000,1050,3,FAIR,114188,21000,44432,-35568,31068,double_close,"remarks say ""renovated"""
-142,WATCH,1191 N Graham St,38122,95000,900,2,LIGHT,144000,27000,59300,-35700,31200,double_close,no remarks; assumed LIGHT
-143,WATCH,3497 Steele St,38127,87900,1000,3,TURNKEY,101500,5000,51550,-36350,31850,double_close,"remarks say ""new roof"""
-144,WATCH,1126 N Holmes St,38122,89999,816,2,LIGHT,130560,24480,52412,-37587,33087,double_close,no condition language; assumed LIGHT
-145,WATCH,2976 Kin Cv,38119,110000,1000,2,LIGHT,166750,30000,72225,-37775,33275,double_close,no remarks; assumed LIGHT
-146,WATCH,411 Hodges St,38111,89900,1000,2,LIGHT,137750,30000,51925,-37975,33475,double_close,no remarks; assumed LIGHT
-147,WATCH,862 S Lauderdale St,38126,99500,1200,3,TURNKEY,117000,6000,61400,-38100,33600,double_close,"remarks say ""fully renovated"""
-148,WATCH,1091 S Greer St,38111,84900,800,2,LIGHT,121600,24000,46620,-38280,33780,double_close,no remarks; assumed LIGHT
-149,WATCH,3644 Faxon Ave,38122,100000,1200,3,LIGHT,156000,36000,58700,-41300,36800,double_close,no remarks; assumed LIGHT
-150,WATCH,1149 Merchant St,38108,99900,1000,3,TURNKEY,108750,5000,56625,-43275,38775,double_close,"remarks say ""completely renovated"""
-151,WATCH,4394 Forest Valley Dr,38141,109900,1206,2,LIGHT,164619,36180,64553,-45347,40847,double_close,no remarks; assumed LIGHT
-152,WATCH,3818 Faxon Ave,38122,105000,1200,3,LIGHT,156000,36000,58700,-46300,41800,double_close,no remarks; assumed LIGHT
-153,WATCH,4474 Kimball Ave,38117,149900,1300,3,LIGHT,219700,39000,100290,-49610,45110,double_close,no remarks; assumed LIGHT
-154,WATCH,3189 Yale Ave,38112,120000,1072,3,LIGHT,163212,32160,67588,-52412,47912,double_close,no remarks; assumed LIGHT
-155,WATCH,4794 Amboy Rd,38117,146000,1200,2,LIGHT,202800,36000,91460,-54540,50040,double_close,no remarks; assumed LIGHT
-156,WATCH,6981 Crestridge Rd,38119,145000,1300,2,LIGHT,194350,39000,82545,-62455,57955,double_close,no remarks; assumed LIGHT
-157,PASS,2356 Dexter Ave,38108,30000,1895,3,LIGHT,120806,56850,13214,-16786,12286,double_close,no remarks; assumed LIGHT
-158,PASS,2396 Golden Ave,38108,35000,1525,3,LIGHT,105225,45750,13408,-21592,17092,double_close,no remarks; assumed LIGHT
-159,PASS,5022 Harrington Ave,38118,39900,1465,3,LIGHT,107824,43950,17027,-22873,18373,double_close,"remarks say ""handyman"""
-160,PASS,749 E Trigg Ave,38106,35000,1400,3,LIGHT,98000,42000,12100,-22900,18400,double_close,"remarks say ""as is"""
-161,PASS,3506 Kensett Dr,38127,52000,1000,3,LIGHT,101500,30000,26550,-25450,20950,double_close,no remarks; assumed LIGHT
-162,PASS,3564 Wild Briar Ct 4,38118,47000,1323,3,LIGHT,105840,39690,19898,-27102,22602,double_close,no remarks; assumed LIGHT
-163,PASS,880 Juliet Ave,38127,40000,1352,3,LIGHT,94640,40560,11188,-28812,24312,double_close,"remarks say ""as-is"""
-164,PASS,318 Simpson Ave,38106,55000,1200,2,LIGHT,109200,36000,25940,-29060,24560,double_close,no condition language; assumed LIGHT
-165,PASS,448 Rosewood Ave,38106,59500,900,2,LIGHT,100800,27000,29060,-30440,25940,double_close,no condition language; assumed LIGHT
-166,PASS,1401 Michigan St,38106,60000,1300,3,LIGHT,118300,39000,29310,-30690,26190,double_close,no remarks; assumed LIGHT
-167,PASS,4146 Overton Crossing Rd,38127,59900,1282,3,LIGHT,116662,38460,28703,-31197,26697,double_close,no condition language; assumed LIGHT
-168,PASS,4779 Myrlen Way,38118,53500,1400,3,LIGHT,112000,42000,21900,-31600,27100,double_close,no remarks; assumed LIGHT
-169,PASS,2984 Benjestown Rd,38127,60000,1272,4,LIGHT,115752,38160,28366,-31634,27134,double_close,"remarks say ""as is"""
-170,PASS,613 Wicks Ave,38126,50000,600,2,LIGHT,72000,18000,17900,-32100,27600,double_close,no remarks; assumed LIGHT
-171,PASS,1456 N Hollywood St,38108,60000,912,2,LIGHT,99180,27360,27566,-32434,27934,double_close,no remarks; assumed LIGHT
-172,PASS,794 Margie Dr,38127,59900,1004,3,LIGHT,101906,30120,26714,-33186,28686,double_close,no remarks; assumed LIGHT
-173,PASS,2347 Norman Ave,38108,65000,1000,3,LIGHT,108750,30000,31625,-33375,28875,double_close,"remarks say ""as is"""
-174,PASS,1645 Ash St,38108,65000,1200,4,LIGHT,117000,36000,31400,-33600,29100,double_close,no remarks; assumed LIGHT
-175,PASS,1345 Austin St,38108,65500,1000,3,LIGHT,108750,30000,31625,-33875,29375,double_close,no remarks; assumed LIGHT
-176,PASS,1616 Harmen St,38108,65000,840,2,LIGHT,100800,25200,30860,-34140,29640,double_close,no remarks; assumed LIGHT
-177,PASS,5423 Lexie St,38116,74900,964,3,LIGHT,118813,28920,39749,-35151,30651,double_close,no remarks; assumed LIGHT
-178,PASS,3814 Windcrest Rd,38116,74900,1145,3,LIGHT,126522,34350,39715,-35185,30685,double_close,no remarks; assumed LIGHT
-179,PASS,1299 Raymond St,38114,72000,1000,2,LIGHT,116000,30000,36700,-35300,30800,double_close,no condition language; assumed LIGHT
-180,PASS,2418 Arlington Ave,38114,75000,900,3,LIGHT,115200,27000,39140,-35860,31360,double_close,no remarks; assumed LIGHT
-181,PASS,2204 Clayton Ave,38108,50000,1553,3,LIGHT,107157,46590,13920,-36080,31580,double_close,no remarks; assumed LIGHT
-182,PASS,3967 Grahamdale Cir 3967B,38122,75900,1344,3,LIGHT,134400,40320,39260,-36640,32140,double_close,no condition language; assumed LIGHT
-183,PASS,4051 Chelsea Ave,38108,59900,696,2,LIGHT,83520,20880,23084,-36816,32316,double_close,no remarks; assumed LIGHT
-184,PASS,3762 Berry Ln,38128,79900,1013,3,LIGHT,124852,30390,42506,-37394,32894,double_close,no remarks; assumed LIGHT
-185,PASS,1373 Semmes St Unit 2,38114,75000,744,2,FAIR,95232,14880,37282,-37718,33218,double_close,"remarks say ""great condition"""
-186,PASS,4797 Myrlen Dr,38118,59900,1685,3,LIGHT,124016,50550,21761,-38139,33639,double_close,no remarks; assumed LIGHT
-187,PASS,1496 Dunmoor St,38114,75000,1000,2,LIGHT,116000,30000,36700,-38300,33800,double_close,no condition language; assumed LIGHT
-188,PASS,1025 Richert St,38108,70000,1000,3,LIGHT,108750,30000,31625,-38375,33875,double_close,no remarks; assumed LIGHT
-189,PASS,1666 Paullus Ave,38127,65000,1000,3,LIGHT,101500,30000,26550,-38450,33950,double_close,"remarks say ""as-is"""
-190,PASS,5573 Pleasant View Rd 35,38134,79900,1485,3,LIGHT,143451,44550,41366,-38534,34034,double_close,no condition language; assumed LIGHT
-191,PASS,3639 Kerwin Dr,38128,79900,1178,3,LIGHT,130169,35340,41278,-38622,34122,double_close,"remarks say ""as-is"""
-192,PASS,1562 Preston St,38107,65000,1448,4,LIGHT,119894,43440,25986,-39014,34514,double_close,no remarks; assumed LIGHT
-193,PASS,2815 Alvin Ave,38114,74000,962,3,LIGHT,111592,28860,34754,-39246,34746,double_close,no remarks; assumed LIGHT
-194,PASS,1576 David St,38114,78900,900,2,LIGHT,115200,27000,39140,-39760,35260,double_close,no remarks; assumed LIGHT
-195,PASS,2067 Corry Rd,38106,69000,900,2,LIGHT,100800,27000,29060,-39940,35440,double_close,no remarks; assumed LIGHT
-196,PASS,5039 Childs Dr,38116,82500,1200,3,LIGHT,132600,36000,42320,-40180,35680,double_close,no condition language; assumed LIGHT
-197,PASS,4254 Sidney Rd,38116,79900,1144,3,LIGHT,126412,34320,39668,-40232,35732,double_close,no remarks; assumed LIGHT
-198,PASS,1240 Louisville Ave,38107,70000,1879,3,LIGHT,143744,56370,29751,-40249,35749,double_close,no condition language; assumed LIGHT
-199,PASS,1493 Alcy Rd,38106,48500,1200,3,DISTRESSED,109200,54000,7940,-40560,36060,double_close,"remarks say ""boarded"""
-200,PASS,2469 Dexter Ave,38108,70000,1147,3,LIGHT,111832,34410,29372,-40628,36128,double_close,no remarks; assumed LIGHT
-201,PASS,2235 Charjean St,38114,79900,900,3,LIGHT,115200,27000,39140,-40760,36260,double_close,no remarks; assumed LIGHT
-202,PASS,1190 Cannon St,38106,68000,1000,3,LIGHT,101500,30000,26550,-41450,36950,double_close,"remarks say ""as is"""
-203,PASS,2455 Twain Ave,38114,80700,900,2,LIGHT,115200,27000,39140,-41560,37060,double_close,no remarks; assumed LIGHT
-204,PASS,163 W Mckellar Ave,38109,70000,720,2,LIGHT,92160,21600,28412,-41588,37088,double_close,no remarks; assumed LIGHT
-205,PASS,1141 Margaret Rd,38109,75000,800,3,LIGHT,102400,24000,33180,-41820,37320,double_close,no condition language; assumed LIGHT
-206,PASS,2764 Burns Ave,38114,90000,900,2,FAIR,115200,18000,48140,-41860,37360,double_close,"remarks say ""tenant occupied"""
-207,PASS,2768 Burns Ave,38114,90000,900,2,FAIR,115200,18000,48140,-41860,37360,double_close,"remarks say ""tenant occupied"""
-208,PASS,498 Tuton Cove,38109,79900,1022,3,LIGHT,118552,30660,37826,-42074,37574,double_close,no remarks; assumed LIGHT
-209,PASS,4072 Leroy Ave,38108,68500,752,2,LIGHT,90240,22560,26108,-42392,37892,double_close,no remarks; assumed LIGHT
-210,PASS,890 Craft Rd,38116,89900,1100,3,LIGHT,135575,33000,47402,-42498,37998,double_close,no remarks; assumed LIGHT
-211,PASS,4167 Windermere Rd,38128,79900,920,2,LIGHT,113390,27600,37273,-42627,38127,double_close,no remarks; assumed LIGHT
-212,PASS,3433 Beech Grove Rd,38118,79900,1000,3,LIGHT,116000,30000,36700,-43200,38700,double_close,no remarks; assumed LIGHT
-213,PASS,3755 Cambridge Station Dr,38115,62833,1312,3,LIGHT,104960,39360,19612,-43221,38721,double_close,no condition language; assumed LIGHT
-214,PASS,2481 Kimball Ave,38114,90000,1000,2,FAIR,116000,20000,46700,-43300,38800,double_close,"remarks say ""tenant occupied"""
-215,PASS,1515 Semmes St,38114,82500,900,2,LIGHT,115200,27000,39140,-43360,38860,double_close,no remarks; assumed LIGHT
-216,PASS,743 E Pontotoc Ave,38126,75000,1000,3,LIGHT,108750,30000,31625,-43375,38875,double_close,no remarks; assumed LIGHT
-217,PASS,3246 Chisca Ave,38111,94900,1162,3,LIGHT,143507,34860,51095,-43805,39305,double_close,no remarks; assumed LIGHT
-218,PASS,1362 Springdale St,38108,87500,1200,3,FAIR,117000,24000,43400,-44100,39600,double_close,"remarks say ""rented"""
-219,PASS,2657 Enterprise Ave,38114,78000,812,2,LIGHT,103936,24360,33895,-44105,39605,double_close,no remarks; assumed LIGHT
-220,PASS,1106 Mississippi Blvd,38126,59999,1600,5,LIGHT,110400,48000,14780,-45219,40719,double_close,no condition language; assumed LIGHT
-221,PASS,2717 Burns Ave,38114,82500,1000,3,LIGHT,116000,30000,36700,-45800,41300,double_close,no condition language; assumed LIGHT
-222,PASS,817 Polk Ave,38126,74500,800,3,LIGHT,96000,24000,28700,-45800,41300,double_close,no condition language; assumed LIGHT
-223,PASS,2667 Frisco Ave,38114,85000,900,2,LIGHT,115200,27000,39140,-45860,41360,double_close,no condition language; assumed LIGHT
-224,PASS,1771 Wildrose St,38114,85000,900,2,LIGHT,115200,27000,39140,-45860,41360,double_close,no condition language; assumed LIGHT
-225,PASS,5071 Neely Rd,38109,85000,1250,3,LIGHT,130000,37500,39000,-46000,41500,double_close,no remarks; assumed LIGHT
-226,PASS,4215 Boyce Ave,38111,99901,895,3,LIGHT,136040,26850,53878,-46023,41523,double_close,no remarks; assumed LIGHT
-227,PASS,1456 Britton St,38108,74900,800,2,LIGHT,96000,24000,28700,-46200,41700,double_close,no remarks; assumed LIGHT
-228,PASS,1715 Russwood Rd,38108,79000,1226,3,LIGHT,119535,36780,32394,-46606,42106,double_close,no remarks; assumed LIGHT
-229,PASS,759 Ellsworth St,38111,99000,1000,3,LIGHT,137750,30000,51925,-47075,42575,double_close,no remarks; assumed LIGHT
-230,PASS,2119 Dublin Ave,38114,85000,1223,3,LIGHT,127192,36690,37844,-47156,42656,double_close,no condition language; assumed LIGHT
-231,PASS,1579 Harrison St,38108,78900,1000,2,LIGHT,108750,30000,31625,-47275,42775,double_close,no remarks; assumed LIGHT
-232,PASS,3471 Heckle Ave,38111,95000,720,2,FAIR,109440,14400,47708,-47292,42792,double_close,"remarks say ""rented"""
-233,PASS,1489 Boxwood St,38108,65000,1400,3,LIGHT,105000,42000,17000,-48000,43500,double_close,no remarks; assumed LIGHT
-234,PASS,3472 Hadley Rd,38111,97000,955,3,LIGHT,131551,28650,48936,-48064,43564,double_close,no remarks; assumed LIGHT
-235,PASS,2046 Portland Ave,38127,74900,850,2,LIGHT,95200,25500,26640,-48260,43760,double_close,no remarks; assumed LIGHT
-236,PASS,856 White Clover Ln,38109,85000,1000,3,LIGHT,116000,30000,36700,-48300,43800,double_close,no remarks; assumed LIGHT
-237,PASS,956 Dillworth St,38122,89900,1400,2,LIGHT,140000,42000,41500,-48400,43900,double_close,no condition language; assumed LIGHT
-238,PASS,572 Burlington Cir,38127,75000,1000,3,LIGHT,101500,30000,26550,-48450,43950,double_close,no remarks; assumed LIGHT
-239,PASS,3240 Mario St,38127,75000,1000,3,LIGHT,101500,30000,26550,-48450,43950,double_close,no remarks; assumed LIGHT
-240,PASS,3672 Maid Marian Ln,38111,99900,1400,2,FAIR,133000,28000,50600,-49300,44800,double_close,"remarks say ""tenant occupied"""
-241,PASS,2255 Alameda Cove,38108,81000,1000,2,LIGHT,108750,30000,31625,-49375,44875,double_close,no remarks; assumed LIGHT
-242,PASS,5597 Loch Lomond Rd,38116,89900,975,3,LIGHT,120169,29250,40368,-49532,45032,double_close,no condition language; assumed LIGHT
-243,PASS,3388 Lord Dunmore Cove,38134,109950,1400,3,FAIR,147000,28000,60400,-49550,45050,double_close,"remarks say ""well maintained"""
-244,PASS,5523 Quail Thicket Dr,38134,94500,1366,3,LIGHT,143430,40980,44921,-49579,45079,double_close,no condition language; assumed LIGHT
-245,PASS,1932 Clovia Ln,38114,88999,900,2,LIGHT,115200,27000,39140,-49859,45359,double_close,"remarks say ""dated"""
-246,PASS,1349 Longcrest Rd,38109,83500,800,2,LIGHT,102400,24000,33180,-50320,45820,double_close,no condition language; assumed LIGHT
-247,PASS,1860 Fairmeade Ave,38114,87500,1000,3,LIGHT,116000,30000,36700,-50800,46300,double_close,no remarks; assumed LIGHT
-248,PASS,1316 Hyde Park Blvd,38108,82500,1000,3,LIGHT,108750,30000,31625,-50875,46375,double_close,no remarks; assumed LIGHT
-249,PASS,3157 Tulip Poplar Dr,38115,70000,1551,3,LIGHT,114154,46530,18878,-51122,46622,double_close,no remarks; assumed LIGHT
-250,PASS,2575 Rozelle St,38114,65000,2062,4,LIGHT,128669,61860,13708,-51292,46792,double_close,no remarks; assumed LIGHT
-251,PASS,2316 Norman Ave,38108,83000,1000,2,LIGHT,108750,30000,31625,-51375,46875,double_close,no remarks; assumed LIGHT
-252,PASS,686 Delta Rd,38109,95000,948,3,FAIR,109968,18960,43518,-51482,46982,double_close,"remarks say ""tenant occupied"""
-253,PASS,5616 Maple Tree Dr,38115,84900,1117,3,LIGHT,116168,33510,33308,-51592,47092,double_close,no remarks; assumed LIGHT
-254,PASS,1860 Hearst Ave,38114,99900,900,2,FAIR,115200,18000,48140,-51760,47260,double_close,"remarks say ""renovated"""
-255,PASS,1633 Orr St,38108,82000,825,2,LIGHT,99000,24750,30050,-51950,47450,double_close,no remarks; assumed LIGHT
-256,PASS,5433 Loch Lomond Rd,38116,90000,1109,3,LIGHT,122544,33270,38011,-51989,47489,double_close,no condition language; assumed LIGHT
-257,PASS,2174-2176 Carnes Ave,38114,74000,2666,6,LIGHT,166358,79980,21971,-52029,47529,double_close,no remarks; assumed LIGHT
-258,PASS,1165 Cannon St,38106,38000,1600,4,DISTRESSED,103040,72000,-14372,-52372,47872,double_close,"remarks say ""no utilities"""
-259,PASS,3223 Guernsey Ave,38112,99900,1640,4,LIGHT,158424,49200,47197,-52703,48203,double_close,no remarks; assumed LIGHT
-260,PASS,574 Mckinley St,38126,67500,1600,4,LIGHT,110400,48000,14780,-52720,48220,double_close,"remarks say ""as is"""
-261,PASS,929 N N Mcneil St,38107,100000,1000,2,LIGHT,130500,30000,46850,-53150,48650,double_close,no remarks; assumed LIGHT
-262,PASS,1659 Brookins St,38108,80000,763,2,LIGHT,91560,22890,26702,-53298,48798,double_close,no condition language; assumed LIGHT
-263,PASS,4099 Leroy Ave,38108,85000,1000,4,LIGHT,108750,30000,31625,-53375,48875,double_close,no remarks; assumed LIGHT
-264,PASS,3889 Danny Ave,38111,100000,800,3,LIGHT,121600,24000,46620,-53380,48880,double_close,"remarks say ""investor special"""
-265,PASS,2170 Pueblo Ave,38127,80000,1000,3,LIGHT,101500,30000,26550,-53450,48950,double_close,no remarks; assumed LIGHT
-266,PASS,3300 Airways Blvd,38131,65000,1000,2,LIGHT,79750,30000,11325,-53675,49175,double_close,no condition language; assumed LIGHT
-267,PASS,3372 Spring Shadow Dr,38118,94900,1300,3,LIGHT,135200,39000,41140,-53760,49260,double_close,no remarks; assumed LIGHT
-268,PASS,2895 Overton Crossing St,38127,80000,1200,3,LIGHT,109200,36000,25940,-54060,49560,double_close,no remarks; assumed LIGHT
-269,PASS,973 Doris Ave,38106,65000,1338,3,LIGHT,93660,40140,10922,-54078,49578,double_close,no remarks; assumed LIGHT
-270,PASS,1850 Quail Valley Cove,38134,100000,1381,3,LIGHT,145005,41430,45574,-54426,49926,double_close,no remarks; assumed LIGHT
-271,PASS,3867 W Valley Cir,38109,87000,916,3,LIGHT,106256,27480,32399,-54601,50101,double_close,no remarks; assumed LIGHT
-272,PASS,4711 Dalton Rd,38109,89000,816,3,LIGHT,104448,24480,34134,-54866,50366,double_close,no remarks; assumed LIGHT
-273,PASS,1621 Maplewood St,38108,84000,800,2,LIGHT,96000,24000,28700,-55300,50800,double_close,no remarks; assumed LIGHT
-274,PASS,578 Mckinley St,38126,67500,1800,3,LIGHT,114750,54000,11825,-55675,51175,double_close,"remarks say ""as is"""
-275,PASS,3903 Drayon Cv,38128,98000,1200,3,LIGHT,132600,36000,42320,-55680,51180,double_close,no remarks; assumed LIGHT
-276,PASS,3227 Southbridge St,38118,93000,1008,3,LIGHT,116928,30240,37110,-55890,51390,double_close,no remarks; assumed LIGHT
-277,PASS,1561 W Dianne Cir,38114,99901,1102,3,FAIR,114608,22040,43686,-56215,51715,double_close,"remarks say ""rented"""
-278,PASS,3125 Sheffield Cv,38118,95000,891,3,LIGHT,114048,26730,38604,-56396,51896,double_close,no remarks; assumed LIGHT
-279,PASS,761 Marywood Ave,38106,99000,1300,3,FAIR,118300,26000,42310,-56690,52190,double_close,"remarks say ""tenant occupied"""
-280,PASS,4544 Sugar Creek Dr,38118,93250,976,3,LIGHT,113216,29280,35471,-57779,53279,double_close,no remarks; assumed LIGHT
-281,PASS,3626 Outland Rd Rd 86,38118,100000,1100,3,LIGHT,127600,33000,41820,-58180,53680,double_close,no remarks; assumed LIGHT
-282,PASS,1584 Carpenter St,38108,90000,1000,2,LIGHT,108750,30000,31625,-58375,53875,double_close,no remarks; assumed LIGHT
-283,PASS,1905 Parnassus St,38108,90000,1000,3,LIGHT,108750,30000,31625,-58375,53875,double_close,no remarks; assumed LIGHT
-284,PASS,4887 Peace St,38109,100000,1094,3,LIGHT,126904,32820,41513,-58487,53987,double_close,no remarks; assumed LIGHT
-285,PASS,4040 Knight Arnold Rd,38118,95000,1183,3,LIGHT,123032,35490,36132,-58868,54368,double_close,no remarks; assumed LIGHT
-286,PASS,2097 Wooden Heart Ct 29,38116,85000,1640,2,LIGHT,128248,49200,26074,-58926,54426,double_close,no condition language; assumed LIGHT
-287,PASS,4793 Boeingshire Dr,38116,84800,2446,5,LIGHT,162170,73380,25639,-59161,54661,double_close,no remarks; assumed LIGHT
-288,PASS,831 Alice Ave,38106,88500,900,2,LIGHT,100800,27000,29060,-59440,54940,double_close,no remarks; assumed LIGHT
-289,PASS,2452 Saratoga Ave,38114,120000,1107,2,TURNKEY,115128,5535,60555,-59445,54945,double_close,"remarks say ""turnkey"""
-290,PASS,2967 Dalebrook St,38127,65000,1710,5,LIGHT,101745,51300,5422,-59578,55078,double_close,"remarks say ""handyman"""
-291,PASS,3000 Capri Rd,38118,100000,1283,3,LIGHT,133432,38490,40412,-59588,55088,double_close,no remarks; assumed LIGHT
-292,PASS,417 Charter Ave,38109,99900,1278,2,LIGHT,132912,38340,40198,-59702,55202,double_close,no remarks; assumed LIGHT
-293,PASS,889 S Willett St,38114,75000,2164,4,LIGHT,135034,64920,15104,-59896,55396,double_close,no remarks; assumed LIGHT
-294,PASS,2396 Vandale Ave,38108,96000,1096,3,LIGHT,119190,32880,36053,-59947,55447,double_close,no remarks; assumed LIGHT
-295,PASS,850 Carol Ann Cv,38127,83900,1141,3,LIGHT,103831,34230,23952,-59948,55448,double_close,no remarks; assumed LIGHT
-296,PASS,1510 N Merton St,38108,90000,1570,2,FAIR,108330,31400,29931,-60069,55569,double_close,"remarks say ""remodeled"""
-297,PASS,2044 Corning Ave,38127,84900,800,3,LIGHT,89600,24000,24220,-60680,56180,double_close,no remarks; assumed LIGHT
-298,PASS,2112 Stovall Ave,38108,89000,1105,3,LIGHT,107738,33150,27767,-61233,56733,double_close,no remarks; assumed LIGHT
-299,PASS,1552 Maplewood St,38108,79750,1400,4,LIGHT,105000,42000,17000,-62750,58250,double_close,no remarks; assumed LIGHT
-300,PASS,1459 Hamilton St,38114,110000,1161,3,FAIR,120744,23220,46801,-63199,58699,double_close,"remarks say ""newer hvac"""
-301,PASS,4095 Kenosha Rd,38118,99900,1000,3,LIGHT,116000,30000,36700,-63200,58700,double_close,no remarks; assumed LIGHT
-302,PASS,3679 Suzanne Dr,38127,90000,1004,3,LIGHT,101906,30120,26714,-63286,58786,double_close,no condition language; assumed LIGHT
-303,PASS,2723 Barron Ave,38114,99990,1000,2,LIGHT,116000,30000,36700,-63290,58790,double_close,"remarks say ""as-is"""
-304,PASS,3449 Hallbrook St,38127,90000,1000,3,LIGHT,101500,30000,26550,-63450,58950,double_close,no remarks; assumed LIGHT
-305,PASS,2109 E Shelby Dr 11,38116,85000,1440,2,LIGHT,112608,43200,21126,-63874,59374,double_close,no condition language; assumed LIGHT
-306,PASS,1984 N Dianne Cir,38114,100000,725,2,FAIR,92800,14500,35960,-64040,59540,double_close,"remarks say ""renovated"""
-307,PASS,1764 Childers Cv,38127,95000,1100,3,LIGHT,111650,33000,30655,-64345,59845,double_close,no remarks; assumed LIGHT
-308,PASS,3114 Mensi St,38127,95000,1100,3,LIGHT,111650,33000,30655,-64345,59845,double_close,no remarks; assumed LIGHT
-309,PASS,2755 Dalewood Ave,38127,94900,1085,3,LIGHT,110128,32550,30040,-64860,60360,double_close,no remarks; assumed LIGHT
-310,PASS,2100 Stovall Ave,38108,95000,1156,3,LIGHT,112710,34680,29717,-65283,60783,double_close,no remarks; assumed LIGHT
-311,PASS,105 S Pkwy E,38106,95000,1300,3,LIGHT,118300,39000,29310,-65690,61190,double_close,no condition language; assumed LIGHT
-312,PASS,5997 Lofty Oak Rd 59,38115,85000,1567,3,LIGHT,115331,47010,19222,-65778,61278,double_close,no condition language; assumed LIGHT
-313,PASS,1311 Marlin Rd,38116,89000,1498,3,LIGHT,117144,44940,22561,-66439,61939,double_close,no remarks; assumed LIGHT
-314,PASS,1654 Ely St,38106,95000,1250,3,LIGHT,113750,37500,27625,-67375,62875,double_close,no remarks; assumed LIGHT
-315,PASS,878 Stafford Ave,38106,95000,1250,3,LIGHT,113750,37500,27625,-67375,62875,double_close,no condition language; assumed LIGHT
-316,PASS,2877 Brewer Ave,38114,99900,918,3,LIGHT,106488,27540,32502,-67398,62898,double_close,no remarks; assumed LIGHT
-317,PASS,3469 S Perkins Rd,38118,104900,1206,3,LIGHT,125424,36180,37117,-67783,63283,double_close,no remarks; assumed LIGHT
-318,PASS,1592 Sunset St,38108,99500,1000,3,LIGHT,108750,30000,31625,-67875,63375,double_close,no remarks; assumed LIGHT
-319,PASS,1220 Chamberlain Dr,38119,148900,1100,2,LIGHT,183425,33000,80897,-68003,63503,double_close,no remarks; assumed LIGHT
-320,PASS,1212 Bristol Dr,38119,149000,1100,2,LIGHT,183425,33000,80897,-68103,63603,double_close,no remarks; assumed LIGHT
-321,PASS,4789 Townhouse Way,38118,85000,1444,3,LIGHT,106278,43320,16575,-68425,63925,double_close,no remarks; assumed LIGHT
-322,PASS,3759 Mccain Rd,38109,130000,899,3,TURNKEY,115072,4495,61555,-68445,63945,double_close,"remarks say ""move in ready"""
-323,PASS,2196 Gayle Ave,38127,95000,1000,3,LIGHT,101500,30000,26550,-68450,63950,double_close,no remarks; assumed LIGHT
-324,PASS,1987 Murley Ave,38114,95000,3000,6,LIGHT,187200,90000,26540,-68460,63960,double_close,no condition language; assumed LIGHT
-325,PASS,1269 Colonial Rd,38117,139900,1400,2,LIGHT,182000,42000,70900,-69000,64500,double_close,no remarks; assumed LIGHT
-326,PASS,3382 Ardmore St,38127,95000,1200,3,LIGHT,109200,36000,25940,-69060,64560,double_close,no remarks; assumed LIGHT
-327,PASS,3763 Clearbrook St,38118,105000,1178,3,LIGHT,122512,35340,35918,-69082,64582,double_close,no remarks; assumed LIGHT
-328,PASS,5025 Lochinvar Rd,38116,94900,1339,3,LIGHT,113815,40170,25000,-69900,65400,double_close,no remarks; assumed LIGHT
-329,PASS,3240 N Watkins St,38127,80000,1600,3,LIGHT,103040,48000,9628,-70372,65872,double_close,no condition language; assumed LIGHT
-330,PASS,4816 Spottswood Dr,38117,137500,1338,3,LIGHT,173940,40140,67118,-70382,65882,double_close,no remarks; assumed LIGHT
-331,PASS,4511 Sumners Wells Rd,38118,105900,1146,3,LIGHT,119184,34380,34549,-71351,66851,double_close,no remarks; assumed LIGHT
-332,PASS,3527 Shemwell Ave,38118,105000,940,3,LIGHT,109040,28200,33628,-71372,66872,double_close,no remarks; assumed LIGHT
-333,PASS,934 N Willett St,38107,101400,1200,3,DISTRESSED,140400,54000,29780,-71620,67120,double_close,"remarks say ""full rehab"""
-334,PASS,566 Hewlett Rd,38116,115000,1025,4,LIGHT,126331,30750,43182,-71818,67318,double_close,no remarks; assumed LIGHT
-335,PASS,4801 James Kent Ct,38118,89000,1470,3,LIGHT,108192,44100,17134,-71866,67366,double_close,no remarks; assumed LIGHT
-336,PASS,2606 Deadrick Ave,38114,105000,919,2,LIGHT,106604,27570,32553,-72447,67947,double_close,no remarks; assumed LIGHT
-337,PASS,3076 Jean Dr,38118,107000,950,3,LIGHT,110200,28500,34140,-72860,68360,double_close,no condition language; assumed LIGHT
-338,PASS,3981 Hammett Dr,38109,134000,893,3,TURNKEY,114304,4465,61048,-72952,68452,double_close,"remarks say ""move in ready"""
-339,PASS,3332 Clearbrook St,38118,109900,1200,3,LIGHT,124800,36000,36860,-73040,68540,double_close,no remarks; assumed LIGHT
-340,PASS,3340 Kirby Trees Place 18,38115,95000,1400,3,LIGHT,112000,42000,21900,-73100,68600,double_close,no remarks; assumed LIGHT
-341,PASS,3814 Caravel Dr,38115,95000,1400,3,LIGHT,112000,42000,21900,-73100,68600,double_close,no remarks; assumed LIGHT
-342,PASS,3044 Egypt Central Rd,38128,100000,1639,3,LIGHT,128170,49170,26049,-73951,69451,double_close,no condition language; assumed LIGHT
-343,PASS,2563 Capewood Dr,38127,100000,1200,3,LIGHT,109200,36000,25940,-74060,69560,double_close,no remarks; assumed LIGHT
-344,PASS,3015 S Mendenhall Rd,38115,145000,1400,3,LIGHT,182000,42000,70900,-74100,69600,double_close,no remarks; assumed LIGHT
-345,PASS,5096 Belfast Dr,38127,99900,1155,3,LIGHT,105105,34650,24424,-75476,70976,double_close,no remarks; assumed LIGHT
-346,PASS,671 Marechalneil St,38114,97000,1350,4,LIGHT,108000,40500,20600,-76400,71900,double_close,no condition language; assumed LIGHT
-347,PASS,4622 Sugar Creek Rd,38118,114900,1200,3,LIGHT,124800,36000,36860,-78040,73540,double_close,no remarks; assumed LIGHT
-348,PASS,4643 Honeysuckle St,38109,115000,1200,3,LIGHT,124800,36000,36860,-78140,73640,double_close,no remarks; assumed LIGHT
-349,PASS,2767 Cochese Cv,38118,113000,1138,3,LIGHT,118352,34140,34206,-78794,74294,double_close,no remarks; assumed LIGHT
-350,PASS,727 Crescent Rd,38116,124900,1279,3,LIGHT,141330,38370,46061,-78839,74339,double_close,no remarks; assumed LIGHT
-351,PASS,3139 S Edgeware Rd,38118,120000,1300,3,LIGHT,135200,39000,41140,-78860,74360,double_close,no remarks; assumed LIGHT
-352,PASS,3920 Michael Rd,38116,119900,1159,3,LIGHT,128070,34770,40379,-79521,75021,double_close,no remarks; assumed LIGHT
-353,PASS,3239 Nora Lee Ln,38118,114900,1157,3,LIGHT,120328,34710,35020,-79880,75380,double_close,no remarks; assumed LIGHT
-354,PASS,3374 Coachouse Cove 67B,38134,125000,1552,3,LIGHT,149923,46560,43886,-81114,76614,double_close,no remarks; assumed LIGHT
-355,PASS,3363 Coachouse Cove 71C,38134,124000,1754,3,LIGHT,156544,52620,42461,-81539,77039,double_close,no remarks; assumed LIGHT
-356,PASS,1841 James Rd,38127,89900,1912,3,LIGHT,113764,57360,7775,-82125,77625,double_close,no remarks; assumed LIGHT
-357,PASS,2022 Boyle Ave,38114,115000,918,2,LIGHT,106488,27540,32502,-82498,77998,double_close,no remarks; assumed LIGHT
-358,PASS,5181 Cana Rd,38109,119900,1198,3,LIGHT,124592,35940,36774,-83126,78626,double_close,no remarks; assumed LIGHT
-359,PASS,3746 Clarke Rd,38115,100000,1451,3,LIGHT,106794,43530,16726,-83274,78774,double_close,no condition language; assumed LIGHT
-360,PASS,6173 Blue Willow Cv,38141,129900,1619,3,LIGHT,156395,48570,46406,-83494,78994,double_close,no remarks; assumed LIGHT
-361,PASS,3127 Knightway Rd,38118,116900,920,3,LIGHT,106720,27600,32604,-84296,79796,double_close,no remarks; assumed LIGHT
-362,PASS,5262 Cottonwood Rd,38118,125000,1072,3,LIGHT,124352,32160,40386,-84614,80114,double_close,no remarks; assumed LIGHT
-363,PASS,776 Newell St,38111,95000,1465,3,DISTRESSED,128041,65925,9204,-85796,81296,double_close,"remarks say ""gutted"""
-364,PASS,2988 Danville Rd,38118,128000,1098,3,LIGHT,127368,32940,41718,-86282,81782,double_close,no remarks; assumed LIGHT
-365,PASS,4151 Arrowood Ave,38118,127000,1064,3,LIGHT,123424,31920,39977,-87023,82523,double_close,no remarks; assumed LIGHT
-366,PASS,2872 Churchill St,38118,129000,1100,3,LIGHT,127600,33000,41820,-87180,82680,double_close,no remarks; assumed LIGHT
-367,PASS,3421 Piney Woods Ave,38118,125000,1200,3,LIGHT,124800,36000,36860,-88140,83640,double_close,no remarks; assumed LIGHT
-368,PASS,4488 Hollow Valley Cv,38141,150000,1600,3,FAIR,154560,32000,61692,-88308,83808,double_close,"remarks say ""renovated"""
-369,PASS,5991 Lofty Oak Rd,38115,110000,1666,3,LIGHT,122618,49980,21353,-88647,84147,double_close,no remarks; assumed LIGHT
-370,PASS,3076 Clarendon Rd,38118,129900,1300,3,LIGHT,135200,39000,41140,-88760,84260,double_close,no remarks; assumed LIGHT
-371,PASS,2409 Warren St E,38106,101000,1400,3,LIGHT,98000,42000,12100,-88900,84400,double_close,no remarks; assumed LIGHT
-372,PASS,2287 Pamela Dr,38127,99900,1339,3,LIGHT,93730,40170,10941,-88959,84459,double_close,no remarks; assumed LIGHT
-373,PASS,1718 S Perkins Rd,38117,159900,1400,3,LIGHT,182000,42000,70900,-89000,84500,double_close,no remarks; assumed LIGHT
-374,PASS,3305 Burgess Dr,38118,125000,1144,3,LIGHT,118976,34320,34463,-90537,86037,double_close,no remarks; assumed LIGHT
-375,PASS,1742 San Bernardo Ave,38116,115000,1316,3,LIGHT,111860,39480,24322,-90678,86178,double_close,no remarks; assumed LIGHT
-376,PASS,2756 Merle St,38118,129900,1252,3,LIGHT,130208,37560,39086,-90814,86314,double_close,no remarks; assumed LIGHT
-377,PASS,5994 Lofty Oak Rd 66,38115,109000,1518,3,LIGHT,111725,45540,18168,-90832,86332,double_close,no remarks; assumed LIGHT
-378,PASS,1694 Walker Ave,38114,109900,1800,5,LIGHT,122400,54000,17180,-92720,88220,double_close,no remarks; assumed LIGHT
-379,PASS,3479 Pine Ridge Ln,38118,109900,1465,3,LIGHT,107824,43950,17027,-92873,88373,double_close,no remarks; assumed LIGHT
-380,PASS,3204 Morningview Dr,38118,109900,1414,3,LIGHT,104070,42420,15929,-93971,89471,double_close,no remarks; assumed LIGHT
-381,PASS,4938 Cromwell Ave,38118,114900,1642,3,LIGHT,120851,49260,20836,-94064,89564,double_close,no remarks; assumed LIGHT
-382,PASS,5001 Frankie Ln,38109,116000,1400,4,LIGHT,112000,42000,21900,-94100,89600,double_close,no remarks; assumed LIGHT
-383,PASS,1052 Faxon Ave,38105,179000,1289,4,LIGHT,196057,38670,84070,-94930,90430,double_close,no remarks; assumed LIGHT
-384,PASS,858 Brandywine Blvd,38127,125000,1300,3,LIGHT,118300,39000,29310,-95690,91190,double_close,no remarks; assumed LIGHT
-385,PASS,3588 Kathy Rd,38118,117900,1367,3,LIGHT,109360,41010,21042,-96858,92358,double_close,no remarks; assumed LIGHT
-386,PASS,1961 Mignon Ave,38107,124900,1500,3,LIGHT,124200,45000,27440,-97460,92960,double_close,no remarks; assumed LIGHT
-387,PASS,6087 Scarlet Leaf Dr,38141,144900,1600,3,LIGHT,154560,48000,45692,-99208,94708,double_close,no remarks; assumed LIGHT
-388,PASS,1707 Glenview Ave,38106,130000,1300,3,LIGHT,118300,39000,29310,-100690,96190,double_close,no remarks; assumed LIGHT
-389,PASS,3104 Domar St,38118,120000,1534,3,LIGHT,112902,46020,18511,-101489,96989,double_close,no remarks; assumed LIGHT
-390,PASS,4136 Garden Birch Cv,38115,125000,1400,3,LIGHT,112000,42000,21900,-103100,98600,double_close,no remarks; assumed LIGHT
-391,PASS,3046 Brookdale St,38118,119900,1448,3,LIGHT,106573,43440,16661,-103239,98739,double_close,no remarks; assumed LIGHT
-392,PASS,2980 Croley Dr,38118,124900,1598,3,LIGHT,117613,47940,19889,-105011,100511,double_close,no remarks; assumed LIGHT
-393,PASS,5134 Scottsdale Ave,38118,125000,1600,4,LIGHT,117760,48000,19932,-105068,100568,double_close,no remarks; assumed LIGHT
-394,PASS,4957 Shelter Cv,38118,128000,1350,3,LIGHT,108000,40500,20600,-107400,102900,double_close,no remarks; assumed LIGHT
-395,PASS,4956 Cottonwood Ave,38118,130000,2000,4,LIGHT,136000,60000,20700,-109300,104800,double_close,"remarks say ""as is"""
-396,PASS,5046 Cromwell Ave,38118,129900,1556,3,LIGHT,114522,46680,18985,-110915,106415,double_close,no remarks; assumed LIGHT
-397,PASS,3468 Mckenzie St,38118,129900,1863,3,LIGHT,126684,55890,18289,-111611,107111,double_close,no remarks; assumed LIGHT
-398,PASS,3083 Arrendale St,38118,133100,1309,3,LIGHT,104720,39270,19534,-113566,109066,double_close,no remarks; assumed LIGHT
-399,PASS,3784 Mccain Rd,38109,135500,1692,4,LIGHT,124531,50760,21912,-113588,109088,double_close,"remarks say ""dated"""
-400,PASS,1404 Old Hickory Rd,38116,139900,1600,3,LIGHT,125120,48000,25084,-114816,110316,double_close,no remarks; assumed LIGHT
-401,PASS,6128 Raintree Dr,38115,135000,1821,3,LIGHT,123828,54630,17550,-117450,112950,double_close,no remarks; assumed LIGHT
-402,PASS,4391 Cimmaron Dr,38109,134999,1800,4,LIGHT,122400,54000,17180,-117819,113319,double_close,no remarks; assumed LIGHT
-403,PASS,5078 Capen Ave,38118,139900,1400,3,LIGHT,112000,42000,21900,-118000,113500,double_close,no remarks; assumed LIGHT
-404,PASS,3015 S Mendenhall Rd,38115,145000,1400,3,LIGHT,112000,42000,21900,-123100,118600,double_close,"remarks say ""as is"""
-405,PASS,2937 Brandale St,38118,149900,1400,3,LIGHT,112000,42000,21900,-128000,123500,double_close,no remarks; assumed LIGHT
-406,PASS,4815 E East Shore Dr,38109,149998,1600,3,LIGHT,117760,48000,19932,-130066,125566,double_close,no remarks; assumed LIGHT
-407,PASS,2180 Oldfield Dr,38134,179500,1800,3,LIGHT,160650,54000,43955,-135545,131045,double_close,no remarks; assumed LIGHT
-408,PASS,5504 Elmhurst Ave,38115,229900,2402,3,TURNKEY,149885,12010,78410,-151490,146990,double_close,"remarks say ""move in ready"""
-409,PASS,5648 Rensslaer Dr,38135,209900,1719,3,LIGHT,175338,51570,56667,-153233,148733,double_close,"remarks say ""dated"""
-410,PASS,7513 Meadowland Dr,38133,215000,1800,3,LIGHT,183600,54000,60020,-154980,150480,double_close,no remarks; assumed LIGHT
-411,PASS,5702 Rensslaer Dr,38135,225000,1800,4,LIGHT,183600,54000,60020,-164980,160480,double_close,no condition language; assumed LIGHT
-412,PASS,5655 Falling Bark Dr,38134,230000,2650,4,LIGHT,217035,79500,57924,-172076,167576,double_close,no remarks; assumed LIGHT
-413,PASS,5533 Lacey Cv,38135,235000,1800,4,LIGHT,183600,54000,60020,-174980,170480,double_close,no condition language; assumed LIGHT
-414,PASS,1271 Harbert Ave,38104,263900,2065,3,LIGHT,228719,61950,83653,-180247,175747,double_close,"remarks say ""fixer"""
+#,BAND,STATUS,WHY STATUS,ADDRESS,ZIP,ASK,SQFT,BEDS,TIER,ARV,REHAB,CEILING,PROFIT,OFF_ASK,EXIT,CONDITION_EVIDENCE
+1,TAKE,unknown,,509 Leath St,38105,45000,1000,3,LIGHT,169650,30000,74255,29255,,double_close,no remarks; assumed LIGHT
+2,TAKE,unknown,,2633 Midland Ave,38111,25000,800,2,LIGHT,121600,24000,46620,21620,,double_close,no remarks; assumed LIGHT
+3,TAKE,unknown,,4028 Spring Hollow Dr,38115,55000,1300,3,TURNKEY,135200,6500,73640,18640,,double_close,"remarks say ""fully renovated"""
+4,TAKE,unknown,,3203 Seminole Rd,38111,48000,1038,2,FAIR,142984,20760,64829,16829,,double_close,"remarks say ""tenant occupied"""
+5,TAKE,unknown,,92 Silverage Ave,38109,20000,960,3,LIGHT,111360,28800,34652,14652,,double_close,no condition language; assumed LIGHT
+6,TAKE,unknown,,341 Laclede Ave,38126,20000,1000,3,LIGHT,108750,30000,31625,11625,,assignment,no remarks; assumed LIGHT
+7,TAKE,unknown,,3160 Range Line Ave,38127,15000,1000,3,LIGHT,101500,30000,26550,11550,,assignment,no remarks; assumed LIGHT
+8,TAKE,unknown,,1592 Sydney St,38108,20000,993,2,LIGHT,107989,29790,31302,11302,,assignment,"remarks say ""as-is"""
+9,TAKE,unknown,,250 E Alston Ave,38126,25000,1299,3,LIGHT,126652,38970,35186,10186,,assignment,"remarks say ""as is"""
+10,TAKE,unknown,,3497 Mayflower Ave,38122,49900,1200,3,LIGHT,156000,36000,58700,8800,,assignment,no remarks; assumed LIGHT
+11,TAKE,unknown,,3702 Grey Rd,38108,25000,1232,2,LIGHT,120120,36960,32624,7624,,assignment,no remarks; assumed LIGHT
+12,TAKE,unknown,,2139 Lyon Ave,38108,22000,817,2,LIGHT,98040,24510,29618,7618,,assignment,no condition language; assumed LIGHT
+13,THIN,unknown,,707 Craft Rd,38116,40000,1100,3,LIGHT,135575,33000,47402,7402,,assignment,no remarks; assumed LIGHT
+14,THIN,unknown,,3044 Green Rd,38109,29999,840,3,LIGHT,107520,25200,35564,5565,,assignment,no remarks; assumed LIGHT
+15,THIN,unknown,,2157 Wabash Ave,38114,28000,1108,3,LIGHT,115232,33240,32922,4922,,assignment,"remarks say ""as is"""
+16,THIN,unknown,,2236 Stovall Ave,38108,27000,1000,2,LIGHT,108750,30000,31625,4625,,assignment,no remarks; assumed LIGHT
+17,THIN,unknown,,766 Hastings St,38107,45000,1026,3,LIGHT,133893,30780,48445,3445,,assignment,no condition language; assumed LIGHT
+18,THIN,unknown,,2076 Farrington St,38109,18000,600,2,LIGHT,76800,18000,21260,3260,,assignment,no condition language; assumed LIGHT
+19,THIN,unknown,,1563 Maplewood St,38108,25000,768,2,LIGHT,92160,23040,26972,1972,,assignment,no remarks; assumed LIGHT
+20,THIN,unknown,,2316 Eldridge Ave,38108,29900,1000,3,LIGHT,108750,30000,31625,1725,,assignment,no remarks; assumed LIGHT
+21,THIN,unknown,,125 Lucy Ave,38106,9900,1000,3,DISTRESSED,101500,45000,11550,1650,,assignment,"remarks say ""full rehab"""
+22,THIN,unknown,,2226 Eldridge Ave,38108,30000,1000,3,LIGHT,108750,30000,31625,1625,,assignment,no remarks; assumed LIGHT
+23,THIN,unknown,,2181 Brown Ave,38108,30000,1000,2,LIGHT,108750,30000,31625,1625,,assignment,no remarks; assumed LIGHT
+24,THIN,unknown,,4955 Amboy Rd,38117,90000,1200,3,LIGHT,202800,36000,91460,1460,,assignment,no remarks; assumed LIGHT
+25,THIN,unknown,,341 E Mclemore Ave,38106,24900,1184,3,LIGHT,107744,35520,25401,501,,assignment,no condition language; assumed LIGHT
+26,THIN,unknown,,80 E Bodley Ave,38109,39900,1067,3,LIGHT,123772,32010,40130,230,,assignment,no condition language; assumed LIGHT
+27,THIN,unknown,,2331 Staten Ave,38108,29500,1148,4,LIGHT,111930,34440,29411,-89,,assignment,no condition language; assumed LIGHT
+28,THIN,unknown,,1410 Hemlock St,38106,27000,1000,3,LIGHT,101500,30000,26550,-450,,assignment,no remarks; assumed LIGHT
+29,THIN,unknown,,119 Dove Ave,38106,30949,1092,3,LIGHT,110838,32760,30327,-622,,assignment,no remarks; assumed LIGHT
+30,THIN,unknown,,3108 Beaumont Ave,38114,39900,900,3,LIGHT,115200,27000,39140,-760,,assignment,no remarks; assumed LIGHT
+31,THIN,unknown,,2481 Peres Ave,38108,35000,1044,4,LIGHT,113535,31320,33654,-1346,,assignment,no remarks; assumed LIGHT
+32,THIN,unknown,,123 W Frank Ave,38109,28900,700,2,LIGHT,89600,21000,27220,-1680,,assignment,no remarks; assumed LIGHT
+33,THIN,unknown,,817 S Parkway Ave E,38106,28900,1000,3,LIGHT,101500,30000,26550,-2350,,assignment,no remarks; assumed LIGHT
+34,THIN,unknown,,258 Cambridge Ave,38106,28900,1000,3,LIGHT,101500,30000,26550,-2350,,assignment,no remarks; assumed LIGHT
+35,THIN,unknown,,1011 Harrison St,38108,37439,1075,2,LIGHT,116906,32250,35084,-2355,,assignment,no remarks; assumed LIGHT
+36,THIN,unknown,,808 Columbia St,38112,59000,808,2,LIGHT,135744,24240,56281,-2719,,assignment,no remarks; assumed LIGHT
+37,THIN,unknown,,432 W Peebles Rd,38109,42000,1041,3,LIGHT,120756,31230,38799,-3201,,assignment,no remarks; assumed LIGHT
+38,THIN,unknown,,1339 Stonewall St,38108,40000,800,3,FAIR,96000,16000,36700,-3300,,assignment,"remarks say ""renovated"""
+39,THIN,unknown,,2281 Alameda Cv,38108,35000,1000,3,LIGHT,108750,30000,31625,-3375,,assignment,no remarks; assumed LIGHT
+40,NEGOTIATE,unknown,,1021 Chelsea Ave,38107,37500,2000,4,LIGHT,153000,60000,32600,-4900,400,double_close,no condition language; assumed LIGHT
+41,NEGOTIATE,unknown,,4721 Queens Lace Ct 56,38118,46000,1079,2,LIGHT,125164,32370,40745,-5255,755,double_close,no remarks; assumed LIGHT
+42,NEGOTIATE,unknown,,941 Jehl Ave,38107,35000,1330,3,LIGHT,119700,39900,29390,-5610,1110,double_close,no remarks; assumed LIGHT
+43,NEGOTIATE,unknown,,2352 Shasta Ave,38108,39500,1259,3,LIGHT,122752,37770,33656,-5844,1344,double_close,no remarks; assumed LIGHT
+44,NEGOTIATE,unknown,,1501 Hamilton St,38114,45000,900,2,LIGHT,115200,27000,39140,-5860,1360,double_close,no remarks; assumed LIGHT
+45,NEGOTIATE,unknown,,1594 Maplewood St,38108,35000,806,2,LIGHT,96720,24180,29024,-5976,1476,double_close,no condition language; assumed LIGHT
+46,NEGOTIATE,unknown,,753 Lipford St,38112,77500,1100,3,LIGHT,167475,33000,69732,-7768,3268,double_close,no remarks; assumed LIGHT
+47,NEGOTIATE,unknown,,3430 Hendricks Ave,38111,65000,825,2,FAIR,125400,16500,56780,-8220,3720,double_close,"remarks say ""rented"""
+48,NEGOTIATE,unknown,,3142 Harvester Ln E,38127,34900,1000,2,LIGHT,101500,30000,26550,-8350,3850,double_close,no condition language; assumed LIGHT
+49,NEGOTIATE,unknown,,2387 Norman Ave,38108,50000,1000,2,FAIR,108750,20000,41625,-8375,3875,double_close,"remarks say ""renovated"""
+50,NEGOTIATE,unknown,,400 Hazelwood Rd,38109,30000,1386,3,LIGHT,110880,41580,21536,-8464,3964,double_close,no condition language; assumed LIGHT
+51,NEGOTIATE,unknown,,268 E Alston Ave,38126,40000,1200,2,LIGHT,117000,36000,31400,-8600,4100,double_close,no condition language; assumed LIGHT
+52,NEGOTIATE,unknown,,1049 S Willett Ave,38114,30000,2000,6,LIGHT,136000,60000,20700,-9300,4800,double_close,no remarks; assumed LIGHT
+53,NEGOTIATE,unknown,,3243 Thirteen Colony Mall 2B,38115,62500,1452,3,TURNKEY,106867,7260,53047,-9453,4953,double_close,"remarks say ""new roof"""
+54,NEGOTIATE,unknown,,6692 Whispering Oak Pl 2,38120,99000,900,1,LIGHT,187200,27000,89540,-9460,4960,double_close,no remarks; assumed LIGHT
+55,NEGOTIATE,unknown,,3061 Southern Ave,38111,59900,840,3,LIGHT,127680,25200,49676,-10224,5724,double_close,no remarks; assumed LIGHT
+56,NEGOTIATE,unknown,,1408 Eloise Rd,38106,34500,1150,3,LIGHT,104650,34500,24255,-10245,5745,double_close,no remarks; assumed LIGHT
+57,NEGOTIATE,unknown,,3621 Royal Wood Dr,38128,55000,1043,3,LIGHT,128550,31290,44195,-10805,6305,double_close,no remarks; assumed LIGHT
+58,NEGOTIATE,unknown,,1377 Wabash Ave,38106,63000,1000,1,TURNKEY,101500,5000,51550,-11450,6950,double_close,"remarks say ""completely renovated"""
+59,NEGOTIATE,unknown,,2609 Dunn Ave,38114,60000,894,2,FAIR,114432,17880,47722,-12278,7778,double_close,"remarks say ""newer roof"""
+60,NEGOTIATE,unknown,,674 Edith Ave,38126,44000,1000,3,LIGHT,108750,30000,31625,-12375,7875,double_close,no condition language; assumed LIGHT
+61,NEGOTIATE,unknown,,761 Moon St,38111,79900,1233,2,FAIR,152276,24660,67433,-12467,7967,double_close,"remarks say ""cosmetic"""
+62,NEGOTIATE,unknown,,1764 Orr St,38108,45000,1000,3,LIGHT,108750,30000,31625,-13375,8875,double_close,no remarks; assumed LIGHT
+63,NEGOTIATE,unknown,,573 Stephens Place,38126,44900,1200,3,LIGHT,117000,36000,31400,-13500,9000,double_close,no condition language; assumed LIGHT
+64,NEGOTIATE,unknown,,3597 Baine Ave,38111,76000,875,2,FAIR,133000,17500,61100,-14900,10400,double_close,"remarks say ""rented"""
+65,NEGOTIATE,unknown,,3983 Grahamdale Cir 3983A,38122,70000,1140,2,LIGHT,148200,34200,55040,-14960,10460,double_close,no condition language; assumed LIGHT
+66,NEGOTIATE,unknown,,743 S Prescott St,38111,65000,1137,3,LIGHT,140420,34110,49684,-15316,10816,double_close,no condition language; assumed LIGHT
+67,NEGOTIATE,unknown,,2397 Shasta Ave,38108,54900,962,3,FAIR,104618,19240,39493,-15407,10907,double_close,"remarks say ""rented"""
+68,NEGOTIATE,unknown,,552 Stanley Dr,38122,75000,900,2,LIGHT,144000,27000,59300,-15700,11200,double_close,no remarks; assumed LIGHT
+69,NEGOTIATE,unknown,,4171 Cliffdale St,38127,54900,1223,3,FAIR,111293,24460,38945,-15955,11455,double_close,"remarks say ""updated kitchen"""
+70,NEGOTIATE,unknown,,1463 S Willett St,38106,54500,1200,2,FAIR,109200,24000,37940,-16560,12060,double_close,"remarks say ""tenant occupied"""
+71,NEGOTIATE,unknown,,2997 Walnut Grove Rd 3,38111,59900,745,2,LIGHT,113240,22350,42418,-17482,12982,double_close,no remarks; assumed LIGHT
+72,NEGOTIATE,unknown,,838 Ioka Ave,38126,70000,1400,3,TURNKEY,105000,7000,52000,-18000,13500,double_close,"remarks say ""new roof"""
+73,NEGOTIATE,unknown,,5250 Flowering Peach Dr 1,38115,85000,1200,3,TURNKEY,124800,6000,66860,-18140,13640,double_close,"remarks say ""move in ready"""
+74,NEGOTIATE,unknown,,958 Semmes St,38111,95000,900,2,TURNKEY,136800,4500,76760,-18240,13740,double_close,"remarks say ""turnkey"""
+75,NEGOTIATE,unknown,,2091 Wooden Heart Ct 26,38116,85000,1750,3,TURNKEY,126438,8750,65257,-19743,15243,double_close,"remarks say ""move in ready"""
+76,NEGOTIATE,unknown,,3482 Hadley Rd,38111,85000,1200,2,FAIR,148200,24000,65240,-19760,15260,double_close,"remarks say ""rented"""
+77,NEGOTIATE,unknown,,1297 Aubra Rd,38111,76000,1250,3,LIGHT,154375,37500,56062,-19938,15438,double_close,"remarks say ""as is"""
+78,NEGOTIATE,unknown,,3334 Given Ave,38122,79900,900,2,LIGHT,144000,27000,59300,-20600,16100,double_close,no remarks; assumed LIGHT
+79,NEGOTIATE,unknown,,3981 Grahamdale Cir 3981B,38122,80000,1200,3,LIGHT,156000,36000,58700,-21300,16800,double_close,no remarks; assumed LIGHT
+80,NEGOTIATE,unknown,,1657 S Perkins Rd,38117,109500,1000,2,LIGHT,188500,30000,87450,-22050,17550,double_close,"remarks say ""fixer"""
+81,NEGOTIATE,unknown,,948 Pearce St,38107,80000,1000,4,FAIR,130500,20000,56850,-23150,18650,double_close,"remarks say ""tenant occupied"""
+82,NEGOTIATE,unknown,,2607 Barron Ave,38114,76000,1100,3,FAIR,127600,22000,52820,-23180,18680,double_close,"remarks say ""tenant occupied"""
+83,NEGOTIATE,unknown,,2637 Arlington Ave,38114,85000,1000,2,TURNKEY,116000,5000,61700,-23300,18800,double_close,"remarks say ""new roof"""
+84,NEGOTIATE,unknown,,3706 Townes Ave,38122,82500,893,2,LIGHT,142880,26790,58726,-23774,19274,double_close,no remarks; assumed LIGHT
+85,NEGOTIATE,unknown,,679 Miles Dr,38111,90000,1054,2,FAIR,145188,21080,66052,-23948,19448,double_close,"remarks say ""cosmetic"""
+86,NEGOTIATE,unknown,,6774 Enchanted Oak Pl 4,38120,122000,1100,2,LIGHT,207350,33000,97645,-24355,19855,double_close,no remarks; assumed LIGHT
+87,NEGOTIATE,unknown,,3054 Coleman Ave,38112,90000,1200,3,LIGHT,163800,36000,64160,-25840,21340,double_close,no remarks; assumed LIGHT
+88,NEGOTIATE,unknown,,1785 Homedale Ave,38116,99900,1887,4,TURNKEY,136336,9435,71500,-28400,23900,double_close,"remarks say ""new roof"""
+89,NEGOTIATE,unknown,,1707 Glenview Ave,38106,130000,1300,3,LIGHT,219700,39000,100290,-29710,25210,double_close,no remarks; assumed LIGHT
+90,VERIFY,unknown,,77 Vance Ave 301,38103,55000,1250,3,DISTRESSED,300625,56250,139688,84688,,double_close,"remarks say ""structural"""
+91,WATCH,unknown,,1436 College St,38106,19200,1188,3,DISTRESSED,108108,53460,7716,-11484,6984,double_close,"remarks say ""uninhabitable"""
+92,WATCH,unknown,,3218 Thirteen Colony Mall 4B,38115,29000,1450,3,LIGHT,106720,43500,16704,-12296,7796,double_close,"remarks say ""as is"""
+93,WATCH,unknown,,1386 Lambert St,38108,36900,696,2,LIGHT,83520,20880,23084,-13816,9316,double_close,no condition language; assumed LIGHT
+94,WATCH,unknown,,1759 Marble Ave,38108,49500,1000,2,LIGHT,108750,30000,31625,-17875,13375,double_close,no remarks; assumed LIGHT
+95,WATCH,unknown,,1969 Dupont Ave,38127,45000,956,2,LIGHT,97034,28680,24744,-20256,15756,double_close,no condition language; assumed LIGHT
+96,WATCH,unknown,,2681 Donna Ave,38114,55000,804,2,LIGHT,102912,24120,33418,-21582,17082,double_close,no remarks; assumed LIGHT
+97,WATCH,unknown,,1373 South Ave,38106,44900,1116,4,LIGHT,101556,33480,23109,-21791,17291,double_close,no remarks; assumed LIGHT
+98,WATCH,unknown,,1355 Ethlyn Ave,38106,48400,1000,2,LIGHT,101500,30000,26550,-21850,17350,double_close,no remarks; assumed LIGHT
+99,WATCH,unknown,,3602 Ladue St,38127,49000,1008,3,LIGHT,102312,30240,26878,-22122,17622,double_close,"remarks say ""as is"""
+100,WATCH,unknown,,1444 Springdale St,38108,55000,1222,2,LIGHT,119145,36660,32242,-22758,18258,double_close,no remarks; assumed LIGHT
+101,WATCH,unknown,,2146 Hunter Ave,38108,54995,1000,2,LIGHT,108750,30000,31625,-23370,18870,double_close,no condition language; assumed LIGHT
+102,WATCH,unknown,,2242 Eldridge Ave,38108,55000,1000,3,LIGHT,108750,30000,31625,-23375,18875,double_close,no remarks; assumed LIGHT
+103,WATCH,unknown,,3083 Mt Olive Rd,38108,55000,1000,3,LIGHT,108750,30000,31625,-23375,18875,double_close,no remarks; assumed LIGHT
+104,WATCH,unknown,,5284 Flowering Peach Dr,38115,59900,973,2,LIGHT,112868,29190,35318,-24582,20082,double_close,no remarks; assumed LIGHT
+105,WATCH,unknown,,3760 Cambridge Station Dr,38115,60000,952,2,LIGHT,110432,28560,34242,-25758,21258,double_close,no condition language; assumed LIGHT
+106,WATCH,unknown,,1455 Doris Ave,38106,55000,1295,3,LIGHT,117845,38850,29142,-25858,21358,double_close,no condition language; assumed LIGHT
+107,WATCH,unknown,,2869 Heber Ave,38114,65000,900,2,LIGHT,115200,27000,39140,-25860,21360,double_close,no condition language; assumed LIGHT
+108,WATCH,unknown,,2014 N Dianne Cir,38114,65000,900,2,LIGHT,115200,27000,39140,-25860,21360,double_close,no condition language; assumed LIGHT
+109,WATCH,unknown,,2323 Shasta Ave,38108,55000,946,3,LIGHT,102878,28380,29135,-25865,21365,double_close,no condition language; assumed LIGHT
+110,WATCH,unknown,,3780 E Mallory Ave,38111,79900,783,2,FAIR,119016,15660,53151,-26749,22249,double_close,"remarks say ""tenant occupied"""
+111,WATCH,unknown,,1752 Eldridge Ave,38108,60000,1032,2,LIGHT,112230,30960,33101,-26899,22399,double_close,no remarks; assumed LIGHT
+112,WATCH,unknown,,386 Mcfarland Dr,38109,69000,1100,3,LIGHT,127600,33000,41820,-27180,22680,double_close,no remarks; assumed LIGHT
+113,WATCH,unknown,,5443 Whitworth St,38116,69900,1198,3,LIGHT,132379,35940,42225,-27675,23175,double_close,no remarks; assumed LIGHT
+114,WATCH,unknown,,3406 Buchanan Ave,38122,85000,1000,3,LIGHT,145000,30000,57000,-28000,23500,double_close,no remarks; assumed LIGHT
+115,WATCH,unknown,,3173 Chisca Ave,38111,80000,1000,2,LIGHT,137750,30000,51925,-28075,23575,double_close,no remarks; assumed LIGHT
+116,WATCH,unknown,,3626 Outland Rd 86,38118,70000,1100,3,LIGHT,127600,33000,41820,-28180,23680,double_close,no remarks; assumed LIGHT
+117,WATCH,unknown,,1593 Pope Cv,38108,60000,1000,4,LIGHT,108750,30000,31625,-28375,23875,double_close,no remarks; assumed LIGHT
+118,WATCH,unknown,,2451 Douglass Ave,38114,70000,900,2,LIGHT,115200,27000,39140,-30860,26360,double_close,no condition language; assumed LIGHT
+119,WATCH,unknown,,2481 Browning Ave,38114,70000,900,2,LIGHT,115200,27000,39140,-30860,26360,double_close,no condition language; assumed LIGHT
+120,WATCH,unknown,,5350 Lochinvar Rd,38116,71900,984,3,LIGHT,121278,29520,40875,-31025,26525,double_close,no condition language; assumed LIGHT
+121,WATCH,unknown,,362 Hewlett Rd,38109,98000,1066,3,TURNKEY,123656,5330,66729,-31271,26771,double_close,"remarks say ""fully renovated"""
+122,WATCH,unknown,,2626 Larose Ave,38114,80000,900,2,FAIR,115200,18000,48140,-31860,27360,double_close,"remarks say ""good condition"""
+123,WATCH,unknown,,232 S Highland St Unit 606,38111,80000,719,1,FAIR,109288,14380,47622,-32378,27878,double_close,"remarks say ""updated kitchen"""
+124,WATCH,unknown,,3842 Tessland Rd,38128,79900,1100,3,LIGHT,135575,33000,47402,-32498,27998,double_close,no remarks; assumed LIGHT
+125,WATCH,unknown,,1065 S Highland St,38111,86000,1020,2,LIGHT,140505,30600,53254,-32746,28246,double_close,"remarks say ""as is"""
+126,WATCH,unknown,,5718 Quince Rd 4,38119,105000,1000,2,LIGHT,166750,30000,72225,-32775,28275,double_close,no remarks; assumed LIGHT
+127,WATCH,unknown,,5726 Quince Rd 4,38119,105000,1000,2,LIGHT,166750,30000,72225,-32775,28275,double_close,no remarks; assumed LIGHT
+128,WATCH,unknown,,3475 Hester Ave,38111,84900,870,2,LIGHT,132240,26100,51968,-32932,28432,double_close,no remarks; assumed LIGHT
+129,WATCH,unknown,,5247 Loch Lomond Rd,38116,74900,1000,3,LIGHT,123250,30000,41775,-33125,28625,double_close,no remarks; assumed LIGHT
+130,WATCH,unknown,,4130 Hobson Rd,38128,74900,1000,3,LIGHT,123250,30000,41775,-33125,28625,double_close,no remarks; assumed LIGHT
+131,WATCH,unknown,,1972 Whitney Ave,38127,85000,1000,3,TURNKEY,101500,5000,51550,-33450,28950,double_close,"remarks say ""fully renovated"""
+132,WATCH,unknown,,3727 Deerwood Cove,38111,84900,758,2,FAIR,115216,15160,50991,-33909,29409,double_close,"remarks say ""cosmetic"""
+133,WATCH,unknown,,1228 Bristol Dr,38119,106900,1000,2,LIGHT,166750,30000,72225,-34675,30175,double_close,no remarks; assumed LIGHT
+134,WATCH,unknown,,930 Faxon Ave,38105,90000,1754,3,LIGHT,174435,52620,54984,-35016,30516,double_close,no remarks; assumed LIGHT
+135,WATCH,unknown,,3417 Rockwood Ave,38122,100000,1300,4,LIGHT,169000,39000,64800,-35200,30700,double_close,no remarks; assumed LIGHT
+136,WATCH,unknown,,805 Marianna St,38114,96900,900,2,TURNKEY,115200,4500,61640,-35260,30760,double_close,"remarks say ""move in ready"""
+137,WATCH,unknown,,1095 S Orleans St,38126,80000,1050,3,FAIR,114188,21000,44432,-35568,31068,double_close,"remarks say ""renovated"""
+138,WATCH,unknown,,1191 N Graham St,38122,95000,900,2,LIGHT,144000,27000,59300,-35700,31200,double_close,no remarks; assumed LIGHT
+139,WATCH,unknown,,3497 Steele St,38127,87900,1000,3,TURNKEY,101500,5000,51550,-36350,31850,double_close,"remarks say ""new roof"""
+140,WATCH,unknown,,1126 N Holmes St,38122,89999,816,2,LIGHT,130560,24480,52412,-37587,33087,double_close,no condition language; assumed LIGHT
+141,WATCH,unknown,,2976 Kin Cv,38119,110000,1000,2,LIGHT,166750,30000,72225,-37775,33275,double_close,no remarks; assumed LIGHT
+142,WATCH,unknown,,411 Hodges St,38111,89900,1000,2,LIGHT,137750,30000,51925,-37975,33475,double_close,no remarks; assumed LIGHT
+143,WATCH,unknown,,862 S Lauderdale St,38126,99500,1200,3,TURNKEY,117000,6000,61400,-38100,33600,double_close,"remarks say ""fully renovated"""
+144,WATCH,unknown,,1091 S Greer St,38111,84900,800,2,LIGHT,121600,24000,46620,-38280,33780,double_close,no remarks; assumed LIGHT
+145,WATCH,unknown,,3644 Faxon Ave,38122,100000,1200,3,LIGHT,156000,36000,58700,-41300,36800,double_close,no remarks; assumed LIGHT
+146,WATCH,unknown,,1149 Merchant St,38108,99900,1000,3,TURNKEY,108750,5000,56625,-43275,38775,double_close,"remarks say ""completely renovated"""
+147,WATCH,unknown,,4394 Forest Valley Dr,38141,109900,1206,2,LIGHT,164619,36180,64553,-45347,40847,double_close,no remarks; assumed LIGHT
+148,WATCH,unknown,,3818 Faxon Ave,38122,105000,1200,3,LIGHT,156000,36000,58700,-46300,41800,double_close,no remarks; assumed LIGHT
+149,WATCH,unknown,,4474 Kimball Ave,38117,149900,1300,3,LIGHT,219700,39000,100290,-49610,45110,double_close,no remarks; assumed LIGHT
+150,WATCH,unknown,,3189 Yale Ave,38112,120000,1072,3,LIGHT,163212,32160,67588,-52412,47912,double_close,no remarks; assumed LIGHT
+151,WATCH,unknown,,4794 Amboy Rd,38117,146000,1200,2,LIGHT,202800,36000,91460,-54540,50040,double_close,no remarks; assumed LIGHT
+152,WATCH,unknown,,6981 Crestridge Rd,38119,145000,1300,2,LIGHT,194350,39000,82545,-62455,57955,double_close,no remarks; assumed LIGHT
+153,PASS,unknown,,2356 Dexter Ave,38108,30000,1895,3,LIGHT,120806,56850,13214,-16786,12286,double_close,no remarks; assumed LIGHT
+154,PASS,unknown,,2396 Golden Ave,38108,35000,1525,3,LIGHT,105225,45750,13408,-21592,17092,double_close,no remarks; assumed LIGHT
+155,PASS,unknown,,5022 Harrington Ave,38118,39900,1465,3,LIGHT,107824,43950,17027,-22873,18373,double_close,"remarks say ""handyman"""
+156,PASS,unknown,,749 E Trigg Ave,38106,35000,1400,3,LIGHT,98000,42000,12100,-22900,18400,double_close,"remarks say ""as is"""
+157,PASS,unknown,,3506 Kensett Dr,38127,52000,1000,3,LIGHT,101500,30000,26550,-25450,20950,double_close,no remarks; assumed LIGHT
+158,PASS,unknown,,3564 Wild Briar Ct 4,38118,47000,1323,3,LIGHT,105840,39690,19898,-27102,22602,double_close,no remarks; assumed LIGHT
+159,PASS,unknown,,880 Juliet Ave,38127,40000,1352,3,LIGHT,94640,40560,11188,-28812,24312,double_close,"remarks say ""as-is"""
+160,PASS,unknown,,318 Simpson Ave,38106,55000,1200,2,LIGHT,109200,36000,25940,-29060,24560,double_close,no condition language; assumed LIGHT
+161,PASS,unknown,,448 Rosewood Ave,38106,59500,900,2,LIGHT,100800,27000,29060,-30440,25940,double_close,no condition language; assumed LIGHT
+162,PASS,unknown,,1401 Michigan St,38106,60000,1300,3,LIGHT,118300,39000,29310,-30690,26190,double_close,no remarks; assumed LIGHT
+163,PASS,unknown,,4146 Overton Crossing Rd,38127,59900,1282,3,LIGHT,116662,38460,28703,-31197,26697,double_close,no condition language; assumed LIGHT
+164,PASS,unknown,,4779 Myrlen Way,38118,53500,1400,3,LIGHT,112000,42000,21900,-31600,27100,double_close,no remarks; assumed LIGHT
+165,PASS,unknown,,2984 Benjestown Rd,38127,60000,1272,4,LIGHT,115752,38160,28366,-31634,27134,double_close,"remarks say ""as is"""
+166,PASS,unknown,,613 Wicks Ave,38126,50000,600,2,LIGHT,72000,18000,17900,-32100,27600,double_close,no remarks; assumed LIGHT
+167,PASS,unknown,,1456 N Hollywood St,38108,60000,912,2,LIGHT,99180,27360,27566,-32434,27934,double_close,no remarks; assumed LIGHT
+168,PASS,unknown,,794 Margie Dr,38127,59900,1004,3,LIGHT,101906,30120,26714,-33186,28686,double_close,no remarks; assumed LIGHT
+169,PASS,unknown,,2347 Norman Ave,38108,65000,1000,3,LIGHT,108750,30000,31625,-33375,28875,double_close,"remarks say ""as is"""
+170,PASS,unknown,,1645 Ash St,38108,65000,1200,4,LIGHT,117000,36000,31400,-33600,29100,double_close,no remarks; assumed LIGHT
+171,PASS,unknown,,1345 Austin St,38108,65500,1000,3,LIGHT,108750,30000,31625,-33875,29375,double_close,no remarks; assumed LIGHT
+172,PASS,unknown,,1616 Harmen St,38108,65000,840,2,LIGHT,100800,25200,30860,-34140,29640,double_close,no remarks; assumed LIGHT
+173,PASS,unknown,,5423 Lexie St,38116,74900,964,3,LIGHT,118813,28920,39749,-35151,30651,double_close,no remarks; assumed LIGHT
+174,PASS,unknown,,3814 Windcrest Rd,38116,74900,1145,3,LIGHT,126522,34350,39715,-35185,30685,double_close,no remarks; assumed LIGHT
+175,PASS,unknown,,1299 Raymond St,38114,72000,1000,2,LIGHT,116000,30000,36700,-35300,30800,double_close,no condition language; assumed LIGHT
+176,PASS,unknown,,2418 Arlington Ave,38114,75000,900,3,LIGHT,115200,27000,39140,-35860,31360,double_close,no remarks; assumed LIGHT
+177,PASS,unknown,,2204 Clayton Ave,38108,50000,1553,3,LIGHT,107157,46590,13920,-36080,31580,double_close,no remarks; assumed LIGHT
+178,PASS,unknown,,3967 Grahamdale Cir 3967B,38122,75900,1344,3,LIGHT,134400,40320,39260,-36640,32140,double_close,no condition language; assumed LIGHT
+179,PASS,unknown,,4051 Chelsea Ave,38108,59900,696,2,LIGHT,83520,20880,23084,-36816,32316,double_close,no remarks; assumed LIGHT
+180,PASS,unknown,,3762 Berry Ln,38128,79900,1013,3,LIGHT,124852,30390,42506,-37394,32894,double_close,no remarks; assumed LIGHT
+181,PASS,unknown,,1373 Semmes St Unit 2,38114,75000,744,2,FAIR,95232,14880,37282,-37718,33218,double_close,"remarks say ""great condition"""
+182,PASS,unknown,,4797 Myrlen Dr,38118,59900,1685,3,LIGHT,124016,50550,21761,-38139,33639,double_close,no remarks; assumed LIGHT
+183,PASS,unknown,,1496 Dunmoor St,38114,75000,1000,2,LIGHT,116000,30000,36700,-38300,33800,double_close,no condition language; assumed LIGHT
+184,PASS,unknown,,1025 Richert St,38108,70000,1000,3,LIGHT,108750,30000,31625,-38375,33875,double_close,no remarks; assumed LIGHT
+185,PASS,unknown,,1666 Paullus Ave,38127,65000,1000,3,LIGHT,101500,30000,26550,-38450,33950,double_close,"remarks say ""as-is"""
+186,PASS,unknown,,5573 Pleasant View Rd 35,38134,79900,1485,3,LIGHT,143451,44550,41366,-38534,34034,double_close,no condition language; assumed LIGHT
+187,PASS,unknown,,3639 Kerwin Dr,38128,79900,1178,3,LIGHT,130169,35340,41278,-38622,34122,double_close,"remarks say ""as-is"""
+188,PASS,unknown,,1562 Preston St,38107,65000,1448,4,LIGHT,119894,43440,25986,-39014,34514,double_close,no remarks; assumed LIGHT
+189,PASS,unknown,,2815 Alvin Ave,38114,74000,962,3,LIGHT,111592,28860,34754,-39246,34746,double_close,no remarks; assumed LIGHT
+190,PASS,unknown,,1576 David St,38114,78900,900,2,LIGHT,115200,27000,39140,-39760,35260,double_close,no remarks; assumed LIGHT
+191,PASS,unknown,,2067 Corry Rd,38106,69000,900,2,LIGHT,100800,27000,29060,-39940,35440,double_close,no remarks; assumed LIGHT
+192,PASS,unknown,,5039 Childs Dr,38116,82500,1200,3,LIGHT,132600,36000,42320,-40180,35680,double_close,no condition language; assumed LIGHT
+193,PASS,unknown,,4254 Sidney Rd,38116,79900,1144,3,LIGHT,126412,34320,39668,-40232,35732,double_close,no remarks; assumed LIGHT
+194,PASS,unknown,,1493 Alcy Rd,38106,48500,1200,3,DISTRESSED,109200,54000,7940,-40560,36060,double_close,"remarks say ""boarded"""
+195,PASS,unknown,,2469 Dexter Ave,38108,70000,1147,3,LIGHT,111832,34410,29372,-40628,36128,double_close,no remarks; assumed LIGHT
+196,PASS,unknown,,2235 Charjean St,38114,79900,900,3,LIGHT,115200,27000,39140,-40760,36260,double_close,no remarks; assumed LIGHT
+197,PASS,unknown,,1190 Cannon St,38106,68000,1000,3,LIGHT,101500,30000,26550,-41450,36950,double_close,"remarks say ""as is"""
+198,PASS,unknown,,2455 Twain Ave,38114,80700,900,2,LIGHT,115200,27000,39140,-41560,37060,double_close,no remarks; assumed LIGHT
+199,PASS,unknown,,163 W Mckellar Ave,38109,70000,720,2,LIGHT,92160,21600,28412,-41588,37088,double_close,no remarks; assumed LIGHT
+200,PASS,unknown,,1141 Margaret Rd,38109,75000,800,3,LIGHT,102400,24000,33180,-41820,37320,double_close,no condition language; assumed LIGHT
+201,PASS,unknown,,2764 Burns Ave,38114,90000,900,2,FAIR,115200,18000,48140,-41860,37360,double_close,"remarks say ""tenant occupied"""
+202,PASS,unknown,,2768 Burns Ave,38114,90000,900,2,FAIR,115200,18000,48140,-41860,37360,double_close,"remarks say ""tenant occupied"""
+203,PASS,unknown,,498 Tuton Cove,38109,79900,1022,3,LIGHT,118552,30660,37826,-42074,37574,double_close,no remarks; assumed LIGHT
+204,PASS,unknown,,4072 Leroy Ave,38108,68500,752,2,LIGHT,90240,22560,26108,-42392,37892,double_close,no remarks; assumed LIGHT
+205,PASS,unknown,,890 Craft Rd,38116,89900,1100,3,LIGHT,135575,33000,47402,-42498,37998,double_close,no remarks; assumed LIGHT
+206,PASS,unknown,,4167 Windermere Rd,38128,79900,920,2,LIGHT,113390,27600,37273,-42627,38127,double_close,no remarks; assumed LIGHT
+207,PASS,unknown,,3433 Beech Grove Rd,38118,79900,1000,3,LIGHT,116000,30000,36700,-43200,38700,double_close,no remarks; assumed LIGHT
+208,PASS,unknown,,3755 Cambridge Station Dr,38115,62833,1312,3,LIGHT,104960,39360,19612,-43221,38721,double_close,no condition language; assumed LIGHT
+209,PASS,unknown,,2481 Kimball Ave,38114,90000,1000,2,FAIR,116000,20000,46700,-43300,38800,double_close,"remarks say ""tenant occupied"""
+210,PASS,unknown,,1515 Semmes St,38114,82500,900,2,LIGHT,115200,27000,39140,-43360,38860,double_close,no remarks; assumed LIGHT
+211,PASS,unknown,,743 E Pontotoc Ave,38126,75000,1000,3,LIGHT,108750,30000,31625,-43375,38875,double_close,no remarks; assumed LIGHT
+212,PASS,unknown,,3246 Chisca Ave,38111,94900,1162,3,LIGHT,143507,34860,51095,-43805,39305,double_close,no remarks; assumed LIGHT
+213,PASS,unknown,,1362 Springdale St,38108,87500,1200,3,FAIR,117000,24000,43400,-44100,39600,double_close,"remarks say ""rented"""
+214,PASS,unknown,,2657 Enterprise Ave,38114,78000,812,2,LIGHT,103936,24360,33895,-44105,39605,double_close,no remarks; assumed LIGHT
+215,PASS,unknown,,1106 Mississippi Blvd,38126,59999,1600,5,LIGHT,110400,48000,14780,-45219,40719,double_close,no condition language; assumed LIGHT
+216,PASS,unknown,,2717 Burns Ave,38114,82500,1000,3,LIGHT,116000,30000,36700,-45800,41300,double_close,no condition language; assumed LIGHT
+217,PASS,unknown,,817 Polk Ave,38126,74500,800,3,LIGHT,96000,24000,28700,-45800,41300,double_close,no condition language; assumed LIGHT
+218,PASS,unknown,,2667 Frisco Ave,38114,85000,900,2,LIGHT,115200,27000,39140,-45860,41360,double_close,no condition language; assumed LIGHT
+219,PASS,unknown,,1771 Wildrose St,38114,85000,900,2,LIGHT,115200,27000,39140,-45860,41360,double_close,no condition language; assumed LIGHT
+220,PASS,unknown,,5071 Neely Rd,38109,85000,1250,3,LIGHT,130000,37500,39000,-46000,41500,double_close,no remarks; assumed LIGHT
+221,PASS,unknown,,4215 Boyce Ave,38111,99901,895,3,LIGHT,136040,26850,53878,-46023,41523,double_close,no remarks; assumed LIGHT
+222,PASS,unknown,,1456 Britton St,38108,74900,800,2,LIGHT,96000,24000,28700,-46200,41700,double_close,no remarks; assumed LIGHT
+223,PASS,unknown,,1715 Russwood Rd,38108,79000,1226,3,LIGHT,119535,36780,32394,-46606,42106,double_close,no remarks; assumed LIGHT
+224,PASS,unknown,,759 Ellsworth St,38111,99000,1000,3,LIGHT,137750,30000,51925,-47075,42575,double_close,no remarks; assumed LIGHT
+225,PASS,unknown,,2119 Dublin Ave,38114,85000,1223,3,LIGHT,127192,36690,37844,-47156,42656,double_close,no condition language; assumed LIGHT
+226,PASS,unknown,,1579 Harrison St,38108,78900,1000,2,LIGHT,108750,30000,31625,-47275,42775,double_close,no remarks; assumed LIGHT
+227,PASS,unknown,,3471 Heckle Ave,38111,95000,720,2,FAIR,109440,14400,47708,-47292,42792,double_close,"remarks say ""rented"""
+228,PASS,unknown,,1489 Boxwood St,38108,65000,1400,3,LIGHT,105000,42000,17000,-48000,43500,double_close,no remarks; assumed LIGHT
+229,PASS,unknown,,3472 Hadley Rd,38111,97000,955,3,LIGHT,131551,28650,48936,-48064,43564,double_close,no remarks; assumed LIGHT
+230,PASS,unknown,,2046 Portland Ave,38127,74900,850,2,LIGHT,95200,25500,26640,-48260,43760,double_close,no remarks; assumed LIGHT
+231,PASS,unknown,,856 White Clover Ln,38109,85000,1000,3,LIGHT,116000,30000,36700,-48300,43800,double_close,no remarks; assumed LIGHT
+232,PASS,unknown,,956 Dillworth St,38122,89900,1400,2,LIGHT,140000,42000,41500,-48400,43900,double_close,no condition language; assumed LIGHT
+233,PASS,unknown,,572 Burlington Cir,38127,75000,1000,3,LIGHT,101500,30000,26550,-48450,43950,double_close,no remarks; assumed LIGHT
+234,PASS,unknown,,3240 Mario St,38127,75000,1000,3,LIGHT,101500,30000,26550,-48450,43950,double_close,no remarks; assumed LIGHT
+235,PASS,unknown,,3672 Maid Marian Ln,38111,99900,1400,2,FAIR,133000,28000,50600,-49300,44800,double_close,"remarks say ""tenant occupied"""
+236,PASS,unknown,,2255 Alameda Cove,38108,81000,1000,2,LIGHT,108750,30000,31625,-49375,44875,double_close,no remarks; assumed LIGHT
+237,PASS,unknown,,5597 Loch Lomond Rd,38116,89900,975,3,LIGHT,120169,29250,40368,-49532,45032,double_close,no condition language; assumed LIGHT
+238,PASS,unknown,,3388 Lord Dunmore Cove,38134,109950,1400,3,FAIR,147000,28000,60400,-49550,45050,double_close,"remarks say ""well maintained"""
+239,PASS,unknown,,5523 Quail Thicket Dr,38134,94500,1366,3,LIGHT,143430,40980,44921,-49579,45079,double_close,no condition language; assumed LIGHT
+240,PASS,unknown,,1932 Clovia Ln,38114,88999,900,2,LIGHT,115200,27000,39140,-49859,45359,double_close,"remarks say ""dated"""
+241,PASS,unknown,,1349 Longcrest Rd,38109,83500,800,2,LIGHT,102400,24000,33180,-50320,45820,double_close,no condition language; assumed LIGHT
+242,PASS,unknown,,1860 Fairmeade Ave,38114,87500,1000,3,LIGHT,116000,30000,36700,-50800,46300,double_close,no remarks; assumed LIGHT
+243,PASS,unknown,,1316 Hyde Park Blvd,38108,82500,1000,3,LIGHT,108750,30000,31625,-50875,46375,double_close,no remarks; assumed LIGHT
+244,PASS,unknown,,3157 Tulip Poplar Dr,38115,70000,1551,3,LIGHT,114154,46530,18878,-51122,46622,double_close,no remarks; assumed LIGHT
+245,PASS,unknown,,2575 Rozelle St,38114,65000,2062,4,LIGHT,128669,61860,13708,-51292,46792,double_close,no remarks; assumed LIGHT
+246,PASS,unknown,,2316 Norman Ave,38108,83000,1000,2,LIGHT,108750,30000,31625,-51375,46875,double_close,no remarks; assumed LIGHT
+247,PASS,unknown,,686 Delta Rd,38109,95000,948,3,FAIR,109968,18960,43518,-51482,46982,double_close,"remarks say ""tenant occupied"""
+248,PASS,unknown,,5616 Maple Tree Dr,38115,84900,1117,3,LIGHT,116168,33510,33308,-51592,47092,double_close,no remarks; assumed LIGHT
+249,PASS,unknown,,1860 Hearst Ave,38114,99900,900,2,FAIR,115200,18000,48140,-51760,47260,double_close,"remarks say ""renovated"""
+250,PASS,unknown,,1633 Orr St,38108,82000,825,2,LIGHT,99000,24750,30050,-51950,47450,double_close,no remarks; assumed LIGHT
+251,PASS,unknown,,5433 Loch Lomond Rd,38116,90000,1109,3,LIGHT,122544,33270,38011,-51989,47489,double_close,no condition language; assumed LIGHT
+252,PASS,unknown,,2174-2176 Carnes Ave,38114,74000,2666,6,LIGHT,166358,79980,21971,-52029,47529,double_close,no remarks; assumed LIGHT
+253,PASS,unknown,,1165 Cannon St,38106,38000,1600,4,DISTRESSED,103040,72000,-14372,-52372,47872,double_close,"remarks say ""no utilities"""
+254,PASS,unknown,,3223 Guernsey Ave,38112,99900,1640,4,LIGHT,158424,49200,47197,-52703,48203,double_close,no remarks; assumed LIGHT
+255,PASS,unknown,,574 Mckinley St,38126,67500,1600,4,LIGHT,110400,48000,14780,-52720,48220,double_close,"remarks say ""as is"""
+256,PASS,unknown,,929 N N Mcneil St,38107,100000,1000,2,LIGHT,130500,30000,46850,-53150,48650,double_close,no remarks; assumed LIGHT
+257,PASS,unknown,,1659 Brookins St,38108,80000,763,2,LIGHT,91560,22890,26702,-53298,48798,double_close,no condition language; assumed LIGHT
+258,PASS,unknown,,4099 Leroy Ave,38108,85000,1000,4,LIGHT,108750,30000,31625,-53375,48875,double_close,no remarks; assumed LIGHT
+259,PASS,unknown,,3889 Danny Ave,38111,100000,800,3,LIGHT,121600,24000,46620,-53380,48880,double_close,"remarks say ""investor special"""
+260,PASS,unknown,,2170 Pueblo Ave,38127,80000,1000,3,LIGHT,101500,30000,26550,-53450,48950,double_close,no remarks; assumed LIGHT
+261,PASS,unknown,,3300 Airways Blvd,38131,65000,1000,2,LIGHT,79750,30000,11325,-53675,49175,double_close,no condition language; assumed LIGHT
+262,PASS,unknown,,3372 Spring Shadow Dr,38118,94900,1300,3,LIGHT,135200,39000,41140,-53760,49260,double_close,no remarks; assumed LIGHT
+263,PASS,unknown,,2895 Overton Crossing St,38127,80000,1200,3,LIGHT,109200,36000,25940,-54060,49560,double_close,no remarks; assumed LIGHT
+264,PASS,unknown,,1850 Quail Valley Cove,38134,100000,1381,3,LIGHT,145005,41430,45574,-54426,49926,double_close,no remarks; assumed LIGHT
+265,PASS,unknown,,3867 W Valley Cir,38109,87000,916,3,LIGHT,106256,27480,32399,-54601,50101,double_close,no remarks; assumed LIGHT
+266,PASS,unknown,,4711 Dalton Rd,38109,89000,816,3,LIGHT,104448,24480,34134,-54866,50366,double_close,no remarks; assumed LIGHT
+267,PASS,unknown,,1621 Maplewood St,38108,84000,800,2,LIGHT,96000,24000,28700,-55300,50800,double_close,no remarks; assumed LIGHT
+268,PASS,unknown,,578 Mckinley St,38126,67500,1800,3,LIGHT,114750,54000,11825,-55675,51175,double_close,"remarks say ""as is"""
+269,PASS,unknown,,3903 Drayon Cv,38128,98000,1200,3,LIGHT,132600,36000,42320,-55680,51180,double_close,no remarks; assumed LIGHT
+270,PASS,unknown,,3227 Southbridge St,38118,93000,1008,3,LIGHT,116928,30240,37110,-55890,51390,double_close,no remarks; assumed LIGHT
+271,PASS,unknown,,1561 W Dianne Cir,38114,99901,1102,3,FAIR,114608,22040,43686,-56215,51715,double_close,"remarks say ""rented"""
+272,PASS,unknown,,3125 Sheffield Cv,38118,95000,891,3,LIGHT,114048,26730,38604,-56396,51896,double_close,no remarks; assumed LIGHT
+273,PASS,unknown,,761 Marywood Ave,38106,99000,1300,3,FAIR,118300,26000,42310,-56690,52190,double_close,"remarks say ""tenant occupied"""
+274,PASS,unknown,,4544 Sugar Creek Dr,38118,93250,976,3,LIGHT,113216,29280,35471,-57779,53279,double_close,no remarks; assumed LIGHT
+275,PASS,unknown,,3626 Outland Rd Rd 86,38118,100000,1100,3,LIGHT,127600,33000,41820,-58180,53680,double_close,no remarks; assumed LIGHT
+276,PASS,unknown,,1584 Carpenter St,38108,90000,1000,2,LIGHT,108750,30000,31625,-58375,53875,double_close,no remarks; assumed LIGHT
+277,PASS,unknown,,1905 Parnassus St,38108,90000,1000,3,LIGHT,108750,30000,31625,-58375,53875,double_close,no remarks; assumed LIGHT
+278,PASS,unknown,,4887 Peace St,38109,100000,1094,3,LIGHT,126904,32820,41513,-58487,53987,double_close,no remarks; assumed LIGHT
+279,PASS,unknown,,4040 Knight Arnold Rd,38118,95000,1183,3,LIGHT,123032,35490,36132,-58868,54368,double_close,no remarks; assumed LIGHT
+280,PASS,unknown,,2097 Wooden Heart Ct 29,38116,85000,1640,2,LIGHT,128248,49200,26074,-58926,54426,double_close,no condition language; assumed LIGHT
+281,PASS,unknown,,4793 Boeingshire Dr,38116,84800,2446,5,LIGHT,162170,73380,25639,-59161,54661,double_close,no remarks; assumed LIGHT
+282,PASS,unknown,,831 Alice Ave,38106,88500,900,2,LIGHT,100800,27000,29060,-59440,54940,double_close,no remarks; assumed LIGHT
+283,PASS,unknown,,2452 Saratoga Ave,38114,120000,1107,2,TURNKEY,115128,5535,60555,-59445,54945,double_close,"remarks say ""turnkey"""
+284,PASS,unknown,,2967 Dalebrook St,38127,65000,1710,5,LIGHT,101745,51300,5422,-59578,55078,double_close,"remarks say ""handyman"""
+285,PASS,unknown,,3000 Capri Rd,38118,100000,1283,3,LIGHT,133432,38490,40412,-59588,55088,double_close,no remarks; assumed LIGHT
+286,PASS,unknown,,417 Charter Ave,38109,99900,1278,2,LIGHT,132912,38340,40198,-59702,55202,double_close,no remarks; assumed LIGHT
+287,PASS,unknown,,889 S Willett St,38114,75000,2164,4,LIGHT,135034,64920,15104,-59896,55396,double_close,no remarks; assumed LIGHT
+288,PASS,unknown,,2396 Vandale Ave,38108,96000,1096,3,LIGHT,119190,32880,36053,-59947,55447,double_close,no remarks; assumed LIGHT
+289,PASS,unknown,,850 Carol Ann Cv,38127,83900,1141,3,LIGHT,103831,34230,23952,-59948,55448,double_close,no remarks; assumed LIGHT
+290,PASS,unknown,,1510 N Merton St,38108,90000,1570,2,FAIR,108330,31400,29931,-60069,55569,double_close,"remarks say ""remodeled"""
+291,PASS,unknown,,2044 Corning Ave,38127,84900,800,3,LIGHT,89600,24000,24220,-60680,56180,double_close,no remarks; assumed LIGHT
+292,PASS,unknown,,2112 Stovall Ave,38108,89000,1105,3,LIGHT,107738,33150,27767,-61233,56733,double_close,no remarks; assumed LIGHT
+293,PASS,unknown,,1552 Maplewood St,38108,79750,1400,4,LIGHT,105000,42000,17000,-62750,58250,double_close,no remarks; assumed LIGHT
+294,PASS,unknown,,1459 Hamilton St,38114,110000,1161,3,FAIR,120744,23220,46801,-63199,58699,double_close,"remarks say ""newer hvac"""
+295,PASS,unknown,,4095 Kenosha Rd,38118,99900,1000,3,LIGHT,116000,30000,36700,-63200,58700,double_close,no remarks; assumed LIGHT
+296,PASS,unknown,,3679 Suzanne Dr,38127,90000,1004,3,LIGHT,101906,30120,26714,-63286,58786,double_close,no condition language; assumed LIGHT
+297,PASS,unknown,,2723 Barron Ave,38114,99990,1000,2,LIGHT,116000,30000,36700,-63290,58790,double_close,"remarks say ""as-is"""
+298,PASS,unknown,,3449 Hallbrook St,38127,90000,1000,3,LIGHT,101500,30000,26550,-63450,58950,double_close,no remarks; assumed LIGHT
+299,PASS,unknown,,2109 E Shelby Dr 11,38116,85000,1440,2,LIGHT,112608,43200,21126,-63874,59374,double_close,no condition language; assumed LIGHT
+300,PASS,unknown,,1984 N Dianne Cir,38114,100000,725,2,FAIR,92800,14500,35960,-64040,59540,double_close,"remarks say ""renovated"""
+301,PASS,unknown,,1764 Childers Cv,38127,95000,1100,3,LIGHT,111650,33000,30655,-64345,59845,double_close,no remarks; assumed LIGHT
+302,PASS,unknown,,3114 Mensi St,38127,95000,1100,3,LIGHT,111650,33000,30655,-64345,59845,double_close,no remarks; assumed LIGHT
+303,PASS,unknown,,2755 Dalewood Ave,38127,94900,1085,3,LIGHT,110128,32550,30040,-64860,60360,double_close,no remarks; assumed LIGHT
+304,PASS,unknown,,2100 Stovall Ave,38108,95000,1156,3,LIGHT,112710,34680,29717,-65283,60783,double_close,no remarks; assumed LIGHT
+305,PASS,unknown,,105 S Pkwy E,38106,95000,1300,3,LIGHT,118300,39000,29310,-65690,61190,double_close,no condition language; assumed LIGHT
+306,PASS,unknown,,5997 Lofty Oak Rd 59,38115,85000,1567,3,LIGHT,115331,47010,19222,-65778,61278,double_close,no condition language; assumed LIGHT
+307,PASS,unknown,,1311 Marlin Rd,38116,89000,1498,3,LIGHT,117144,44940,22561,-66439,61939,double_close,no remarks; assumed LIGHT
+308,PASS,unknown,,1654 Ely St,38106,95000,1250,3,LIGHT,113750,37500,27625,-67375,62875,double_close,no remarks; assumed LIGHT
+309,PASS,unknown,,878 Stafford Ave,38106,95000,1250,3,LIGHT,113750,37500,27625,-67375,62875,double_close,no condition language; assumed LIGHT
+310,PASS,unknown,,2877 Brewer Ave,38114,99900,918,3,LIGHT,106488,27540,32502,-67398,62898,double_close,no remarks; assumed LIGHT
+311,PASS,unknown,,3469 S Perkins Rd,38118,104900,1206,3,LIGHT,125424,36180,37117,-67783,63283,double_close,no remarks; assumed LIGHT
+312,PASS,unknown,,1592 Sunset St,38108,99500,1000,3,LIGHT,108750,30000,31625,-67875,63375,double_close,no remarks; assumed LIGHT
+313,PASS,unknown,,1220 Chamberlain Dr,38119,148900,1100,2,LIGHT,183425,33000,80897,-68003,63503,double_close,no remarks; assumed LIGHT
+314,PASS,unknown,,1212 Bristol Dr,38119,149000,1100,2,LIGHT,183425,33000,80897,-68103,63603,double_close,no remarks; assumed LIGHT
+315,PASS,unknown,,4789 Townhouse Way,38118,85000,1444,3,LIGHT,106278,43320,16575,-68425,63925,double_close,no remarks; assumed LIGHT
+316,PASS,unknown,,3759 Mccain Rd,38109,130000,899,3,TURNKEY,115072,4495,61555,-68445,63945,double_close,"remarks say ""move in ready"""
+317,PASS,unknown,,2196 Gayle Ave,38127,95000,1000,3,LIGHT,101500,30000,26550,-68450,63950,double_close,no remarks; assumed LIGHT
+318,PASS,unknown,,1269 Colonial Rd,38117,139900,1400,2,LIGHT,182000,42000,70900,-69000,64500,double_close,no remarks; assumed LIGHT
+319,PASS,unknown,,3382 Ardmore St,38127,95000,1200,3,LIGHT,109200,36000,25940,-69060,64560,double_close,no remarks; assumed LIGHT
+320,PASS,unknown,,3763 Clearbrook St,38118,105000,1178,3,LIGHT,122512,35340,35918,-69082,64582,double_close,no remarks; assumed LIGHT
+321,PASS,unknown,,5025 Lochinvar Rd,38116,94900,1339,3,LIGHT,113815,40170,25000,-69900,65400,double_close,no remarks; assumed LIGHT
+322,PASS,unknown,,3240 N Watkins St,38127,80000,1600,3,LIGHT,103040,48000,9628,-70372,65872,double_close,no condition language; assumed LIGHT
+323,PASS,unknown,,4816 Spottswood Dr,38117,137500,1338,3,LIGHT,173940,40140,67118,-70382,65882,double_close,no remarks; assumed LIGHT
+324,PASS,unknown,,4511 Sumners Wells Rd,38118,105900,1146,3,LIGHT,119184,34380,34549,-71351,66851,double_close,no remarks; assumed LIGHT
+325,PASS,unknown,,3527 Shemwell Ave,38118,105000,940,3,LIGHT,109040,28200,33628,-71372,66872,double_close,no remarks; assumed LIGHT
+326,PASS,unknown,,934 N Willett St,38107,101400,1200,3,DISTRESSED,140400,54000,29780,-71620,67120,double_close,"remarks say ""full rehab"""
+327,PASS,unknown,,566 Hewlett Rd,38116,115000,1025,4,LIGHT,126331,30750,43182,-71818,67318,double_close,no remarks; assumed LIGHT
+328,PASS,unknown,,4801 James Kent Ct,38118,89000,1470,3,LIGHT,108192,44100,17134,-71866,67366,double_close,no remarks; assumed LIGHT
+329,PASS,unknown,,2606 Deadrick Ave,38114,105000,919,2,LIGHT,106604,27570,32553,-72447,67947,double_close,no remarks; assumed LIGHT
+330,PASS,unknown,,3076 Jean Dr,38118,107000,950,3,LIGHT,110200,28500,34140,-72860,68360,double_close,no condition language; assumed LIGHT
+331,PASS,unknown,,3981 Hammett Dr,38109,134000,893,3,TURNKEY,114304,4465,61048,-72952,68452,double_close,"remarks say ""move in ready"""
+332,PASS,unknown,,3332 Clearbrook St,38118,109900,1200,3,LIGHT,124800,36000,36860,-73040,68540,double_close,no remarks; assumed LIGHT
+333,PASS,unknown,,3340 Kirby Trees Place 18,38115,95000,1400,3,LIGHT,112000,42000,21900,-73100,68600,double_close,no remarks; assumed LIGHT
+334,PASS,unknown,,3814 Caravel Dr,38115,95000,1400,3,LIGHT,112000,42000,21900,-73100,68600,double_close,no remarks; assumed LIGHT
+335,PASS,unknown,,3044 Egypt Central Rd,38128,100000,1639,3,LIGHT,128170,49170,26049,-73951,69451,double_close,no condition language; assumed LIGHT
+336,PASS,unknown,,2563 Capewood Dr,38127,100000,1200,3,LIGHT,109200,36000,25940,-74060,69560,double_close,no remarks; assumed LIGHT
+337,PASS,unknown,,3015 S Mendenhall Rd,38115,145000,1400,3,LIGHT,182000,42000,70900,-74100,69600,double_close,no remarks; assumed LIGHT
+338,PASS,unknown,,5096 Belfast Dr,38127,99900,1155,3,LIGHT,105105,34650,24424,-75476,70976,double_close,no remarks; assumed LIGHT
+339,PASS,unknown,,671 Marechalneil St,38114,97000,1350,4,LIGHT,108000,40500,20600,-76400,71900,double_close,no condition language; assumed LIGHT
+340,PASS,unknown,,4622 Sugar Creek Rd,38118,114900,1200,3,LIGHT,124800,36000,36860,-78040,73540,double_close,no remarks; assumed LIGHT
+341,PASS,unknown,,4643 Honeysuckle St,38109,115000,1200,3,LIGHT,124800,36000,36860,-78140,73640,double_close,no remarks; assumed LIGHT
+342,PASS,unknown,,2767 Cochese Cv,38118,113000,1138,3,LIGHT,118352,34140,34206,-78794,74294,double_close,no remarks; assumed LIGHT
+343,PASS,unknown,,727 Crescent Rd,38116,124900,1279,3,LIGHT,141330,38370,46061,-78839,74339,double_close,no remarks; assumed LIGHT
+344,PASS,unknown,,3139 S Edgeware Rd,38118,120000,1300,3,LIGHT,135200,39000,41140,-78860,74360,double_close,no remarks; assumed LIGHT
+345,PASS,unknown,,3920 Michael Rd,38116,119900,1159,3,LIGHT,128070,34770,40379,-79521,75021,double_close,no remarks; assumed LIGHT
+346,PASS,unknown,,3239 Nora Lee Ln,38118,114900,1157,3,LIGHT,120328,34710,35020,-79880,75380,double_close,no remarks; assumed LIGHT
+347,PASS,unknown,,3374 Coachouse Cove 67B,38134,125000,1552,3,LIGHT,149923,46560,43886,-81114,76614,double_close,no remarks; assumed LIGHT
+348,PASS,unknown,,3363 Coachouse Cove 71C,38134,124000,1754,3,LIGHT,156544,52620,42461,-81539,77039,double_close,no remarks; assumed LIGHT
+349,PASS,unknown,,1841 James Rd,38127,89900,1912,3,LIGHT,113764,57360,7775,-82125,77625,double_close,no remarks; assumed LIGHT
+350,PASS,unknown,,2022 Boyle Ave,38114,115000,918,2,LIGHT,106488,27540,32502,-82498,77998,double_close,no remarks; assumed LIGHT
+351,PASS,unknown,,5181 Cana Rd,38109,119900,1198,3,LIGHT,124592,35940,36774,-83126,78626,double_close,no remarks; assumed LIGHT
+352,PASS,unknown,,3746 Clarke Rd,38115,100000,1451,3,LIGHT,106794,43530,16726,-83274,78774,double_close,no condition language; assumed LIGHT
+353,PASS,unknown,,6173 Blue Willow Cv,38141,129900,1619,3,LIGHT,156395,48570,46406,-83494,78994,double_close,no remarks; assumed LIGHT
+354,PASS,unknown,,3127 Knightway Rd,38118,116900,920,3,LIGHT,106720,27600,32604,-84296,79796,double_close,no remarks; assumed LIGHT
+355,PASS,unknown,,5262 Cottonwood Rd,38118,125000,1072,3,LIGHT,124352,32160,40386,-84614,80114,double_close,no remarks; assumed LIGHT
+356,PASS,unknown,,776 Newell St,38111,95000,1465,3,DISTRESSED,128041,65925,9204,-85796,81296,double_close,"remarks say ""gutted"""
+357,PASS,unknown,,2988 Danville Rd,38118,128000,1098,3,LIGHT,127368,32940,41718,-86282,81782,double_close,no remarks; assumed LIGHT
+358,PASS,unknown,,4151 Arrowood Ave,38118,127000,1064,3,LIGHT,123424,31920,39977,-87023,82523,double_close,no remarks; assumed LIGHT
+359,PASS,unknown,,2872 Churchill St,38118,129000,1100,3,LIGHT,127600,33000,41820,-87180,82680,double_close,no remarks; assumed LIGHT
+360,PASS,unknown,,3421 Piney Woods Ave,38118,125000,1200,3,LIGHT,124800,36000,36860,-88140,83640,double_close,no remarks; assumed LIGHT
+361,PASS,unknown,,4488 Hollow Valley Cv,38141,150000,1600,3,FAIR,154560,32000,61692,-88308,83808,double_close,"remarks say ""renovated"""
+362,PASS,unknown,,5991 Lofty Oak Rd,38115,110000,1666,3,LIGHT,122618,49980,21353,-88647,84147,double_close,no remarks; assumed LIGHT
+363,PASS,unknown,,3076 Clarendon Rd,38118,129900,1300,3,LIGHT,135200,39000,41140,-88760,84260,double_close,no remarks; assumed LIGHT
+364,PASS,unknown,,2409 Warren St E,38106,101000,1400,3,LIGHT,98000,42000,12100,-88900,84400,double_close,no remarks; assumed LIGHT
+365,PASS,unknown,,2287 Pamela Dr,38127,99900,1339,3,LIGHT,93730,40170,10941,-88959,84459,double_close,no remarks; assumed LIGHT
+366,PASS,unknown,,1718 S Perkins Rd,38117,159900,1400,3,LIGHT,182000,42000,70900,-89000,84500,double_close,no remarks; assumed LIGHT
+367,PASS,unknown,,3305 Burgess Dr,38118,125000,1144,3,LIGHT,118976,34320,34463,-90537,86037,double_close,no remarks; assumed LIGHT
+368,PASS,unknown,,1742 San Bernardo Ave,38116,115000,1316,3,LIGHT,111860,39480,24322,-90678,86178,double_close,no remarks; assumed LIGHT
+369,PASS,unknown,,2756 Merle St,38118,129900,1252,3,LIGHT,130208,37560,39086,-90814,86314,double_close,no remarks; assumed LIGHT
+370,PASS,unknown,,5994 Lofty Oak Rd 66,38115,109000,1518,3,LIGHT,111725,45540,18168,-90832,86332,double_close,no remarks; assumed LIGHT
+371,PASS,unknown,,1694 Walker Ave,38114,109900,1800,5,LIGHT,122400,54000,17180,-92720,88220,double_close,no remarks; assumed LIGHT
+372,PASS,unknown,,3479 Pine Ridge Ln,38118,109900,1465,3,LIGHT,107824,43950,17027,-92873,88373,double_close,no remarks; assumed LIGHT
+373,PASS,unknown,,3204 Morningview Dr,38118,109900,1414,3,LIGHT,104070,42420,15929,-93971,89471,double_close,no remarks; assumed LIGHT
+374,PASS,unknown,,4938 Cromwell Ave,38118,114900,1642,3,LIGHT,120851,49260,20836,-94064,89564,double_close,no remarks; assumed LIGHT
+375,PASS,unknown,,5001 Frankie Ln,38109,116000,1400,4,LIGHT,112000,42000,21900,-94100,89600,double_close,no remarks; assumed LIGHT
+376,PASS,unknown,,1052 Faxon Ave,38105,179000,1289,4,LIGHT,196057,38670,84070,-94930,90430,double_close,no remarks; assumed LIGHT
+377,PASS,unknown,,858 Brandywine Blvd,38127,125000,1300,3,LIGHT,118300,39000,29310,-95690,91190,double_close,no remarks; assumed LIGHT
+378,PASS,unknown,,3588 Kathy Rd,38118,117900,1367,3,LIGHT,109360,41010,21042,-96858,92358,double_close,no remarks; assumed LIGHT
+379,PASS,unknown,,1961 Mignon Ave,38107,124900,1500,3,LIGHT,124200,45000,27440,-97460,92960,double_close,no remarks; assumed LIGHT
+380,PASS,unknown,,6087 Scarlet Leaf Dr,38141,144900,1600,3,LIGHT,154560,48000,45692,-99208,94708,double_close,no remarks; assumed LIGHT
+381,PASS,unknown,,1707 Glenview Ave,38106,130000,1300,3,LIGHT,118300,39000,29310,-100690,96190,double_close,no remarks; assumed LIGHT
+382,PASS,unknown,,3104 Domar St,38118,120000,1534,3,LIGHT,112902,46020,18511,-101489,96989,double_close,no remarks; assumed LIGHT
+383,PASS,unknown,,4136 Garden Birch Cv,38115,125000,1400,3,LIGHT,112000,42000,21900,-103100,98600,double_close,no remarks; assumed LIGHT
+384,PASS,unknown,,3046 Brookdale St,38118,119900,1448,3,LIGHT,106573,43440,16661,-103239,98739,double_close,no remarks; assumed LIGHT
+385,PASS,unknown,,2980 Croley Dr,38118,124900,1598,3,LIGHT,117613,47940,19889,-105011,100511,double_close,no remarks; assumed LIGHT
+386,PASS,unknown,,5134 Scottsdale Ave,38118,125000,1600,4,LIGHT,117760,48000,19932,-105068,100568,double_close,no remarks; assumed LIGHT
+387,PASS,unknown,,4957 Shelter Cv,38118,128000,1350,3,LIGHT,108000,40500,20600,-107400,102900,double_close,no remarks; assumed LIGHT
+388,PASS,unknown,,4956 Cottonwood Ave,38118,130000,2000,4,LIGHT,136000,60000,20700,-109300,104800,double_close,"remarks say ""as is"""
+389,PASS,unknown,,5046 Cromwell Ave,38118,129900,1556,3,LIGHT,114522,46680,18985,-110915,106415,double_close,no remarks; assumed LIGHT
+390,PASS,unknown,,3468 Mckenzie St,38118,129900,1863,3,LIGHT,126684,55890,18289,-111611,107111,double_close,no remarks; assumed LIGHT
+391,PASS,unknown,,3083 Arrendale St,38118,133100,1309,3,LIGHT,104720,39270,19534,-113566,109066,double_close,no remarks; assumed LIGHT
+392,PASS,unknown,,3784 Mccain Rd,38109,135500,1692,4,LIGHT,124531,50760,21912,-113588,109088,double_close,"remarks say ""dated"""
+393,PASS,unknown,,1404 Old Hickory Rd,38116,139900,1600,3,LIGHT,125120,48000,25084,-114816,110316,double_close,no remarks; assumed LIGHT
+394,PASS,unknown,,6128 Raintree Dr,38115,135000,1821,3,LIGHT,123828,54630,17550,-117450,112950,double_close,no remarks; assumed LIGHT
+395,PASS,unknown,,4391 Cimmaron Dr,38109,134999,1800,4,LIGHT,122400,54000,17180,-117819,113319,double_close,no remarks; assumed LIGHT
+396,PASS,unknown,,5078 Capen Ave,38118,139900,1400,3,LIGHT,112000,42000,21900,-118000,113500,double_close,no remarks; assumed LIGHT
+397,PASS,unknown,,3015 S Mendenhall Rd,38115,145000,1400,3,LIGHT,112000,42000,21900,-123100,118600,double_close,"remarks say ""as is"""
+398,PASS,unknown,,2937 Brandale St,38118,149900,1400,3,LIGHT,112000,42000,21900,-128000,123500,double_close,no remarks; assumed LIGHT
+399,PASS,unknown,,4815 E East Shore Dr,38109,149998,1600,3,LIGHT,117760,48000,19932,-130066,125566,double_close,no remarks; assumed LIGHT
+400,PASS,unknown,,2180 Oldfield Dr,38134,179500,1800,3,LIGHT,160650,54000,43955,-135545,131045,double_close,no remarks; assumed LIGHT
+401,PASS,unknown,,5504 Elmhurst Ave,38115,229900,2402,3,TURNKEY,149885,12010,78410,-151490,146990,double_close,"remarks say ""move in ready"""
+402,PASS,unknown,,5648 Rensslaer Dr,38135,209900,1719,3,LIGHT,175338,51570,56667,-153233,148733,double_close,"remarks say ""dated"""
+403,PASS,unknown,,7513 Meadowland Dr,38133,215000,1800,3,LIGHT,183600,54000,60020,-154980,150480,double_close,no remarks; assumed LIGHT
+404,PASS,unknown,,5702 Rensslaer Dr,38135,225000,1800,4,LIGHT,183600,54000,60020,-164980,160480,double_close,no condition language; assumed LIGHT
+405,PASS,unknown,,5655 Falling Bark Dr,38134,230000,2650,4,LIGHT,217035,79500,57924,-172076,167576,double_close,no remarks; assumed LIGHT
+406,PASS,unknown,,5533 Lacey Cv,38135,235000,1800,4,LIGHT,183600,54000,60020,-174980,170480,double_close,no condition language; assumed LIGHT
+407,PASS,unknown,,1271 Harbert Ave,38104,263900,2065,3,LIGHT,228719,61950,83653,-180247,175747,double_close,"remarks say ""fixer"""
+408,DEAD,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",891 Meagher St,38108,9900,1080,2,LIGHT,117450,32400,0,0,,double_close,no condition language; assumed LIGHT
+409,DEAD,rental,"sold 12/1/2025 for $70,000; now listed for rent at $1,075/mo",1106 Parkland Rd,38111,79000,843,2,FAIR,128136,16860,0,0,,double_close,"remarks say ""newer roof"""
+410,DEAD,sold,"sold; also the known comp trap, allow_multi false",1987 Murley Ave,38114,95000,3000,6,LIGHT,187200,90000,0,0,,double_close,no condition language; assumed LIGHT
+411,DEAD,pending,active under contract,973 Doris Ave,38106,65000,1338,3,LIGHT,93660,40140,0,0,,double_close,no remarks; assumed LIGHT
+412,DEAD,sold,"sold 10/2/2026 for $18,750; was part of an 8-unit duplex package, all 8 sold together",1074 Overton Park Ave,38105,25000,1200,2,FAIR,182520,24000,0,0,,double_close,"remarks say ""cosmetic"""
+413,DEAD,sold,sold 9/18/2026,993 Alaska St,38107,27000,1000,3,LIGHT,130500,30000,0,0,,double_close,no remarks; assumed LIGHT
+414,DEAD,pending,under contract,1240 Louisville Ave,38107,70000,1879,3,LIGHT,143744,56370,0,0,,double_close,no condition language; assumed LIGHT

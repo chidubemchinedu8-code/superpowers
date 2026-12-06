@@ -11,7 +11,7 @@ from __future__ import annotations
 import pytest
 
 from atl_deals import condition, opportunity
-from atl_deals.screener import band_for, load_config, screen, thresholds
+from atl_deals.screener import band_for, load_config, screen, screen_row, thresholds
 
 MEMPHIS = "config/buybox.memphis.json"
 
@@ -226,3 +226,60 @@ def test_real_memphis_deals_are_never_flagged_verify():
 def test_normal_priced_house_is_not_flagged_verify():
     opp = opportunity.evaluate("normal", 30_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"))
     assert opp.band != opportunity.BAND_VERIFY
+
+
+# ---------------------------------------------------------------------------
+# Status gate: a sold house is not a deal, however good the spread looks.
+# Regression for 1106 Parkland Rd (sold 12/1/2025 for $70,000, then listed for
+# rent at $1,075/mo) which was shipping in the call list at $79,000 as if live.
+# ---------------------------------------------------------------------------
+
+def _opp(status, ask=25_000, sqft=1_200, evidence=""):
+    from atl_deals import condition
+    cfg = load_config(MEMPHIS)
+    band = cfg["arv_bands"]["38105"]
+    cond = condition.model(band, sqft)
+    return opportunity.evaluate(
+        address="Test St", ask=ask, cond=cond,
+        status=status, status_evidence=evidence,
+    )
+
+
+def test_sold_house_is_never_a_deal():
+    for st in (opportunity.STATUS_SOLD, opportunity.STATUS_PENDING,
+               opportunity.STATUS_RENTAL, opportunity.STATUS_OFF_MARKET):
+        assert _opp(st).band == opportunity.BAND_DEAD, st
+
+
+def test_sold_house_would_have_been_take_if_status_ignored():
+    """Prove the gate is doing work: same row, active status, is a TAKE."""
+    assert _opp(opportunity.STATUS_ACTIVE).band == opportunity.BAND_TAKE
+    assert _opp(opportunity.STATUS_SOLD).band == opportunity.BAND_DEAD
+
+
+def test_dead_row_reports_why():
+    o = _opp(opportunity.STATUS_RENTAL, evidence="sold 12/1/2025, now $1,075/mo")
+    text = o.explain() + " " + " ".join(o.reasons)
+    assert "no seller to negotiate" in text
+    assert "now $1,075/mo" in text
+
+
+def test_unknown_status_is_not_auto_take():
+    """Unverified rows must not outrank verified-active ones."""
+    assert _opp(opportunity.STATUS_UNKNOWN).band != opportunity.BAND_DEAD
+
+
+def test_dead_sorts_last():
+    active = _opp(opportunity.STATUS_ACTIVE)
+    dead = _opp(opportunity.STATUS_SOLD)
+    ranked = opportunity.rank([dead, active])
+    assert ranked[0].band == opportunity.BAND_TAKE
+    assert ranked[-1].band == opportunity.BAND_DEAD
+
+
+def test_screener_reads_status_column():
+    cfg = load_config(MEMPHIS)
+    row = {"address": "1106 Parkland Rd", "zip": "38105", "ask": "25000",
+           "sqft": "1200", "status": "RENTAL", "status_evidence": "sold 2025"}
+    opp = screen_row(cfg, row)
+    assert opp.band == opportunity.BAND_DEAD
