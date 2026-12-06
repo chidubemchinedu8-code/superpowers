@@ -85,13 +85,15 @@ def test_condition_moves_the_ceiling():
 # --- grading ------------------------------------------------------------
 
 def test_cheap_small_house_is_take():
-    opp = opportunity.evaluate("993 Alaska", 27_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"))
+    opp = opportunity.evaluate("993 Alaska", 27_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"),
+                              status="active")
     assert opp.band == opportunity.BAND_TAKE
     assert opp.profit_double_close > 0
 
 
 def test_overpriced_house_needs_a_named_discount():
-    opp = opportunity.evaluate("X", 90_000, condition.model((80.0, 105.0), 1_000, tier="LIGHT"))
+    opp = opportunity.evaluate("X", 90_000, condition.model((80.0, 105.0), 1_000, tier="LIGHT"),
+                              status="active")
     assert opp.band in (opportunity.BAND_WATCH, opportunity.BAND_PASS)
     assert opp.discount_needed > 0
 
@@ -100,7 +102,7 @@ def test_clears_but_small_is_thin_not_negotiate():
     """A deal that clears at ask but misses the profit bar needs no phone call."""
     opp = opportunity.evaluate(
         "X", 30_000, condition.model((80.0, 105.0), 1_000, tier="LIGHT"),
-        min_profit=12_000,
+        min_profit=12_000, status="active",
     )
     assert opp.band in (opportunity.BAND_THIN, opportunity.BAND_TAKE)
     if opp.band == opportunity.BAND_THIN:
@@ -119,8 +121,10 @@ def test_no_ask_is_kept_with_a_reason():
 
 
 def test_ranking_puts_take_before_pass():
-    good = opportunity.evaluate("good", 25_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"))
-    bad = opportunity.evaluate("bad", 120_000, condition.model((70.0, 90.0), 1_000, tier="LIGHT"))
+    good = opportunity.evaluate("good", 25_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"),
+                               status="active")
+    bad = opportunity.evaluate("bad", 120_000, condition.model((70.0, 90.0), 1_000, tier="LIGHT"),
+                              status="active")
     ranked = opportunity.rank([bad, good])
     assert ranked[0].band == opportunity.BAND_TAKE
 
@@ -192,7 +196,8 @@ def test_absurd_profit_is_flagged_not_topped():
     """$15k for a 2,200 sqft turnkey in a $95-125/sf ZIP cannot be real."""
     # 3,000 sqft turnkey offered at $20k: modelled profit far past anything real
     opp = opportunity.evaluate(
-        "suspect", 20_000, condition.model((95.0, 125.0), 3_000, tier="TURNKEY")
+        "suspect", 20_000, condition.model((95.0, 125.0), 3_000, tier="TURNKEY"),
+        status="active",
     )
     assert opp.band == opportunity.BAND_VERIFY
     assert opp.reasons
@@ -200,9 +205,11 @@ def test_absurd_profit_is_flagged_not_topped():
 
 def test_verify_ranks_below_take():
     suspect = opportunity.evaluate(
-        "suspect", 20_000, condition.model((95.0, 125.0), 3_000, tier="TURNKEY")
+        "suspect", 20_000, condition.model((95.0, 125.0), 3_000, tier="TURNKEY"),
+        status="active",
     )
-    real = opportunity.evaluate("real", 25_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"))
+    real = opportunity.evaluate("real", 25_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"),
+                                status="active")
     ranked = opportunity.rank([suspect, real])
     assert ranked[0].band == opportunity.BAND_TAKE
     assert ranked[-1].band == opportunity.BAND_VERIFY
@@ -219,12 +226,14 @@ def test_real_memphis_deals_are_never_flagged_verify():
         (25_000, 1_299, (75.0, 95.0)),    # 250 E Alston, 20% of ARV
         (29_999, 840, (80.0, 105.0)),     # 3044 Green, 28% of ARV
     ]:
-        opp = opportunity.evaluate("real", ask, condition.model(band, sf, tier="LIGHT"))
+        opp = opportunity.evaluate("real", ask, condition.model(band, sf, tier="LIGHT"),
+                                   status="active")
         assert opp.band != opportunity.BAND_VERIFY, f"false positive at ${ask:,}"
 
 
 def test_normal_priced_house_is_not_flagged_verify():
-    opp = opportunity.evaluate("normal", 30_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"))
+    opp = opportunity.evaluate("normal", 30_000, condition.model((90.0, 115.0), 1_000, tier="LIGHT"),
+                               status="active")
     assert opp.band != opportunity.BAND_VERIFY
 
 
