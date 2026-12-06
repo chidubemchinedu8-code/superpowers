@@ -478,3 +478,35 @@ ZIP means the remaining rows are ones NO live source is currently listing - whic
 is itself the answer for many of them: if Realtor.com, Redfin, Trulia and
 Homes.com all carry the same MLS feed and the property is not on any of them, the
 listing is gone.
+
+## T18 - THE TWO CEILING THAT ARE NOT ABOUT PRICE
+
+Two questions decided every one of the 38127 rows, and neither of them was
+"is the asking price low enough".
+
+### 1. SIZE FACTOR ONLY PAYS SMALL
+The model multiplies ARV by a size factor: 900 sqft or less gets 1.60, 1,100 gets
+1.45, 1,300 gets 1.30, then it FALLS below 1.00 above 1,400 sqft (0.92 at 1,574,
+0.78 at 2,354). That factor exists because small houses sell for more per foot.
+But 38127's ARV band is only $70-$90/sqft - the lowest in the city. So in that ZIP:
+  - a 2,354 sqft house at $95,000 nets ARV $128,867 and needs $70,620 of rehab
+    at LIGHT. PASS, -$89,889.
+  - a 1,684 sqft house at $70,000 nets $81,954 and needs $50,520. PASS, -$58,814.
+  - a 1,574 sqft house at $49,000 needs $47,220 of rehab. That rehab is 96% of the
+    asking price. PASS, -$39,450.
+THE WORKING ZONE IS UNDER ABOUT 950 SQFT: cheap stock, a 1.6x size multiplier, and
+a rehab bill of $27k instead of $70k. 61 active houses at 950sqft or under is
+where every TAKE and almost every THIN in this file lives.
+
+### 2. BIG LOTS ARE THE SUBTLEST OF THE CHEAP TRAPS
+Every house that looked like a bargain on a per-foot basis in 38127 came with
+0.27 to 0.69 of an acre attached. A quarter acre of Memphis side lot is worth
+very little on its own and adds nothing to what a retail buyer pays for a 1,200
+sqft house - but it does add to the tax bill and to the mowing. Do not let acreage
+inflate a per-foot comparison.
+
+### WHAT THE SWEEP PROVED
+Realtor.com single family counts under 100k: 38108 63, 38114 41, 38127 146.
+The 38127 number is the reason the file grew - 27 new properties from that one ZIP.
+Confirmed active went 151 -> 215 across T17 and T18.
+212 in-box rows still unverified. Still not claiming complete.
