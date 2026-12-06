@@ -115,7 +115,7 @@ class RealListingTapGapTests(unittest.TestCase):
 
     def test_no_negotiation_phrasing_is_blocked_or_flagged(self):
         # "No low ball offers" is the companion tell that a seller also bans
-        # assignment (STANDARDS §12). Marble carried both.
+        # assignment (STANDARDS section 12). Marble carried both.
         blocked, _ = remarks.assignment_blocked(
             "No wholesalers. No Seller financing. No low ball offers."
         )
