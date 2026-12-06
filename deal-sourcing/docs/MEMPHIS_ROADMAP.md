@@ -349,3 +349,84 @@ under-100k view surfaces the actual buy box.
   Real transactional funding quote; 1571 Jackson Ave price; 890 Craft Rd sqft
   (1,100 vs 2,999); confirm 3803 S Mendenhall is a house; 432 W Peebles live
   price (42k vs 67k).
+
+## T16 - DONE: MULTI-SOURCE SYNDICATION. REDFIN IS THE BEST TOOL WE HAVE.
+
+### WHICH SITES ACTUALLY LOAD
+  HOMES.COM  loads. 40 listings per page, address/price/sqft/beds/agent/remarks.
+    Footer states "Page 1 of N". The /under-100k/ view is the only useful one.
+  REDFIN     loads AND IS THE BEST OF THE THREE. URL pattern:
+    redfin.com/zipcode/ZIP/filter/max-price=100k
+    Carries what the others do not: LISTING AGE IN DAYS, YEAR BUILT, bank-owned
+    and auction flags, and sqft on a minority of cards. Roughly a fifth of the
+    payload of Homes.com, so it sweeps faster.
+    NOTE: /houses-under-100k does NOT apply the filter. Use /filter/max-price=100k.
+  ZILLOW     loads and is the best single source for SQUARE FOOTAGE, but a ZIP
+    page returns 269 chunks that are mostly map tiles. Too expensive to sweep
+    at scale; use it for a targeted single address.
+
+### RESULT
+  confirmed active 114 -> 151. 559 properties, 558 graded.
+  TAKE 10 | THIN 16 | NEGOTIATE 30 | WATCH 31 | PASS 64 | VERIFY 319 | DEAD 88
+
+### THE BUG THIS RUN CAUGHT - BIGGEST OF THE WHOLE PROJECT
+1732 Farrington St was our #1 TAKE at +$53,838, graded TURNKEY. It is a
+FULL-GUT REHAB - the interior has been completely gutted. Redfin's listing text
+says so plainly. It graded TURNKEY because the tier is inferred from `remarks`
+and the remarks never mentioned the gut.
+Corrected: +$53,838 -> +$15,078 at DISTRESSED. Still a TAKE, because the new
+roof, siding and windows are done and you are buying a weather-tight shell for
+$10,000 - but $38,760 of phantom profit is gone.
+
+ROOT CAUSE AND FIX: tier was being guessed from free text. screener.py already
+reads an explicit `tier` column, so 39 rows that were actually read on a live
+page now carry an operator-established tier instead of an inference. Any row
+where the listing text describes condition must get one.
+
+### PRICE CORRECTIONS
+  2157 Wabash    $42,000 -> $23,000, 155 DAYS ON MARKET, vacant, utilities off.
+                 Blocks: no wholesalers, no assignments, no seller financing,
+                 AND NO HARD MONEY LOANS.
+  2455 Twain     $80,700 -> $65,000
+  3076 Jean Dr   $107,000 -> $94,950
+  3421 Piney Woods  FOR SALE BY OWNER, 308 DAYS ON MARKET, $75,000.
+
+### BEST CONDITION FINDS
+  4518 Whiteside St 38109 $85,000 - new roof, new windows, central HVAC 3 years
+    old, recent exterior paint. Interior finishing only. Best fair-condition
+    house in 38109.
+  1972 Whitney Ave 38127 $85,000 - fully renovated, NEW HVAC, new vinyl, paint.
+  2704 Fizer Rd 38114 $91,500 - renovated, new HVAC, new windows, LVT. Rents
+    $1,200-1,400.
+  1393 Michigan St 38106 $60,000 - updated inside and out.
+  1772 Preston St 38106 $90,000 - recently rehabbed, new roof.
+
+### CHEAPEST REAL HOUSES FOUND
+  2351 Marble Ave 38108 $14,999 / 864sqft - vacant, NO MECHANICALS, full rehab.
+    Cheapest house in the file. Grades THIN even at DISTRESSED.
+  64 W Gage Ave 38109 $18,500 / 4bd on 0.29 acre - can expand to 4/2.
+  1926 Riverside Blvd 38109 $35,000 / 4bd 2ba - complete renovation needed.
+  1431 Gaither St 38106 $4,000 - FIRE DAMAGE, access unavailable for safety.
+  106 Dover Ave 38106 $13,000 - structure may need DEMOLITION, priced for land.
+
+### SENSITIVITY CHECK - KEEP THIS, IT SAVES FUTURE WORK
+124 of the 326 unverified rows carried a placeholder sqft (56 sat at exactly
+1,000, 26 at 900, 24 at 1,200). Every one was re-run at 1.6x and 2.0x the
+placeholder. ZERO reached TAKE. The unverified mass is NOT hiding deals behind
+bad square footage, so paying to chase sqft on dead rows is wasted money.
+
+### SCOPE, STATED HONESTLY
+317 rows unverified, but 88 are above $100k and were never callable. The real
+in-box gap is 222 rows: 38108 (37), 38114 (31), 38127 (28), 38106 (25),
+38111 (21), 38109 (13), 38126 (12), 38118 (11), 38116 (9), 38115 (7), plus tails.
+
+### NEXT
+Sweep the 222 in-box rows on Redfin (fastest), confirm each on Homes.com.
+Then chase the multi-property sellers this run surfaced:
+  Keller Williams 30-property package (Adam Watson) - 4110 Ward, 4082 Truman,
+    4113 Print, 3417 Rockwood, 1373 Russwood
+  Keller Williams 19-property Memphis portfolio (Christine Simonsen)
+  Keller Williams $906,000 8-property package (Sondretta Green) - 3449 Henry,
+    3206 Keystone
+  Crye-Leike Tyler Tapley - 4987 Appleville + five more named addresses
+  Crye-Leike William Haynes - 3471 Heckle and multiple others, bulk or single
