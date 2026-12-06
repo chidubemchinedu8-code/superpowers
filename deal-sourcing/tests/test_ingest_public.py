@@ -139,3 +139,70 @@ Listing Courtesy of: Juan Brooks - Process Realty Services 901-729-6645
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HomesComParseTest(unittest.TestCase):
+    """Homes.com is the deepest public source and prints the ban verbatim."""
+
+    PAIR = """$85,000
+
+$15K PRICE DROP
+
+1427 S Willett St, Memphis, TN 38106
+
+  - 2 Beds
+  - 2 Baths
+  - 1,244 Sq Ft
+
+Fully renovated 2 bedroom home in the South Parkway-Willett subdivision.
+
+Jason Miller
+
+eXp Realty, LLC
+
+$88,500
+
+831 Alice Ave, Memphis, TN 38106
+
+  - 2 Beds
+  - 1 Bath
+  - 792 Sq Ft
+
+Awesome investment property! Tenant occupied month to month at $1175/month. Seller has another property and will sell as a package. NO seller financing, no creative financing, no wholesalers.
+"""
+
+    def test_parses_facts_and_price_drop(self):
+        li = ip.parse_homes(self.PAIR)[0]
+        self.assertEqual(li.ask, 85000)
+        self.assertEqual(li.sqft, 1244)
+        self.assertEqual(li.beds, 2)
+        self.assertTrue(any("drop" in n for n in li.notes))
+
+    def test_ban_after_a_quoted_rent_is_caught(self):
+        li = ip.parse_homes(self.PAIR)[1]
+        # The rent comes first; the ban comes last. Both must survive.
+        self.assertIn("1175", li.remarks)
+        self.assertFalse(screen_remarks(li.remarks)["assignable"])
+
+    def test_land_tile_is_flagged_and_gets_no_living_area(self):
+        text = """$6,000
+
+356 Cambridge Ave, Memphis, TN 38106
+
+  - Land
+  - 4,356 Sq Ft
+
+Lot ready to be developed. Just drive by.
+"""
+        li = ip.parse_homes(text)[0]
+        self.assertEqual(li.sqft, 0, "parcel size must never become living area")
+        self.assertTrue(any("NON_SFR" in n for n in li.notes))
+
+    def test_empty_page_yields_nothing_rather_than_junk(self):
+        self.assertEqual(ip.parse_homes("No homes matched your search."), [])
+
+
+class ParserDispatchTest(unittest.TestCase):
+    def test_unknown_prefix_is_an_error_not_a_silent_zero(self):
+        with self.assertRaises(ValueError):
+            ip.parse_capture("data/raw/zillow_38108_2026-12-04.txt")

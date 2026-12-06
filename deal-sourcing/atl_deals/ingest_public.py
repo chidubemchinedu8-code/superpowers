@@ -198,7 +198,105 @@ def parse_xome(text: str) -> list[Listing]:
     return out
 
 
-PARSERS = {"redfin": parse_redfin, "xome": parse_xome}
+# Homes.com tile:
+#   $85,000
+#   $15K PRICE DROP
+#   1427 S Willett St, Memphis, TN 38106
+#     - 2 Beds
+#     - 2 Baths
+#     - 1,244 Sq Ft
+#   <description paragraph>
+#   <agent name>
+#   <brokerage>
+# The depth here is the point (153 homes in 38106 under $100k vs Realtor's 27),
+# and so is the description: it prints the assignment ban verbatim.
+HOMES_TILE = re.compile(
+    r"\$(?P<ask>[\d,]+)\s*\n"
+    r"(?:\s*\$(?P<drop>[\d.,]+[KM]?)\s+PRICE\s+(?P<dir>DROP|INCREASE)\s*\n)?"
+    r"\s*(?P<address>\d[^\n,]+),\s*Memphis,\s*TN\s*(?P<zip>\d{5})\s*\n"
+    r"(?P<facts>(?:\s*-\s*[^\n]+\n)+)"
+)
+
+HOMES_URL = re.compile(r"https://www\.homes\.com/property/[^\s\)\"']+")
+HOMES_BAD_TYPE = re.compile(r"^\s*-\s*(Land|Lot|Acreage|Farm|Mobile|Manufactured)", re.I | re.M)
+
+
+def _homes_facts(facts: str) -> dict:
+    out = {"beds": 0, "baths": 0.0, "sqft": 0, "land": False}
+    for line in facts.splitlines():
+        t = line.strip().lstrip("-").strip()
+        if not t:
+            continue
+        if re.match(r"Land|Lot|Acreage|Farm|Mobile|Manufactured", t, re.I):
+            out["land"] = True
+        m = re.match(r"([\d,]+)\s*Beds?", t, re.I)
+        if m:
+            out["beds"] = int(m.group(1).replace(",", ""))
+        m = re.match(r"([\d.]+)\s*Baths?", t, re.I)
+        if m:
+            out["baths"] = float(m.group(1))
+        m = re.match(r"([\d,]+)\s*Sq\.?\s*Ft", t, re.I)
+        if m:
+            n = int(m.group(1).replace(",", ""))
+            # "Sq Ft" on a land listing is the parcel, not a house.
+            if not out["land"] and 200 <= n <= 12000:
+                out["sqft"] = n
+    return out
+
+
+def parse_homes(text: str) -> list[Listing]:
+    """Pull listings out of a captured Homes.com ZIP page.
+
+    Land tiles are emitted with ``sqft=0`` and a note instead of being dropped,
+    so the screen can still explain why a $3,800 "house" is not a house.
+    """
+    out: list[Listing] = []
+    matches = list(HOMES_TILE.finditer(text))
+    for i, m in enumerate(matches):
+        addr = m.group("address").strip()
+        zc = m.group("zip")
+        if not ADDRESS_OK.match(addr) or not ZIP_OK.match(zc):
+            continue
+        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        tail = text[m.end():min(nxt, m.end() + 1800)]
+        facts = _homes_facts(m.group("facts") or "")
+
+        # Description = the prose paragraph before the agent/broker lines.
+        blurb_lines: list[str] = []
+        for ln in tail.splitlines():
+            t = ln.strip()
+            if not t:
+                continue
+            if t.startswith("[") or t.startswith("!["):
+                continue
+            if t.startswith("-  ") or t.startswith("- "):
+                continue
+            blurb_lines.append(t)
+            if len(" ".join(blurb_lines)) > 900:
+                break
+        blurb = " ".join(blurb_lines)[:900]
+
+        um = HOMES_URL.search(text[m.start():m.end() + 600])
+        li = Listing(
+            address=addr,
+            zip=zc,
+            ask=int(m.group("ask").replace(",", "")),
+            sqft=facts["sqft"],
+            beds=facts["beds"],
+            baths=facts["baths"],
+            remarks=blurb,
+            source="homes",
+            url=um.group(0) if um else "",
+            status_evidence=f"homes.com {zc} under-100k",
+        )
+        if facts["land"]:
+            li.notes.append("NON_SFR: listing type is land/lot, not a house")
+        if m.group("dir"):
+            li.notes.append(f"price {m.group('dir').lower()} ${m.group('drop')}")
+        out.append(li)
+    return out
+
+PARSERS = {"redfin": parse_redfin, "xome": parse_xome, "homes": parse_homes}
 
 
 def parse_capture(path: str | Path) -> list[Listing]:
@@ -250,4 +348,9 @@ def merge(listings: list[Listing]) -> tuple[list[Listing], dict]:
 
 def to_rows(listings: list[Listing]) -> list[dict]:
     """Inventory-CSV shaped dicts, ready for the screener."""
-    return [asdict(li) for li in listings]
+    rows = []
+    for li in listings:
+        r = asdict(li)
+        r["notes"] = " | ".join(li.notes)
+        rows.append(r)
+    return rows

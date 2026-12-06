@@ -128,7 +128,7 @@ def screen(cfg: dict, rows: list[dict]) -> tuple[list[opportunity.Opportunity], 
 # ---------------------------------------------------------------------------
 
 HEADERS = [
-    "band", "assignable", "assign_blockers", "assign_restrictions",
+    "band", "assignable", "assign_blockers", "assign_restrictions", "notes",
     "status", "status_evidence", "address", "zip", "ask", "sqft", "beds",
     "tier", "tier_reason",
     "arv_low", "arv_high", "rehab_budget", "ceiling_assign", "ceiling_double_close",
@@ -147,6 +147,7 @@ def to_rows(opps: list[opportunity.Opportunity], src: dict[str, dict]) -> list[d
             "assignable": a["assignable"],
             "assign_blockers": "|".join(a["blockers"]),
             "assign_restrictions": "|".join(a["restrictions"]),
+            "notes": s.get("notes", ""),
             "status": o.status,
             "status_evidence": o.status_evidence,
             "address": o.address,

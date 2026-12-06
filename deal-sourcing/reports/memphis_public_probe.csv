@@ -1,0 +1,10 @@
+band,assignable,assign_blockers,assign_restrictions,notes,status,status_evidence,address,zip,ask,sqft,beds,tier,tier_reason,arv_low,arv_high,rehab_budget,ceiling_assign,ceiling_double_close,profit_assign,profit_double_close,discount_needed,exit_mode
+THIN,True,,,price drop $10K,active,homes.com 38106 under-100k,778 S Parkway E,38106,50000,1723,4,LIGHT,"remarks say ""investor special""",102518,131810,11763,61763,57099,11763,7099,0,double_close
+NEGOTIATE,True,,,,active,homes.com 38106 under-100k,105 S Pkwy E,38106,95000,2628,3,LIGHT,no condition language; assumed LIGHT,143489,184486,-4558,90442,84799,-4558,-10201,4558,double_close
+NEGOTIATE,True,,,price drop $15K,active,homes.com 38106 under-100k,1427 S Willett St,38106,85000,1244,2,TURNKEY,"remarks say ""fully renovated""",113204,145548,-15757,69243,64524,-15757,-20476,15757,double_close
+PASS,True,,,"NON_SFR: listing type is land/lot, not a house",active,homes.com 38106 under-100k,120 Dover St,38106,3800,,0,LIGHT,no condition language; assumed LIGHT,0,0,-13800,-10000,-10000,-13800,-13800,13800,double_close
+PASS,True,,,"NON_SFR: listing type is land/lot, not a house",active,homes.com 38106 under-100k,356 Cambridge Ave,38106,6000,,0,LIGHT,no condition language; assumed LIGHT,0,0,-16000,-10000,-10000,-16000,-16000,16000,double_close
+PASS,False,no wholesalers,no creative financing|no seller financing,,active,homes.com 38106 under-100k,831 Alice Ave,38106,88500,792,2,FAIR,"remarks say ""tenant occupied""",88704,114048,-36407,52093,47799,-36407,-40701,36407,double_close
+PASS,True,,,,active,redfin zip page 38108,1550 Oakwood St,38108,49900,,3,LIGHT,no condition language; assumed LIGHT,0,0,-59900,-10000,-10000,-59900,-59900,59900,double_close
+PASS,True,,,,active,redfin zip page 38108,1444 Springdale St,38108,55000,,2,LIGHT,no condition language; assumed LIGHT,0,0,-65000,-10000,-10000,-65000,-65000,65000,double_close
+PASS,False,no wholesalers,,,active,redfin zip page 38108,2372 Hubbard Ave,38108,87500,,2,FAIR,"remarks say ""tenant occupied""",0,0,-97500,-10000,-10000,-97500,-97500,97500,double_close
