@@ -1,0 +1,49 @@
+# PARTIAL capture of Zillow 38126 under $100k (34 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38126/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$80,000](https://www.zillow.com/homedetails/1095-S-Orleans-St-Memphis-TN-38126/70604670_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,050** sqft
+
+For sale by owner
+[1095 S Orleans St, Memphis, TN 38126](https://www.zillow.com/homedetails/1095-S-Orleans-St-Memphis-TN-38126/70604670_zpid/)
+More
+Newly renovated
+
+- [$15,000](https://www.zillow.com/homedetails/953-Clack-Pl-Memphis-TN-38126/42135254_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,205** sqft
+
+House for sale
+[953 Clack Pl, Memphis, TN 38126](https://www.zillow.com/homedetails/953-Clack-Pl-Memphis-TN-38126/42135254_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+85 days on Zillow
+
+- [$59,999](https://www.zillow.com/homedetails/1106-Mississippi-Blvd-Memphis-TN-38126/50095865_zpid/)
+
+  - **5** bds
+  - **2** ba
+  - **1,687** sqft
+
+House for sale
+[1106 Mississippi Blvd, Memphis, TN 38126](https://www.zillow.com/homedetails/1106-Mississippi-Blvd-Memphis-TN-38126/50095865_zpid/)
+SOWELL, REALTORS. Listing provided by MAAR
+More
+One garage
+
+- [$87,900](https://www.zillow.com/homedetails/753-Tate-Ave-Memphis-TN-38126/42126172_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,182** sqft
+
+House for sale
+[753 Tate Ave, Memphis, TN 38126](https://www.zillow.com/homedetails/753-Tate-Ave-Memphis-TN-38126/42126172_zpid/)
+BRADEN, BRADEN & BRADEN LLC. Listing provided by MAAR
+More
+Updated windows

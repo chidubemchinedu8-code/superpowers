@@ -1,0 +1,96 @@
+# PARTIAL capture of Zillow 38112 under $100k (18 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38112/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$96,000](https://www.zillow.com/homedetails/567-N-Holmes-St-Memphis-TN-38112/42162592_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **750** sqft
+
+For sale by owner
+[567 N Holmes St, Memphis, TN 38112](https://www.zillow.com/homedetails/567-N-Holmes-St-Memphis-TN-38112/42162592_zpid/)
+More
+Large carport
+
+- [$30,000](https://www.zillow.com/homedetails/3050-McAdoo-Ave-Memphis-TN-38112/42161976_zpid/)
+
+  - **2** bds
+  - **--** ba
+  - **682** sqft
+
+For sale by owner
+[3050 McAdoo Ave, Memphis, TN 38112](https://www.zillow.com/homedetails/3050-McAdoo-Ave-Memphis-TN-38112/42161976_zpid/)
+More
+32 days on Zillow
+
+- [$79,500](https://www.zillow.com/homedetails/3070-Given-Ave-Memphis-TN-38112/42178929_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **1,221** sqft
+
+House for sale
+[3070 Given Ave, Memphis, TN 38112](https://www.zillow.com/homedetails/3070-Given-Ave-Memphis-TN-38112/42178929_zpid/)
+REALHOME SERVICES & SOLUTIONS,. Listing provided by MAAR
+More
+4 days on Zillow
+
+- [$99,900](https://www.zillow.com/homedetails/3223-Guernsey-Ave-Memphis-TN-38112/42152329_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,640** sqft
+
+Multi-family home for sale
+[3223 Guernsey Ave, Memphis, TN 38112](https://www.zillow.com/homedetails/3223-Guernsey-Ave-Memphis-TN-38112/42152329_zpid/)
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+More
+All brick duplex
+
+- [$80,000](https://www.zillow.com/homedetails/2601-Jackson-Ave-Memphis-TN-38112/42178557_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,248** sqft
+
+House for sale
+[2601 Jackson Ave, Memphis, TN 38112](https://www.zillow.com/homedetails/2601-Jackson-Ave-Memphis-TN-38112/42178557_zpid/)
+EXP REALTY, LLC. Listing provided by MAAR
+More
+Corner lot
+
+- [$74,950](https://www.zillow.com/homedetails/3172-Manhattan-Ave-Memphis-TN-38112/42152069_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,222** sqft
+
+House for sale
+[3172 Manhattan Ave, Memphis, TN 38112](https://www.zillow.com/homedetails/3172-Manhattan-Ave-Memphis-TN-38112/42152069_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $50 (11/14)
+
+- [$94,900](https://www.zillow.com/homedetails/1960-Parkway-Ave-205-Memphis-TN-38112/2062372571_zpid/)
+
+  - **1** bd
+  - **1** ba
+  - **741** sqft
+
+Condo for sale
+[1960 Parkway Ave #205, Memphis, TN 38112](https://www.zillow.com/homedetails/1960-Parkway-Ave-205-Memphis-TN-38112/2062372571_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $5,000 (11/10)
+
+- [$90,000](https://www.zillow.com/homedetails/3054-Coleman-Ave-Memphis-TN-38112/42179058_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,192** sqft
+
+House for sale
+[3054 Coleman Ave, Memphis, TN 38112](https://www.zillow.com/homedetails/3054-Coleman-Ave-Memphis-TN-38112/42179058_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+15 days on Zillow

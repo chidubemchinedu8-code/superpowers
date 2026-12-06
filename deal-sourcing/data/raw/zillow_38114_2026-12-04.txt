@@ -1,0 +1,86 @@
+# PARTIAL capture of Zillow 38114 under $100k (73 results total, chunk 0)
+# URL: https://www.zillow.com/memphis-tn-38114/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$23,000](https://www.zillow.com/homedetails/2157-Wabash-Ave-Memphis-TN-38114/42171027_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,108** sqft
+
+House for sale
+[2157 Wabash Ave, Memphis, TN 38114](https://www.zillow.com/homedetails/2157-Wabash-Ave-Memphis-TN-38114/42171027_zpid/)
+ZACH TAYLOR REAL ESTATE. Listing provided by MAAR
+More
+Price cut: $3,000 (12/2)
+
+- [$95,000](https://www.zillow.com/homedetails/1987-Murley-Ave-Memphis-TN-38114/42200154_zpid/)
+
+  - **6** bds
+  - **3** ba
+  - **2,819** sqft
+
+House for sale
+[1987 Murley Ave, Memphis, TN 38114](https://www.zillow.com/homedetails/1987-Murley-Ave-Memphis-TN-38114/42200154_zpid/)
+THE PEYTON CO., INC., REALTORS. Listing provided by MAAR
+More
+Well-built home
+
+- [$74,000](https://www.zillow.com/homedetails/2174-2176-Carnes-Ave-Memphis-TN-38114/465208688_zpid/)
+
+  - **6** bds
+  - **4** ba
+  - **2,666** sqft
+
+Multi-family home for sale
+[2174-2176 Carnes Ave, Memphis, TN 38114](https://www.zillow.com/homedetails/2174-2176-Carnes-Ave-Memphis-TN-38114/465208688_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+85 days on Zillow
+
+- [$64,000](https://www.zillow.com/homedetails/812-Josephine-St-Memphis-TN-38114/42204085_zpid/)
+
+  - **1** bd
+  - **1** ba
+  - **280** sqft
+
+House for sale
+[812 Josephine St, Memphis, TN 38114](https://www.zillow.com/homedetails/812-Josephine-St-Memphis-TN-38114/42204085_zpid/)
+Dwayne Jones, ZEITLIN SOTHEBY'S INTERNATION. Listing provided by MAAR
+More
+Cozy private sleeping area
+
+- [$80,000](https://www.zillow.com/homedetails/1232-Rutland-Rd-Memphis-TN-38114/42194833_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,098** sqft
+
+House for sale
+[1232 Rutland Rd, Memphis, TN 38114](https://www.zillow.com/homedetails/1232-Rutland-Rd-Memphis-TN-38114/42194833_zpid/)
+CRYE-LEIKE OF MS, INC.. Listing provided by MAAR
+More
+5 days on Zillow
+
+- [$100,000](https://www.zillow.com/homedetails/2628-Burns-Ave-Memphis-TN-38114/42171610_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,607** sqft
+
+House for sale
+[2628 Burns Ave, Memphis, TN 38114](https://www.zillow.com/homedetails/2628-Burns-Ave-Memphis-TN-38114/42171610_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Detached garage
+
+- [$99,900](https://www.zillow.com/homedetails/1481-Oaklawn-St-Memphis-TN-38114/42143533_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,355** sqft
+
+Multi-family home for sale
+[1481 Oaklawn St, Memphis, TN 38114](https://www.zillow.com/homedetails/1481-Oaklawn-St-Memphis-TN-38114/42143533_zpid/)
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $15,000 (11/19)

@@ -1,0 +1,57 @@
+# EXHAUSTED capture of Zillow 38134 under $100k (5 results total, chunk 0, End of matching results)
+# URL: https://www.zillow.com/memphis-tn-38134/?searchQueryState={"filterState":{"price":{"max":100000}}}
+
+- [$59,900](https://www.zillow.com/homedetails/1766-Crompton-Pl-6-A-27-Memphis-TN-38134/2064434386_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **1,092** sqft
+
+Condo for sale
+[1766 Crompton Pl #6-A-27, Memphis, TN 38134](https://www.zillow.com/homedetails/1766-Crompton-Pl-6-A-27-Memphis-TN-38134/2064434386_zpid/)
+FAST TRACK REALTY, LLC. Listing provided by MAAR
+More
+Functional kitchen
+
+- [$83,000](https://www.zillow.com/homedetails/1770-A-Crompton-Pl-6-29-Memphis-TN-38134/463197723_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,296** sqft
+
+Condo for sale
+[1770-A Crompton Pl #6-29, Memphis, TN 38134](https://www.zillow.com/homedetails/1770-A-Crompton-Pl-6-29-Memphis-TN-38134/463197723_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Cozy wood-burning fireplace
+
+- [$100,000](https://www.zillow.com/homedetails/1850-Quail-Valley-Cv-1850-Memphis-TN-38134/465059902_zpid/)
+
+  - **3** bds
+  - **3** ba
+  - **1,381** sqft
+
+Townhouse for sale
+[1850 Quail Valley Cv #1850, Memphis, TN 38134](https://www.zillow.com/homedetails/1850-Quail-Valley-Cv-1850-Memphis-TN-38134/465059902_zpid/)
+More
+Desirable corner lot
+
+- [$39,900](https://www.zillow.com/homedetails/Stage-Center-Cv-LOT-10-Memphis-TN-38134/461682416_zpid/)
+
+  - **0.35 acres lot**
+
+Lot / Land for sale
+[Stage Center Cv Lot 10, Memphis, TN 38134](https://www.zillow.com/homedetails/Stage-Center-Cv-LOT-10-Memphis-TN-38134/461682416_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+306 days on Zillow
+
+- [$70,000](https://www.zillow.com/homedetails/0-Blackwell-Cv-2-Memphis-TN-38134/2064289512_zpid/)
+
+  - **0.85 acres lot**
+
+Lot / Land for sale
+[0 Blackwell Cv #2, Memphis, TN 38134](https://www.zillow.com/homedetails/0-Blackwell-Cv-2-Memphis-TN-38134/2064289512_zpid/)
+THE STAMPS REAL ESTATE COMPANY. Listing provided by MAAR
+More
+268 days on Zillow
