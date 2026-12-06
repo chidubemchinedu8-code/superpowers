@@ -1,0 +1,256 @@
+{
+  "_note": "Every public channel that can hold Memphis SFR inventory, with the URL pattern that actually returns listings. This is the enumeration the pipeline is built from: a source is not 'tested' until its pattern here has been fetched and its result count recorded. Tier 1 = carries the description text and a per-listing link, which is what a verified row needs. Tier 2 = adds inventory or a distinct channel but needs a per-listing fetch. Tier 3 = lead generation only, no usable listing detail.",
+  "market": "Memphis, TN (Shelby County)",
+  "updated": "2026-12-04",
+  "tier1_syndication": [
+    {
+      "name": "zillow",
+      "label": "Zillow",
+      "url": "https://www.zillow.com/memphis-tn-{zip}/?searchQueryState=%7B%22regionSelection%22%3A%5B%7B%22regionId%22%3A{region_id}%2C%22regionType%22%3A7%7D%5D%2C%22filterState%22%3A%7B%22price%22%3A%7B%22max%22%3A{max}000%7D%7D%7D",
+      "alt_url": "https://www.zillow.com/homes/for_sale/{zip}/",
+      "status": "works",
+      "why": "Largest audience AND the only source that flags for-sale-by-owner ('For sale by owner' tiles) plus dates its price cuts ('Price cut: $2,000 (11/17)') and days on market ('31 days on Zillow'). FSBO is the highest-value signal in the market: no listing broker means no broker-written 'no assignable offers'.",
+      "simple_url": "https://www.zillow.com/memphis-tn-{zip}/",
+      "evidence": "38108: 75 results under $100k at ZIP scope (regionId 74646). Path-only URL silently collapses to the whole metro (3,147 results) \u2014 the ZIP must be pinned via searchQueryState.regionSelection."
+    },
+    {
+      "name": "redfin",
+      "label": "Redfin",
+      "url": "https://www.redfin.com/zipcode/{zip}/filter/max-price={max}k",
+      "status": "works",
+      "evidence": "74 homes in 38108 under 100k. DOM inline ('Listed 2 days'), full remarks, per-listing URL.",
+      "why": "Best structured data per tile. Primary."
+    },
+    {
+      "name": "homes",
+      "label": "Homes.com",
+      "url": "https://www.homes.com/memphis-tn/{zip}/under-{max}k/",
+      "status": "works",
+      "evidence": "153 homes in 38106 under 100k where Realtor showed 27. Prints assignment bans verbatim.",
+      "why": "Deepest inventory. Primary."
+    },
+    {
+      "name": "realtor",
+      "label": "Realtor.com",
+      "url": "https://www.realtor.com/realestateandhomes-search/{zip}/type-single-family-home/price-na-{max}k",
+      "status": "works_thin",
+      "evidence": "18 homes in 38108 under 50k vs Homes.com 74. Detail pages give the best DOM ('87 days on Realtor.com').",
+      "why": "Confirm a specific address; read DOM on detail pages. Never trust its count."
+    },
+    {
+      "name": "trulia",
+      "label": "Trulia",
+      "url": "https://www.trulia.com/TN/Memphis/{zip}/",
+      "status": "failed",
+      "evidence": "Still ignores price filters; same parent as Zillow so it would be duplicate inventory anyway.",
+      "why": "Same parent as Zillow; would be duplicate inventory if it works."
+    }
+  ],
+  "tier2_distressed": [
+    {
+      "name": "xome",
+      "label": "Xome",
+      "url": "https://www.xome.com/realestate/tn/memphis/{zip}",
+      "status": "works",
+      "evidence": "38108: 38 auction + 163 traditional. City path returns national junk; ZIP only.",
+      "why": "Auction/traditional split per ZIP. Auction bids are the cheapest entry point in the market."
+    },
+    {
+      "name": "foreclosure_com",
+      "label": "Foreclosure.com",
+      "url": "https://www.foreclosure.com/listings/memphis-tn/",
+      "status": "works",
+      "evidence": "5,494 Memphis listings: bank-owned 344, shadow 266, preforeclosure 410, sheriff 131, city-owned 1,186, auction 256, short 93.",
+      "why": "Carries Hubzu/HUD/Fannie/Freddie and municipal inventory in one index. Addresses are gated per listing."
+    },
+    {
+      "name": "hudhomestore",
+      "label": "HUD Home Store",
+      "url": "https://www.hudhomestore.gov/Listing/Result?cityName=Memphis&stateCode=TN&zipCode={zip}",
+      "status": "failed",
+      "evidence": "Fetch refused. Foreclosure.com's HUD channel covers this inventory instead.",
+      "why": "REO with insured financing; $100-down options."
+    },
+    {
+      "name": "hubzu",
+      "label": "Hubzu",
+      "url": "https://www.hubzu.com/tn/auctions",
+      "status": "failed",
+      "evidence": "/realestate/tn/memphis and /tn/memphis 404. Only state-level paths exist.",
+      "why": "Altisource auctions; covered by Foreclosure.com."
+    },
+    {
+      "name": "auction_com",
+      "label": "Auction.com",
+      "url": "https://www.auction.com/real-estate/tn/memphis/",
+      "status": "failed",
+      "evidence": "Fetch refused.",
+      "why": "Trustee/REO auctions. Foreclosure.com's auction channel covers it."
+    },
+    {
+      "name": "auction_com_alt",
+      "label": "Auction.com (search)",
+      "url": "https://www.auction.com/search?state=TN&city=Memphis",
+      "status": "failed",
+      "why": "Alternate path worth one attempt before closing the channel.",
+      "evidence": "Not retried; Auction.com refuses fetch on every path tried. Foreclosure.com's auction channel (256 Memphis listings) covers the same events."
+    },
+    {
+      "name": "xome_auction",
+      "label": "Xome Auctions",
+      "url": "https://www.xome.com/auctions/tn/memphis",
+      "status": "untested",
+      "why": "Xome's own auction event calendar, distinct from its for-sale grid."
+    },
+    {
+      "name": "williamsauction",
+      "label": "Williams & Williams",
+      "url": "https://www.williamsauction.com/search?state=TN",
+      "status": "untested",
+      "why": "Live trustee auctions; TN volume is real."
+    },
+    {
+      "name": "meridianauction",
+      "label": "Meridian",
+      "url": "https://www.meridianauctions.com",
+      "status": "untested",
+      "why": "Low volume, worth one check."
+    }
+  ],
+  "tier2_for_sale_by_owner": [
+    {
+      "name": "fsbo_com",
+      "label": "FSBO.com",
+      "url": "https://www.fsbo.com/search?state=TN&city=Memphis",
+      "status": "failed",
+      "why": "No commission, no listing agent, and no assignment ban written by a broker. Highest-margin channel if it has volume.",
+      "evidence": "/search?state=TN&city=Memphis ignored the city filter and returned national results (NJ, OK, KY, NY). /search/memphis-tn 404s. No usable city-scoped path found; time-boxed and closed."
+    },
+    {
+      "name": "for_sale_by_owner",
+      "label": "ForSaleByOwner.com",
+      "url": "https://www.forsalebyowner.com/search/TN/Memphis",
+      "status": "failed",
+      "why": "Second FSBO index.",
+      "evidence": "Fetch refused."
+    },
+    {
+      "name": "fsbo_tn",
+      "label": "FSBO Tennessee",
+      "url": "https://www.fsboforall.com/tennessee/",
+      "status": "untested",
+      "why": "Niche state FSBO board; thin but zero competition."
+    },
+    {
+      "name": "owners_com",
+      "label": "Ownerly / Owners.com",
+      "url": "https://www.owners.com",
+      "status": "untested",
+      "why": "FSBO aggregator."
+    }
+  ],
+  "tier2_municipal_and_legal": [
+    {
+      "name": "memphis_roc",
+      "label": "Memphis Office of Code Enforcement \u2014 property info",
+      "url": "https://www.memphistn.gov/",
+      "status": "untested",
+      "why": "Code-enforcement vacancy/blight records are the DOM signal no portal publishes. A property in violation for 4 years is a motivated seller."
+    },
+    {
+      "name": "shelby_trustee_taxsale",
+      "label": "Shelby County Trustee \u2014 tax sale",
+      "url": "https://www.shelbycountytn.gov/",
+      "status": "untested",
+      "why": "Tax-delinquent inventory at face value plus costs. Cheapest entry point in the county."
+    },
+    {
+      "name": "shelby_register_deeds",
+      "label": "Shelby County Register of Deeds",
+      "url": "https://www.shelbycountytn.gov/",
+      "status": "untested",
+      "why": "Notice of foreclosure / lis pendens filings precede every auction by weeks. This is the earliest lead in the market."
+    },
+    {
+      "name": "chancery_court",
+      "label": "Shelby County Chancery Court",
+      "url": "https://www.shelbycountytn.gov/",
+      "status": "untested",
+      "why": "Foreclosure case filings with the defendant homeowner named."
+    },
+    {
+      "name": "code_violation_search",
+      "label": "Memphis code violation search (Accela)",
+      "url": "https://aca-prod.accela.com/MEMPHIS/",
+      "status": "untested",
+      "why": "Structured code-case lookup by address \u2014 turns the blight idea into a per-property check."
+    }
+  ],
+  "tier2_wholesale_and_investor": [
+    {
+      "name": "crexi",
+      "label": "Crexi",
+      "url": "https://www.crexi.com/properties?state=TN&city=Memphis",
+      "status": "untested",
+      "why": "Commercial-leaning but carries bulk SFR packages and municipal portfolios in Memphis."
+    },
+    {
+      "name": "loopnet",
+      "label": "LoopNet",
+      "url": "https://www.loopnet.com/search/residential-income-property/memphis-tn/for-sale/",
+      "status": "untested",
+      "why": "Portfolio packages \u2014 the 8- to 30-property bundles seen on Redfin and Homes.com get brokered here."
+    },
+    {
+      "name": "landandfarm",
+      "label": "Land and Farm",
+      "url": "https://www.landandfarm.com/search/TN/Memphis/land-for-sale/",
+      "status": "untested",
+      "why": "Land channel. Useful to spot the Bammel-style land-priced 'houses' before they rank."
+    },
+    {
+      "name": "landwatch",
+      "label": "LandWatch",
+      "url": "https://www.landwatch.com/tennessee-land-for-sale/memphis/",
+      "status": "untested",
+      "why": "Second land index; helps reject non-SFR fast."
+    }
+  ],
+  "tier3_lead_gen": [
+    {
+      "name": "realtor_fsbo_community",
+      "label": "Realtor.com FSBO",
+      "url": "https://www.realtor.com/realestateandhomes-search/Memphis_TN/by-owner",
+      "status": "untested",
+      "why": "FSBO flag inside Realtor."
+    },
+    {
+      "name": "zillow_foreclosure",
+      "label": "Zillow foreclosures",
+      "url": "https://www.zillow.com/memphis-tn/foreclosures/",
+      "status": "works_empty",
+      "why": "Zillow's preforeclosure/foreclosure flag.",
+      "evidence": "zillow.com/memphis-tn-38108/foreclosures/ -> 'We could not find any matching results in Memphis TN 38108'. No Zillow foreclosure inventory in that ZIP today."
+    },
+    {
+      "name": "homes_auction",
+      "label": "Homes.com auctions",
+      "url": "https://www.homes.com/memphis-tn/auction/",
+      "status": "untested",
+      "why": "Auction inventory inside the deepest index."
+    },
+    {
+      "name": "realtor_foreclosure",
+      "label": "Realtor.com foreclosure",
+      "url": "https://www.realtor.com/realestateandhomes-search/Memphis_TN/type-foreclosure",
+      "status": "untested",
+      "why": "Realtor's foreclosure flag."
+    }
+  ],
+  "_doctrine": {
+    "verified_2026-12-04": "Sources are tested at ZIP scope. A source is not 'working' until its pattern has been fetched and a result count recorded here.",
+    "never_trust_a_single_source_for_absence": "A single-source sweep marked 19 Memphis TAKEs GONE on Realtor.com. Realtor does not carry for-sale-by-owner, and 2139 Lyon Ave was live on Zillow the whole time as FSBO at $22,000. Absence must be established across channels that are CAPABLE of carrying the listing.",
+    "partial_pages_prove_nothing_about_absence": "A miss only counts when the search was exhausted ('End of matching results', or a count-matched full read). The first chunk of a 75-result page is not a search.",
+    "volume_gap": "Of 18 live 38108 listings seen on Zillow today, 16 were absent from the Realtor-built inventory entirely. The inventory is a sample, not the market."
+  }
+}

@@ -82,6 +82,9 @@ class Listing:
     url: str = ""
     status: str = "active"
     status_evidence: str = ""
+    fsbo: bool = False          # seller-direct: no broker wrote the assignment ban
+    price_cut: str = ""         # Zillow dates these ("Price cut: $2,000 (11/17)")
+    listings_for: str = ""      # which sites carry this address, after merging
     notes: list[str] = field(default_factory=list)
 
     def key(self) -> str:
@@ -296,7 +299,81 @@ def parse_homes(text: str) -> list[Listing]:
         out.append(li)
     return out
 
-PARSERS = {"redfin": parse_redfin, "xome": parse_xome, "homes": parse_homes}
+# Zillow tile:
+#   - [$90,000](https://www.zillow.com/homedetails/4228-Grey-Rd-Memphis-TN-38108/42181429_zpid/)
+#     - **4** bds
+#     - **2** ba
+#     - **1,314** sqft
+#   House for sale          <- or "For sale by owner", or "Condo for sale"
+#   [4228 Grey Rd, Memphis, TN 38108](...)
+#   KELLER WILLIAMS. Listing provided by MAAR
+#   2 days on Zillow
+ZILLOW_TILE = re.compile(
+    r"\$(?P<ask>[\d,]+)\]\((?P<url>https://www\.zillow\.com/homedetails/[^)]+)\)"
+    r"[\s\S]{0,120}?"
+    r"\*\*(?P<beds>[\d.]+)\*\*\s*bds?"
+    r"(?:[\s\S]{0,60}?\*\*(?P<baths>[\d.]+)\*\*\s*ba)?"
+    r"(?:[\s\S]{0,60}?\*\*(?P<sqft>[\d,]+)\*\*\s*sqft)?"
+    r"[\s\S]{0,40}?\n\s*(?P<kind>For sale by owner|House for sale|Condo for sale|"
+    r"Townhouse for sale|Multi-family for sale|Lot / Land for sale|Mobile house for sale)"
+    r"\s*\n\s*\[(?P<address>\d[^\],]+),\s*Memphis,\s*TN\s*(?P<zip>\d{5})\]"
+)
+
+ZILLOW_DOM = re.compile(r"(?P<dom>\d+)\s+days?\s+on\s+Zillow")
+ZILLOW_CUT = re.compile(r"Price cut:\s*\$(?P<amt>[\d,]+)\s*\((?P<date>[\d/]+)\)")
+ZILLOW_AGENT = re.compile(r"\n\s*(?P<agent>[A-Z][A-Z0-9 .,&'\-]{3,60})\.\s*Listing provided by")
+
+
+def parse_zillow(text: str) -> list[Listing]:
+    """Pull listings out of a captured Zillow ZIP page.
+
+    Zillow is the only source that flags for-sale-by-owner, which matters more
+    than it sounds: when a seller lists directly there is no listing broker to
+    write "no assignable offers" into the remarks, so the FSBO pool is where an
+    assignment is most likely to survive. It also dates its price cuts.
+    """
+    out: list[Listing] = []
+    matches = list(ZILLOW_TILE.finditer(text))
+    for i, m in enumerate(matches):
+        addr = m.group("address").strip()
+        zc = m.group("zip")
+        if not ADDRESS_OK.match(addr) or not ZIP_OK.match(zc):
+            continue
+        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        tail = text[m.end():min(nxt, m.end() + 700)]
+        kind = m.group("kind")
+        li = Listing(
+            address=addr,
+            zip=zc,
+            ask=int(m.group("ask").replace(",", "")),
+            beds=int(float(m.group("beds") or 0)),
+            baths=float(m.group("baths") or 0),
+            sqft=int((m.group("sqft") or "0").replace(",", "")),
+            source="zillow",
+            url=m.group("url"),
+            fsbo=(kind == "For sale by owner"),
+            status_evidence=f"zillow {zc} for-sale",
+        )
+        dm = ZILLOW_DOM.search(tail)
+        if dm:
+            li.dom = int(dm.group("dom"))
+        cm = ZILLOW_CUT.search(tail)
+        if cm:
+            li.price_cut = f"${cm.group('amt')} on {cm.group('date')}"
+            li.notes.append(f"price cut {li.price_cut}")
+        am = ZILLOW_AGENT.search(tail)
+        if am:
+            li.agent = am.group("agent").strip().title()
+        if li.fsbo:
+            li.notes.append("FSBO: seller-direct, no listing broker")
+        if "Land" in kind or "Lot" in kind:
+            li.notes.append("NON_SFR: listing type is land/lot, not a house")
+            li.sqft = 0
+        out.append(li)
+    return out
+
+PARSERS = {"redfin": parse_redfin, "xome": parse_xome,
+           "homes": parse_homes, "zillow": parse_zillow}
 
 
 def parse_capture(path: str | Path) -> list[Listing]:
@@ -341,6 +418,10 @@ def merge(listings: list[Listing]) -> tuple[list[Listing], dict]:
             by_key[k] = li
 
     out = list(by_key.values())
+    for li in out:
+        seen = [s for s in ("zillow", "redfin", "homes", "realtor", "xome")
+                if s == li.source or s in li.status_evidence]
+        li.listings_for = "|".join(dict.fromkeys(seen))
     stats["out"] = len(out)
     stats["with_remarks"] = sum(1 for x in out if x.remarks.strip())
     return out, stats

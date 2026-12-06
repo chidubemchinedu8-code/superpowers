@@ -39,22 +39,49 @@ There is **no MLS and no RESO feed.** Do not add one back. The inventory comes
 from public listing sites, and the pipeline is built around what those sites
 actually publish.
 
-### What each source is for
+### Every public channel we can use
 
-Audited against Memphis, December 2026. Recorded here so nobody re-runs the
-dead ones.
+The full registry lives in `config/sources.public.json` — 25 channels, each with
+the URL pattern that works and the evidence that it works. A source is not
+"tested" until its pattern has been fetched at ZIP scope and a count recorded.
 
-| Source | URL pattern | Verdict |
+**Tier 1 — inventory with descriptions and a per-listing link:**
+
+| Source | Working URL | Result |
 |---|---|---|
-| **Redfin** | `redfin.com/zipcode/<ZIP>/filter/max-price=<N>k` | **Primary.** Carries days-on-market inline ("Listed 2 days"), the full remarks paragraph, and a stable per-listing URL — the three things a verified, dated row needs. |
-| **Homes.com** | `homes.com/memphis-tn/<ZIP>/under-<N>k/` | **Primary.** Deepest inventory (74 homes in 38108 under $100k vs Realtor's 18). Prints price drops and the assignment bans verbatim. |
-| **Xome** | `xome.com/realestate/tn/memphis/<ZIP>` | **Works.** Adds the auction/traditional split per ZIP. The *city* path is worthless — it returns national listings — so always go ZIP-scoped. |
-| **Foreclosure.com** | `foreclosure.com/listings/memphis-tn/` | **Works, richest channel.** 5,494 Memphis listings split by channel: bank-owned 344, shadow inventory 266, preforeclosure 410, sheriff sales 131, city-owned 1,186, auctions 256, short sales 93. Syndicates Hubzu/HUD/Fannie/Freddie, so it stands in for those sites. |
-| **Realtor.com** | `realtor.com/realestateandhomes-search/<ZIP>/type-single-family-home/price-na-<N>k` | **Works, but under-reports.** Fine for confirming a specific address; never treat its count as the market. Detail pages remain the best DOM source ("87 days on Realtor.com"). |
+| **Zillow** | `zillow.com/memphis-tn-<ZIP>/` + `searchQueryState` pinning `regionSelection` and `price.max` | **75 in 38108 under $100k.** The only source that flags **For sale by owner**, and it dates its price cuts and DOM. |
+| **Redfin** | `redfin.com/zipcode/<ZIP>/filter/max-price=<N>k` | 74 in 38108. DOM inline, full remarks, stable links. |
+| **Homes.com** | `homes.com/memphis-tn/<ZIP>/under-<N>k/` | Deepest index: 153 in 38106 under $100k where Realtor showed 27. |
+| **Realtor.com** | `.../realestateandhomes-search/<ZIP>/type-single-family-home/price-na-<N>k` | Thinnest. Best DOM on detail pages ("87 days on Realtor.com"). **Does not carry FSBO.** |
 
-**Failed — do not retry:** movoto, coldwellbankerhomes, century21, estately,
-point2homes, hudhomestore.gov, auction.com, `hubzu.com/realestate/tn/memphis`.
-Trulia ignores price filters; Zillow keeps dead listings.
+**Tier 2 — distinct channels:** Xome (`xome.com/realestate/tn/memphis/<ZIP>`,
+38 auction + 163 traditional in 38108) · Foreclosure.com
+(`foreclosure.com/listings/memphis-tn/`, 5,494 listings across bank-owned 344,
+shadow 266, preforeclosure 410, sheriff 131, city-owned 1,186, auction 256,
+short 93 — carries Hubzu/HUD/Fannie/Freddie).
+
+**Failed, recorded so they are not retried:** movoto, coldwellbankerhomes,
+century21, estately, point2homes, Trulia (ignores price filters), FSBO.com
+(ignores city filter, returns national), ForSaleByOwner.com (fetch refused),
+hudhomestore.gov, auction.com, `hubzu.com/realestate/tn/memphis`.
+
+### Two rules that came from getting it wrong
+
+**1. Never establish absence from one source.** A Realtor-only sweep marked 19
+TAKEs GONE. Realtor does not carry for-sale-by-owner. `2139 Lyon Ave` was in
+that GONE list while the inventory's own note read *"Live FSBO on Zillow at
+$22,000... Confirmed."* It is live today, FSBO, 31 days on market. Absence is
+only established across channels *capable* of carrying the listing — see
+`atl_deals/verify.py`, which refuses to return GONE unless an FSBO-capable
+source was checked.
+
+**2. A partial page proves nothing about absence.** A miss only counts when the
+search was exhausted. The same ZIP page that confirms 18 listings says nothing
+about the 57 it did not show, and treating the first chunk of a 75-result page
+as a search is how a verified-live listing gets declared dead a second time.
+
+The volume consequence: **16 of 18 listings seen live in 38108 today were not in
+the Realtor-built inventory at all.** That inventory is a sample, not the market.
 
 ### Capture, then parse
 

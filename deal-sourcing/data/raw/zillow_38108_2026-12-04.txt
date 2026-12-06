@@ -1,0 +1,171 @@
+# CAPTURE: zillow.com/memphis-tn-38108/?searchQueryState=...price.max=100000
+# 2026-12-04, chunk 0 + chunk 2 of 93. PARTIAL PAGE.
+# Site reported 75 results under $100k. This holds a sample, so it proves
+# presence (and FSBO flags) but NEVER absence.
+75 results
+
+- [$90,000](https://www.zillow.com/homedetails/4228-Grey-Rd-Memphis-TN-38108/42181429_zpid/)
+
+
+
+  - **4** bds
+  - **2** ba
+  - **1,314** sqft
+
+House for sale
+[4228 Grey Rd, Memphis, TN 38108](https://www.zillow.com/homedetails/4228-Grey-Rd-Memphis-TN-38108/42181429_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+2 days on Zillow
+
+- [$50,000](https://www.zillow.com/homedetails/2204-Clayton-Ave-Memphis-TN-38108/42157283_zpid/)
+
+
+
+  - **3** bds
+  - **2** ba
+  - **1,553** sqft
+
+House for sale
+[2204 Clayton Ave, Memphis, TN 38108](https://www.zillow.com/homedetails/2204-Clayton-Ave-Memphis-TN-38108/42157283_zpid/)
+
+THE HOME PARTNERS REALTY. Listing provided by MAAR
+
+More
+
+4 days on Zillow
+
+- [$215,000](https://www.zillow.com/homedetails/933-Barbara-Dr-Memphis-TN-38108/42177525_zpid/)
+
+
+
+  - **9** bds
+  - **4** ba
+  - **2,880** sqft
+
+For sale by owner
+[933 Barbara Dr, Memphis, TN 38108](https://www.zillow.com/homedetails/933-Barbara-Dr-Memphis-TN-38108/42177525_zpid/)
+
+More
+
+4 days on Zillow
+
+- [$55,000](https://www.zillow.com/homedetails/1444-Springdale-St-Memphis-TN-38108/42157226_zpid/)
+
+
+
+  - **2** bds
+  - **1** ba
+  - **1,222** sqft
+
+House for sale
+[1444 Springdale St, Memphis, TN 38108](https://www.zillow.com/homedetails/1444-Springdale-St-Memphis-TN-38108/42157226_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+2 days on Zillow
+
+- [$49,900](https://www.zillow.com/homedetails/1550-Oakwood-St-Memphis-TN-38108/42157937_zpid/)
+
+
+
+  - **3** bds
+  - **1** ba
+  - **1,241** sqft
+
+House for sale
+[1550 Oakwood St, Memphis, TN 38108](https://www.zillow.com/homedetails/1550-Oakwood-St-Memphis-TN-38108/42157937_zpid/)
+
+PROCESS REALTY SERVICES. Listing provided by MAAR
+
+More
+
+Large fenced in backyard
+
+- [$58,000](https://www.zillow.com/homedetails/1456-N-Hollywood-St-Memphis-TN-38108/42159254_zpid/)
+
+
+
+  - **2** bds
+  - **1** ba
+  - **912** sqft
+
+House for sale
+[1456 N Hollywood St, Memphis, TN 38108](https://www.zillow.com/homedetails/1456-N-Hollywood-St-Memphis-TN-38108/42159254_zpid/)
+
+KAIZEN REALTY, LLC. Listing provided by MAAR
+
+More
+
+Price cut: $2,000 (11/17)
+
+- [$22,000](https://www.zillow.com/homedetails/2139-Lyon-Ave-Memphis-TN-38108/42157412_zpid/)
+
+
+
+  - **2** bds
+  - **1** ba
+  - **817** sqft
+
+For sale by owner
+[2139 Lyon Ave, Memphis, TN 38108](https://www.zillow.com/homedetails/2139-Lyon-Ave-Memphis-TN-38108/42157412_zpid/)
+
+More
+
+31 days on Zillow
+
+- [$89,900](https://www.zillow.com/homedetails/962-Biggs-St-Memphis-TN-38108/42177538_zpid/)
+
+
+
+  - **4** bds
+  - **2** ba
+  - **1,506** sqft
+
+House for sale
+[962 Biggs St, Memphis, TN 38108](https://www.zillow.com/homedetails/962-Biggs-St-Memphis-TN-38108/42177538_zpid/)
+
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+
+More
+
+Tile and laminate floors
+
+- [$75,000](https://www.zillow.com/homedetails/1633-Orr-St-Memphis-TN-38108/42160272_zpid/)
+
+
+
+  - **2** bds
+  - **1** ba
+  - **825** sqft
+
+House for sale
+[1633 Orr St, Memphis, TN 38108](https://www.zillow.com/homedetails/1633-Orr-St-Memphis-TN-38108/42160272_zpid/)
+
+BEST REAL ESTATE COMPANY. Listing provided by MAAR
+
+More
+
+Price cut: $7,000 (11/15)
+
+- [$60,000](https://www.zillow.com/homedetails/2469-Dexter-Ave-Memphis-TN-38108/42159112_zpid/)
+
+
+
+  - **3** bds
+  - **1** ba
+  - **1,147** sqft
+
+House for sale
+[2469 Dexter Ave, Memphis, TN 38108](https://www.zillow.com/homedetails/2469-Dexter-Ave-Memphis-TN-38108/42159112_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+Price cut: $5,000 (11/21)

@@ -205,4 +205,87 @@ Lot ready to be developed. Just drive by.
 class ParserDispatchTest(unittest.TestCase):
     def test_unknown_prefix_is_an_error_not_a_silent_zero(self):
         with self.assertRaises(ValueError):
-            ip.parse_capture("data/raw/zillow_38108_2026-12-04.txt")
+            ip.parse_capture("data/raw/movoto_38108_2026-12-04.txt")
+
+
+class ZillowParseTest(unittest.TestCase):
+    """Zillow is the only source that flags for-sale-by-owner.
+
+    That flag is not cosmetic: with no listing broker there is no broker-written
+    "no assignable offers" in the remarks, so the FSBO pool is where an
+    assignment is most likely to survive. It is also the channel that Realtor
+    and Homes.com cannot see at all.
+    """
+
+    LIVE = """- [$22,000](https://www.zillow.com/homedetails/2139-Lyon-Ave-Memphis-TN-38108/42157412_zpid/)
+
+
+
+  - **2** bds
+  - **1** ba
+  - **817** sqft
+
+For sale by owner
+[2139 Lyon Ave, Memphis, TN 38108](https://www.zillow.com/homedetails/2139-Lyon-Ave-Memphis-TN-38108/42157412_zpid/)
+
+More
+
+31 days on Zillow
+"""
+
+    def test_reads_fsbo_flag_dom_and_link(self):
+        li = ip.parse_zillow(self.LIVE)[0]
+        self.assertTrue(li.fsbo)
+        self.assertEqual(li.dom, 31)
+        self.assertEqual(li.ask, 22000)
+        self.assertEqual(li.sqft, 817)
+        self.assertIn("2139", li.url)
+
+    def test_fsbo_listing_is_not_assignable_to_be_assumed_blocked(self):
+        # No remarks text at all: the screen must say unknown, not "clean".
+        li = ip.parse_zillow(self.LIVE)[0]
+        self.assertIsNone(screen_remarks(li.remarks)["assignable"])
+
+    def test_price_cut_is_captured_with_its_date(self):
+        text = """- [$58,000](https://www.zillow.com/homedetails/x_zpid/)
+
+
+
+  - **2** bds
+  - **1** ba
+  - **912** sqft
+
+House for sale
+[1456 N Hollywood St, Memphis, TN 38108](https://www.zillow.com/homedetails/x_zpid/)
+
+More
+
+Price cut: $2,000 (11/17)
+"""
+        li = ip.parse_zillow(text)[0]
+        self.assertEqual(li.price_cut, "$2,000 on 11/17")
+        self.assertFalse(li.fsbo)
+
+    def test_land_listing_is_flagged_and_gets_no_living_area(self):
+        text = """- [$9,000](https://www.zillow.com/homedetails/y_zpid/)
+
+
+
+  - **0** bds
+  - **0** ba
+  - **4,356** sqft
+
+Lot / Land for sale
+[120 Dover St, Memphis, TN 38108](https://www.zillow.com/homedetails/y_zpid/)
+"""
+        li = ip.parse_zillow(text)[0]
+        self.assertEqual(li.sqft, 0)
+        self.assertTrue(any("NON_SFR" in n for n in li.notes))
+
+
+class MultiSourceMergeTest(unittest.TestCase):
+    def test_listings_for_records_every_site_that_carried_it(self):
+        a = ip.Listing(address="1550 Oakwood St", zip="38108", ask=49900, source="redfin")
+        b = ip.Listing(address="1550 Oakwood St", zip="38108", ask=49900, source="zillow")
+        merged, _ = ip.merge([a, b])
+        self.assertEqual(merged[0].listings_for, "zillow|redfin")
