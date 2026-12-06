@@ -141,3 +141,44 @@ ACTIVE rows citywide: 38 -> 55. Rows: 481 -> 502.
 - 38134 has 8 rows and zero. 38119 has 7 and zero.
 - Still need a real transactional funding quote for FundingTerms.
 - Still need 1571 Jackson Ave pricing from Harris & Harris.
+
+## T11 - 38116, 38134 and 38119 walked. DONE 2026-12-04
+- 38116: 22 rows / zero verified -> 29 rows / 7 confirmed active.
+  Best: 1785 Homedale $99,900 (TWO units under one roof: 3bd/2ba main
+  plus a 1bd/1ba guest suite with kitchenette and no interior access,
+  roof 2-3 yrs, two newer condensers), 5423 Lexie $74,900 (cut three
+  times in six months from $94,900), 1619 Buxton $87,900 (brick,
+  structurally sound, cosmetics only - the fair-condition tier),
+  5332 Millbranch $95,000, 1640 Buxton $74,900, 1011 Haledale $120,000.
+  Flagged not_assignable: 2091 and 2097 Wooden Heart, 885 Blanchard,
+  5246 Lochinvar (sold 10/13/26 for $45,000, now $79,900).
+  FLAG: 890 Craft Rd sqft conflicts 1,100 (our row) vs 2,999 (Zillow).
+- 38134: 8 rows / zero verified -> 15 rows / 5 active. SIX of 15 are
+  condos (Bartlett Highlands, Quail Valley, Crompton). Real houses:
+  5191 Orangewood $49,900 for 1,802sf (BEST IN FILE - only $1,380
+  short of break-even on assignment), 2892 Clearwood $68,800,
+  2180 Henrietta $95,000, 2166 Thomas $110,000 on 0.73 ACRES.
+- 38119: 7 rows / zero verified -> FIVE of seven are condos (Yorkshire
+  Gardens units 5718/5726 Quince, Chatham Village units 1220
+  Chamberlain/1228 Bristol, 2976 Kin Cv). Zero houses confirmed active.
+
+BIG FINDING: condo contamination. 17 units citywide were being screened as
+houses. All marked not_sfr. 38119 is essentially not a house market at all.
+
+HONEST RESULT: nothing in these three ZIPs clears the 70 percent rule. 38116
+tops out at PASS. 38134 and 38119 are largely DEAD. These are retail-priced
+owner-occupant markets. Reporting that is the correct outcome - inventing a
+TAKE here would be worse than saying no.
+
+Rows 502 -> 516. Active 55 -> 67. DEAD 30 -> 47.
+
+## T12 - Next block (not started)
+- 402 of 516 rows still unverified.
+- Largest unverified: 38108 55, 38118 51, 38114 47, 38106 38, 38127 33,
+  38111 28, 38109 26.
+- 38115 has 20 rows and 1 verified. 38122 has 16 and 1.
+- 38134 needs 5191 Orangewood confirmed as a real house at $49,900 - that
+  single phone call is the highest-value action outstanding.
+- 890 Craft Rd sqft must be resolved.
+- Still need a real transactional funding quote for FundingTerms.
+- Still need 1571 Jackson Ave pricing from Harris & Harris.
