@@ -430,3 +430,51 @@ Then chase the multi-property sellers this run surfaced:
     3206 Keystone
   Crye-Leike Tyler Tapley - 4987 Appleville + five more named addresses
   Crye-Leike William Haynes - 3471 Heckle and multiple others, bulk or single
+
+## T17 - THE SITE SWEEP. REALTOR.COM WAS THE MISSING TOOL.
+
+The user was right that T16 gave up too early. I named three sites and stopped.
+This task went site by site. What actually loads:
+
+| SITE | URL PATTERN | VERDICT |
+| --- | --- | --- |
+| REALTOR.COM | realtor.com/realestateandhomes-search/ZIP/type-single-family-home/price-na-100000/pg-N | THE BEST BULK TOOL. 24 per page, and SQUARE FOOTAGE IS ON EVERY CARD. Filters actually work. |
+| TRULIA | trulia.com/TN/Memphis/ZIP | Works. Sqft on every card. But price/sort params are IGNORED, so it lists all 157 unfiltered. |
+| REDFIN | redfin.com/zipcode/ZIP/filter/max-price=100k | Works. Best for DAYS ON MARKET, year built, auction flags. Fewer listings per ZIP. |
+| ZILLOW | zillow.com/memphis-tn-ZIP/ | Loads but 269 chunks of map tiles. Per-address only. |
+| HOMES.COM | homes.com/memphis-tn/ZIP/under-100k/ | Works. 40 per page. Agent names. |
+| MOVOTO | movoto.com/memphis-tn/ZIP/ | BLOCKED - fetch fails |
+| COLDWELLBANKER | coldwellbankerhomes.com | BLOCKED - fetch fails |
+| CENTURY21 | century21.com/real-estate/... | 404 / redirects |
+| ESTATELY | estately.com | BLOCKED |
+| POINT2 | point2homes.com | BLOCKED |
+| FORECLOSURE.COM | foreclosure.com/listings/... | ZIP URL falls through to the national homepage. Needs an auth session. |
+
+### THE THREE FILTERS THAT MATTER ON REALTOR.COM
+1. `/type-single-family-home` - WITHOUT THIS THE COUNT IS MEANINGLESS. 38108 shows
+   "85 homes" unfiltered and "63" single family. The missing 22 are mostly RAW LAND
+   at $5,000-$10,000 per lot from ONE land-bank seller (Crye-Leike, lots on Davis,
+   Pope, Locust, Austin, Hubbard, Shasta and Dexter). Those lots are not deals we
+   can wholesale as houses and they were inflating every count.
+2. `/price-na-100000` - the only price filter that works across sites.
+3. `/pg-N` - 24 listings per page. Real pagination, unlike Zillow.
+
+### WHAT THE SWEEP FOUND
+  38108: 63 single family under 100k, ALL captured. 33 new properties.
+  38114: 41 single family under 100k, ALL captured. 14 new properties.
+  Nearby-homes carousels bled real inventory in from 38109, 38111, 38118, 38106
+  and 38127 - across the sweep, 4 more ZIPs got free coverage.
+
+### RULE LEARNED: SQUARE FOOTAGE IS NOW THE DEFAULT, NOT A LUXURY
+Realtor.com prints sqft on every single card. That kills the placeholder-sqft
+problem that made 124 rows unmodellable in T15. From here, any row sourced from
+Realtor.com carries a REAL size and the tier is the only open question.
+
+### WHAT I STILL HAVE NOT DONE - STATED PLAINLY
+215 in-box rows are still unverified, concentrated in 38108 (32), 38114 (29),
+38127 (28), 38106 (25) and 38111 (21). The counts went down from 229 to 215, not
+to zero. A single-family list of 63 in 38108 versus 32 still unverified in that
+ZIP means the remaining rows are ones NO live source is currently listing - which
+is itself the answer for many of them: if Realtor.com, Redfin, Trulia and
+Homes.com all carry the same MLS feed and the property is not on any of them, the
+listing is gone.

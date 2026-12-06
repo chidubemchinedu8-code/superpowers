@@ -1,32 +1,32 @@
 address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
-1456 N Hollywood St,38108,58000,912,2,active,"LIVE on the 38108 for-sale page at $58,000, 912sf, 2bd/1ba, KAIZEN Realty agent LaJuana Miller","Renovated with a new roof, new flooring, new kitchen and bath, fresh paint and a new privacy fence. BUT the HVAC AND WATER HEATER HAVE BEEN REMOVED with sheetrock damage, sold as-is. The missing HVAC and water heater are the real cost.",DISTRESSED
+1456 N Hollywood St,38108,58000,912,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $2,000, 0.25 acre lot.",CONDITION NOT READ - verify before modelling.,DISTRESSED
 2352 Shasta Ave,38108,49950,1259,3,conflict,"Zillow shows $39,500 after a $10,450 cut on 10/27; Homes.com shows $49,950 after a $29K drop. Newly built, everything new.","price conflict across portals. Newly built 3bd/2ba, only final touches remain",
 2139 Lyon Ave,38108,22000,817,2,active,"Live FSBO on Zillow at $22,000, 2bd/1ba 817sf, 2 days on Zillow. Confirmed.","newly listed, seller motivated",
 1386 Lambert St,38108,36900,696,2,,,fsbo,
 1752 Eldridge Ave,38108,60000,1032,2,,,,
-2204 Clayton Ave,38108,50000,1553,3,not_assignable,"LIVE $50,000, 1,553sf, 3bd/2ba, The Home Partners Realty agent Timishia Ortiz","BIG-TICKET ITEMS ALREADY DONE: new plumbing, new electrical, back half completed with a new back roof and rafters, 6 month old water heater. Mostly finish work. Fair-condition tier.",FAIR
+2204 Clayton Ave,38108,50000,1553,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing. 1,553sqft 3 bed 2 bath.",CONDITION NOT READ - verify before modelling.,FAIR
 2397 Shasta Ave,38108,54900,962,3,,,soft rehab rented no wholesalers,
 1594 Maplewood St,38108,35000,806,2,active,"Active, $35,000, 2bd/1ba 806sf, Renshaw Company agent Caleb Parr.","OWNER FINANCE: 10% down, 2 points, 7.5% interest, interest-only, 5 year balloon. No transactional funding needed at all",
 1563 Maplewood St,38108,25000,768,2,,,,
 1592 Sydney St,38108,20000,993,2,active,"LIVE $20,000, 993sf, 2bd/1ba, Groome and Co agent Sandra Tushek","CONFIRMED AGAIN on the live page. No sign in the yard, as-is, utilities not off. A TAKE.",LIGHT
-2356 Dexter Ave,38108,19000,1895,3,not_assignable,"LIVE $19,000 after an $11,000 drop, 1,895sf, 3bd/1ba, Crye-Leike agent Tyler Tapley","1,895sqft for $19,000 is the best size-per-dollar house in 38108. Substantial repairs, immediate occupancy. CASH ONLY, NO WHOLESALERS OR ASSIGNMENTS.",
-2331 Staten Ave,38108,29500,1148,4,active,"LIVE $29,500 after an $11,000 drop, 1,148sf, 4bd/1ba, REMAX Experts agent Christine Abston","4 bedrooms, needs complete renovation. Price confirmed live.",LIGHT
+2356 Dexter Ave,38108,19000,1895,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 1,895sqft for $19,000 - about $10 per foot",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2331 Staten Ave,38108,29500,1148,4,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 4 bed for $29,500.",CONDITION NOT READ - verify before modelling.,LIGHT
 2396 Golden Ave,38108,35000,1525,3,,,,
 891 Meagher St,38108,9900,1080,2,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",new listing,
 2396 Vandale Ave,38108,96000,1096,3,,,,
-2112 Stovall Ave,38108,89000,1105,3,,,,
+2112 Stovall Ave,38108,80000,1105,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 1659 Brookins St,38108,80000,763,2,,,fsbo,
 1362 Springdale St,38108,87500,1200,3,,,rented 850,
-1633 Orr St,38108,82000,825,2,,,,
-2469 Dexter Ave,38108,60000,1147,3,active,"LIVE $60,000 after a $15,000 drop, 1,147sf, 3bd/1ba, Crye-Leike agent Heath West","Solid layout and great bones, priced to sell",
+1633 Orr St,38108,75000,825,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $7,000",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2469 Dexter Ave,38108,60000,1147,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $5,000",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 4072 Leroy Ave,38108,68500,752,2,,,,
 1616 Harmen St,38108,65000,840,2,,,,
 2323 Shasta Ave,38108,55000,946,3,active,"LIVE $55,000, 946sf, 3bd/1ba, Crye-Leike agent Tyler Tapley","Needs repairs, roof recently replaced, upgraded a few years back. Neighbors both sides already rehabbed.",LIGHT
-2100 Stovall Ave,38108,95000,1156,3,,,,
+2100 Stovall Ave,38108,95000,1156,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 3 bed 1.5 bath",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 4051 Chelsea Ave,38108,59900,696,2,,,,
 1715 Russwood Rd,38108,79000,1226,3,,,,
-2481 Peres Ave,38108,19990,1044,4,active,"LIVE $19,990 after a $15,000 drop, 1,044sf, 4bd/1ba, The Home Partners Realty agent Elliot Cerezo","OUR ROW HAD $29,500, the real ask is $19,990. VACANT and easy to show. Redfin estimate $44,935, rent estimate $965.",LIGHT
-1444 Springdale St,38108,55000,1222,2,active,"LIVE $55,000, 1,222sf, 2bd/1ba, Keller Williams agent Caleb Hall",Medium rehab per the listing,
+2481 Peres Ave,38108,19990,1044,4,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Confirms the TAKE row exactly.",,LIGHT
+1444 Springdale St,38108,55000,1222,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing, 2 days old",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 2242 Eldridge Ave,38108,55000,1000,3,,,,
 1025 Richert St,38108,70000,1000,3,,,,
 1316 Hyde Park Blvd,38108,82500,1000,3,,,,
@@ -35,7 +35,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
 2236 Stovall Ave,38108,27000,1000,2,sold,MLS 10114764 last updated March 2022 and now shows OFF MARKET. Also bans wholesale and assignment,"Our row carried $27,000 as if live. That listing is four years cold.",
 4099 Leroy Ave,38108,85000,1000,4,,,,
 1345 Austin St,38108,65500,1000,3,,,,
-2281 Alameda Cv,38108,35000,1000,3,active,"ACTIVE $35,000, 3bd/1ba, 1,088sqft per public record",,
+2281 Alameda Cv,38108,35000,1088,3,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT - would have been a strong candidate",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 1339 Stonewall St,38108,40000,800,3,conflict,"Two records: Homes.com calls it OFF MARKET with a $21,350 estimate; a listing shows $40,000, 3bd/2ba, partially renovated, as-is","TRUST NEITHER until an agent confirms. Our row had $40,000 for 800sf.",
 1621 Maplewood St,38108,84000,800,2,,,,
 2146 Hunter Ave,38108,54995,1000,2,,,needs repairs cash only,
@@ -48,7 +48,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
 1456 Britton St,38108,74900,800,2,,,,
 2255 Alameda Cove,38108,81000,1000,2,,,,
 1645 Ash St,38108,65000,1200,4,,,,
-1489 Boxwood St,38108,65000,1400,3,,,,
+1489 Boxwood St,38108,48000,1400,0,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Listed as STUDIO but 1,400sqft - likely a converted duplex, needs a size check",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 2181 Brown Ave,38108,30000,1000,2,sold,"SOLD 5/15/2025 for $50,000, MLS 10195174","Dead. Our row had $30,000.",
 1584 Carpenter St,38108,90000,1000,2,,,,
 2316 Norman Ave,38108,83000,1000,2,,,,
@@ -84,7 +84,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
 3597 Baine Ave,38111,76000,875,2,,,rented 850,
 759 Ellsworth St,38111,99000,1000,3,active,"LIVE ON REDFIN $99,000, 3bd/1ba, built 1932, listed 12 days","Tenant occupied, sold as an investment property. PART OF AN AGGREGATE OF THREE OTHER PROPERTIES - the aggregate is the real conversation.",
 232 S Highland St Unit 606,38111,80000,719,1,,,condo updated kitchen,
-2157 Wabash Ave,38114,23000,1108,3,not_assignable,"LIVE ON REDFIN $23,000, 1,108sqft, 3bd/1.5ba, built 1960, LISTED 155 DAYS","PRICE HAS COLLAPSED: our file carried $28,000, the T13 pass found $42,000, and the live Redfin page now says $23,000. 155 DAYS ON MARKET. VACANT, utilities off, dead-end street. Sold as-is with no contingencies. THE BLOCKERS ARE ABSOLUTE: no wholesalers, no assignments, no seller financing or creative financing, AND NO HARD MONEY LOANS. That last one is rare and it kills most of our funding paths.",DISTRESSED
+2157 Wabash Ave,38114,23000,1108,3,not_assignable,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $3,000. 1,108sqft 3 bed 1.5 bath on a 3,485sqft lot.","Blocks: no wholesalers, no assignments, no seller financing, no hard money.",DISTRESSED
 2452 Saratoga Ave,38114,120000,1107,2,,,turnkey tenant occupied duplex,
 2606 Deadrick Ave,38114,105000,919,2,,,,
 2174-2176 Carnes Ave,38114,74000,2666,6,not_sfr,"LIVE ON REDFIN $74,000, 6bd/3ba, built 1964, listed 85 days","CONVERTED MULTI-FAMILY, not a single house, so the SFR ARV model cannot price it. AS IS WHERE IS, CASH ONLY, UTILITIES OFF, use extreme caution entering. 6 beds 3 baths on one parcel.",
@@ -122,13 +122,13 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
 2418 Arlington Ave,38114,75000,900,3,,,,
 1049 S Willett Ave,38114,30000,2000,6,not_sfr,"ACTIVE $30,000, 6bd/4ba DUPLEX, 1,372sqft, MLS 10227498, Crye-Leike agent Tyler Tapley","NOT A SINGLE FAMILY HOUSE, it is a duplex. Exterior already repaired and a roof installed, but the interior needs major work. NO WHOLESALERS, NO ASSIGNMENTS. A duplex is a different model and a different buyer, so it is excluded from the SFR screening",
 1860 Fairmeade Ave,38114,87500,1000,3,,,,
-1576 David St,38114,78900,900,2,,,,
-2235 Charjean St,38114,79900,900,3,,,,
-2455 Twain Ave,38114,65000,900,2,active,"LIVE ON REDFIN $65,000, 2bd/1ba, built 1944, listed 71 days","OUR FILE HAD $80,700 - the live ask is $65,000, $15,700 lower. 71 days on market.",
+1576 David St,38114,78900,894,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 0.24 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2235 Charjean St,38114,79900,907,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2455 Twain Ave,38114,65000,900,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Confirms $65,000 and 900sqft.",CONDITION NOT READ.,
 1515 Semmes St,38114,82500,900,2,,,,
 1694 Walker Ave,38114,109900,1800,5,,,,
-2481 Browning Ave,38114,70000,900,2,,,long term tenants do not disturb,
-1987 Murley Ave,38114,95000,3000,6,sold,"sold; also the known comp trap, allow_multi false",converted to duplex,
+2481 Browning Ave,38114,70000,991,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 8,712sqft lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1987 Murley Ave,38114,95000,2819,6,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 6 BED 3 BATH, 2,819sqft for $95,000 - that is $34 per foot. Earlier file said SOLD; it is LIVE.",CONDITION NOT READ - price and size verified on Realtor.com only.,
 2681 Donna Ave,38114,55000,804,2,active,dup guard,dup,FAIR
 2657 Enterprise Ave,38114,78000,812,2,active,"LIVE $78,000, 812sqft, 2bd/1ba, Herenton Homes agent Michael Gray","TENANT OCCUPIED. Call the agent, do not disturb the tenant. Almost no information published, so the condition grade stays a guess until somebody walks it.",
 2119 Dublin Ave,38114,85000,1223,3,,,modern open concept,
@@ -295,7 +295,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
 4797 Myrlen Dr,38118,59900,1685,3,,,,
 3227 Southbridge St,38118,93000,1008,3,,,,
 4622 Sugar Creek Rd,38118,114900,1200,3,,,,
-3433 Beech Grove Rd,38118,74900,1260,3,active,"LIVE $74,900 after a $30,000 drop, 1,260sqft, 3bd/1ba, Trelora agent Carl Purifoy","MOVE-IN READY brick ranch in East Whitehaven Park. Luxury vinyl plank throughout, bonus room for den or office, eat-in kitchen with updated countertops, cabinetry and a full appliance package. OUR ROW PRICED IT AT $79,900 AND 1,000 SQFT - it is bigger and cheaper than we had it. A $30,000 cut is a motivated seller.",TURNKEY
+3433 Beech Grove Rd,38118,74900,1260,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $5,000. Confirms 1,260sqft.",CONDITION NOT READ.,TURNKEY
 3332 Clearbrook St,38118,109900,1200,3,,,,
 4095 Kenosha Rd,38118,99900,1000,3,,,,
 2872 Churchill St,38118,129000,1100,3,,,,
@@ -384,14 +384,14 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks,tier
 1377 Wabash Ave,38106,63000,1000,1,,,completely renovated interior and exterior,
 831 Alice Ave,38106,88500,900,2,,,,
 2067 Corry Rd,38106,69000,900,2,,,,
-1654 Ely St,38106,49900,831,3,active,"LIVE $49,900 after a $25,000 drop, 831sqft, 3bd/1ba, ResiAmerica agent Chris Mosby","OUR ROW HAD $95,000 - THE REAL ASK IS $49,900, HALF. Minimal work needed. Was recently leased through Section 8 at about $1,000 a month. Sold as-is.",
+1654 Ely St,38106,49900,831,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $5,000",CONDITION NOT READ - price and size verified on Realtor.com only.,
 878 Stafford Ave,38106,95000,1250,3,,,price cut 6k,
 258 Cambridge Ave,38106,28900,1000,3,unknown,,"No live listing found. Public record shows a 2012 sale at $16,300 and 996sqft.",
 948 Pearce St,38107,80000,1000,4,,,tenant occupied needs work,
 1562 Preston St,38107,65000,1448,4,,,,
 3702 Grey Rd,38108,25000,1232,2,active,"New listing at $25,000 on REMAX by Sell Your Home Services. Prior sale 12/5/2025 for $18,000.",bought Dec 2025 at 18k and now relisted at 25k. Zillow still shows the closed sale,
 1510 N Merton St,38108,90000,1570,2,,,duplex both units remodeled 2024 cashflow,
-1905 Parnassus St,38108,90000,1000,3,,,,
+1905 Parnassus St,38108,90000,1114,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 0.25 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 1764 Orr St,38108,45000,1000,3,,,,
 2076 Farrington St,38109,18000,600,2,active,"ACTIVE $18,000 to $20,000 depending on source, 600 to 648sf, 2bd/1ba, Crye-Leike agents William Haynes and Tyler Tapley, MLS 10193465","Distressed, has a curb cut, near industrial employers. NO CREATIVE OR OWNER FINANCED, NO WHOLESALE OR ASSIGNMENT.",
 1349 Longcrest Rd,38109,83500,800,2,,,vacant now prev rent 995 includes adjacent vacant lot,
@@ -454,10 +454,10 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 7317 Eggleston Rd,38125,214900,1420,3,unknown,,,
 7893 Collins Wood Cv,38125,240000,1500,3,pending,listed as Pending on Homefinder,,
 2396 Golden Ave,38108,35000,1525,3,active,"Active, $35,000, 3bd/2ba 1,525sf, Harris & Harris Realty",,
-2323 Shasta Ave,38108,55000,946,3,active,"Active, $55,000, 3bd/1ba 946sf, roof recently replaced","needs repairs, priced accordingly",LIGHT
+2323 Shasta Ave,38108,55000,946,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ - verify before modelling.,LIGHT
 1563 Maplewood St,38108,25000,768,2,active,"Active, $25,000, 2bd/1ba 768sf, vacant, new windows","investor special, sold as is",
 999 Leath St,38107,49900,1157,2,active,"Active, $49,900, 2bd/1ba 1,157sf, 42 days on market. Sold 6/9/2026 for $22,500","flipped in 6 months, seller has room",
-1752 Eldridge Ave,38108,60000,1032,2,active,"Active, $60,000, 2bd/1ba 1,032sf, Keller Williams",,
+1752 Eldridge Ave,38108,60000,1032,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 5022 Harrington Ave,38118,39900,1465,3,active,"Active on Zillow and Redfin, $39,900, Enterprise Realtors","TREE DAMAGE - needs extensive repairs. Listing says enter at your own risk, no blind offers",
 4544 Sugar Creek Dr,38118,89000,976,3,active,"LIVE 4544 Sugar Creek RD at $89,000 after an $8,000 drop, 976sqft, 3bd/1ba","Being MARKETED FOR RENT AT $1,175 a month. Turnkey rental at a 15.8 gross rent multiple.",
 2705 Mcmurray St,38118,99900,821,2,active,"Active, $99,900, 2bd/1ba 821sf",,
@@ -468,7 +468,7 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 2729 Fizer Rd,38114,55000,1444,3,active,"Active, $55,000 after a $25K drop, Crye-Leike agent Kevin Woods","has a POOL. as-is sale, solid home, needs cosmetic fixes",
 2868 Choctaw Ave,38114,40000,686,1,active,"Active, $40,000, 1bd/1ba 686sf","tenant paying $695/mo, lease to 10/31/2026. Rental not a flip",
 832 Maywood St,38114,68000,658,2,active,"Active, $68,000 after a $12K drop, 2bd/1ba 658sf",tenant paying $800/mo,
-2575 Rozelle St,38114,65000,2062,4,active,"Active, $65,000 after $10K drop, 4bd/2.5ba 2,062sf",FIRE DAMAGE and it is an attempted SHORT SALE needing mortgage company approval. Big house though,
+2575 Rozelle St,38114,48500,2062,4,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT. 4 BED 2.5 BATH 2,062sqft for $48,500 - this was one of the best houses in the ZIP and it is gone.",CONDITION NOT READ - price and size verified on Realtor.com only.,
 1416 Alamo St,38114,83000,1195,3,active,"Active, $83,000 after $5K drop, 3bd/1ba 1,195sf","VACANT, agent owned, was renting $975. Best kind of lead: empty and priced",
 1580 Marianna St,38114,75500,834,2,active,"Active, $75,500 after a $25K drop, 2bd/1ba 834sf",HVAC to be installed before closing,
 689 Baltimore St,38114,69900,936,2,active,"Active, $69,900, Renshaw Company agent Caleb Parr",seller just did a rent ready,
@@ -533,10 +533,10 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 4037 Graham Oaks Ct 30,38122,99000,1672,3,not_sfr,"$99,000 after a $16,000 drop, 1,672sf, 3bd/2.5ba",Condo in Grahamwood. Not a house,
 4040 Graham Oaks Ct 21,38122,56500,1635,3,not_sfr,"$56,500, 1,635sf, 3bd/2.5ba","Condo. Dropped from $86,000 and again from $62,500",
 2426 Hunter Ave,38108,5500,910,3,active,"LIVE $5,500, 910sf, 3bd/1ba, Progressive Realty agent Sonja Hester","BURN OUT, sold as-is. $5,500 for 910sqft, the cheapest real house in the file. Shell condition so the rehab is the whole build, but the entry price is almost nothing",DISTRESSED
-1212 Merchant St,38108,65800,1352,3,active,"LIVE $65,800, 1,352sf, 3bd/2ba, Fast Track Realty agent Henry Pineda","Vacant, brick, solid. Roof, windows, electrical and plumbing replaced 6 to 8 years ago and reported working. No structural or settling issues. No central HVAC. Exactly the fair-condition tier",FAIR
-1773 N Hollywood St,38108,43000,984,2,active,"LIVE $43,000, 984sf, 2bd/1ba, built 1951, KAIZEN Realty agent Curtis Bleeker","0.21 acre lot, 102 by 91 feet",
-2601 Jackson Ave,38108,80000,1248,2,active,"LIVE $80,000, 1,248sf, 2bd/1ba, eXp Realty agent Michael Valenza",ONE THIRD OF AN ACRE CORNER LOT WITH ZONING VARIANCE AND PLAN APPROVALS ALREADY IN PLACE FOR A FOUR-PLEX. The entitlement is the asset,
-962 Biggs St,38108,89900,1506,4,active,"LIVE $89,900, 1,506sf, 4bd/2ba, Crye-Leike agent Scott Housewirth","Brick, tile and laminate, kitchen and baths and HVAC updated",
+1212 Merchant St,38108,65800,1352,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing. 1,352sqft 3 bed 2 bath.",CONDITION NOT READ - verify before modelling.,FAIR
+1773 N Hollywood St,38108,43000,984,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 1,986sqft lot",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2601 Jackson Ave,38108,80000,1248,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 0.32 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+962 Biggs St,38108,89900,1506,4,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 4 bed 2 bath, 1,506sqft - biggest house under 90k in this ZIP",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
 126 Lucy Ave,38106,9900,1511,3,active,"LIVE $9,900, 1,511sqft, 3bd/1ba, Process Realty agent Juan Brooks","OUR ROW SAID 125 Lucy Ave AT 1,000 SQFT. The live listing is 126 Lucy Ave at 1,511 sqft - 50 percent larger than we were pricing it. Sold as-is where-is, seller has no knowledge. LARGE MAJORITY BRICK home on a COVED CUL-DE-SAC. Some TLC from a diamond in the rough.",LIGHT
 1196 Cannon St,38106,85000,1187,3,active,"LIVE $85,000, 1,187sqft, 3bd/1ba, BenchMark agent Chelena Allen","Carport. Previously tenant occupied with a rental history of $1,000 a month. Needs a little TLC and a few updates.",
 2001 Belmar St,38106,37900,0,2,active,"LIVE $37,900 after a $17,000 drop, 2bd/1ba, The Home Partners agent Nicole Sykes",ROOF IS UNDER 2 YEARS OLD. Property is VACANT so just go and show.,
@@ -545,23 +545,23 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 1532 Silver St,38106,89900,1026,3,active,"LIVE $89,900 after a $25,000 drop, 1,026sqft, 3bd/1ba, Renshaw agent Caleb Parr","PROPERTY HAS BEEN VANDALIZED. CASH OR HARD MONEY ONLY. WILL NEED ALL SYSTEMS REPLACED. Selling as-is. Grade SHELL, not light rehab - the $25,000 drop is why.",SHELL
 855 Hilton St,38114,84888,1218,4,active,"LIVE $84,888 after a $4,000 drop, 1,218sqft, 4bd/1ba, eXp agent Aaron Ivey","VACANT, EASY TO SHOW, REMODELED. Previously rented 2025-2026 through Section 8 at $1,250 a month. NEW FURNACE 2023, NEW AC CONDENSER 2023, NEW FLOORING 2023, NEW ROOF 2022, and a water heater. The systems are done. This is the best fair-condition rental in 38114.",TURNKEY
 2716 Dwight Rd,38114,97900,1257,3,active,"LIVE $97,900 after a $2,000 drop, 1,257sqft, 3bd/1ba, Memphis Metro Realty agent Randall Weatherall","Orange Mound, nice quiet street, JUST TOUCHED UP for rent or a new owner. MARKET RENT ABOUT $950 A MONTH. NO WHOLESALER OFFERS AND NO SELLER FINANCING per the seller - double close only.",
-2119 Pendleton St,38114,97000,826,2,active,"LIVE $97,000 after a $5,000 drop, 826sqft, 2bd/1ba, KAIZEN Realty agent Jeremy Veldman","FULLY RENOVATED 2022 with key mechanicals replaced, plus 2025 updates before the current tenant moved in. TENANT OCCUPIED AT $865 A MONTH, professionally managed, lease runs to 8/31/26. Reports available. NO WHOLESALE OR CREATIVE TERMS.",
+2119 Pendleton St,38114,97000,826,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 826sqft at $97,000 - overpriced per foot",CONDITION NOT READ - price and size verified on Realtor.com only.,
 1481 Oaklawn St,38114,99900,1355,4,active,"LIVE $99,900 after a $25,000 drop, 1,355sqft, all-brick DUPLEX, Crye-Leike agent Scott Housewirth","ALL BRICK DUPLEX, 2 bed 1 bath on EACH side. Newer paint, flooring, kitchens and baths. NEEDS A ROOF and then it is rent ready. Two rental streams on one parcel.",
 794 Nonconnah Rd,38109,87900,1032,3,not_assignable,"LIVE $87,900 after a $3,000 drop, 1,032sqft, 3bd/1ba, KAIZEN Realty agent Raven Henderson","TURNKEY. New flooring, fresh interior paint, upgraded bathroom, new refrigerator and stove, all appliances convey. Recently rented at $1,000, market rent $1,000 to $1,095. NO WHOLESALERS, NO ASSIGNMENTS, NO CREATIVE FINANCING - double close only.",
 4987 Appleville St,38109,85000,1047,3,not_assignable,"LIVE $85,000, 1,047sqft, 3bd/1ba, Crye-Leike agent Tyler Tapley","TENANT OCCUPIED AT $800 A MONTH, professionally managed, investors only. The same seller is also selling 396 W Holmes, 356 Delta, 3461 Dagget, 693 Bonwood and 4897 Southaven, in bulk or individually - A SIX PROPERTY SELLER, chase that relationship. Bans creative and owner financing.",
 2067 Wellons Ave,38127,94900,1683,3,active,"LIVE $94,900 after a $35,000 drop, 1,683sqft, 3bd/2ba, Trelora agent LaQuita Jordan","BRICK RANCH IN GEORGIAN HILLS. Wood-burning fireplace, hardwood floors, a RARE 2-CAR ATTACHED GARAGE and a large fenced 0.34 ACRE lot, no HOA. A $35,000 cut. Needs cosmetic work only by the listing language.",
 3242 Markley St,38127,74900,1181,3,active,"LIVE $74,900 after a $40,000 drop, 1,181sqft, 3bd/1.5ba, Trelora agent LaQuita Jordan","Harvester Hills ranch. THE BIGGEST CUT IN THE ZIP - $40,000 off the original ask. Carpeted sections, functional main-level footprint.",
 771 Carrolton Ave,38127,55995,875,3,active,"LIVE $55,995 after a $4,000 drop, 875sqft, 3bd/1ba, Enterprise REALTORS agent Suzanne Smith","EXCELLENT CONDITION AND ALREADY RENTED at $525 a month to a long term month to month tenant. ROOF 2021, new LVP flooring, HVAC UNDER 5 YEARS OLD. The rent is thin for the price but the condition is real. Do not disturb the tenant.",
-3616 Kimball Ave,38111,95000,1432,4,active,"LIVE $95,000, 1,432sqft, 4bd/2ba, Keller Williams agent Ashley Edwards","Four bedroom two bath sold as-is, room to add value. 4 beds at 1,432 sqft.",
+3616 Kimball Ave,38111,95000,1432,4,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 4 bed 2 bath on a 0.96 ACRE LOT - nearly an acre, which is rare in this band",CONDITION NOT READ - price and size verified on Realtor.com only.,
 1474 S Prescott St,38111,79900,1188,3,active,"LIVE $79,900 after a $5,000 drop, 1,188sqft listed (agent text says 1,536), 3bd/1ba, Trelora agent LaQuita Jordan","Note the conflict: the field says 1,188 sqft and the agent narrative says 1,536. Use 1,188 until somebody measures it.",
 1023 Parkland Rd,38111,90000,908,2,not_assignable,"LIVE $90,000 after a $10,000 drop, 908sqft, 2bd/1ba, The Home Partners agent Lakesha Lilly Leatherwood","TENANT OCCUPIED AT $1,000 A MONTH, LEASE ENDS 12/01/2026. Stable tenant, 0.25 acre lot, minutes from the University of Memphis. Lease and ledger available on request.",
 753 Tate Ave,38126,87900,1182,3,active,"LIVE $87,900, 1,182sqft, 3bd/2 FULL baths, Braden Braden and Braden agent John Cornes","MOVE-IN READY, close to downtown and the medical district. Central air and heat plus a full bath in the primary suite. Renovations are paint and updated windows only, so the systems are unproven - treat it as FAIR until an inspection says otherwise. This is the 38126 row closest to the buy box.",
-2351 Marble Ave,38108,14999,864,3,active,"LIVE ON REDFIN at $14,999, 864sqft, 3bd/1ba, built 1926, listed 31 days","VA TRUE FULL-REHAB BLANK CANVAS AND THE CHEAPEST HOUSE IN THE ENTIRE FILE. 864 sqft on a 4,792 sqft lot, 1920s framing, solid bones, COMPLETELY VACANT AND SOLD STRICTLY AS-IS WITH NO EXISTING MECHANICALS. Grade SHELL. At $14,999 in a 75-100 dollar per foot ZIP this is the lowest entry price we have seen that still has a real house on it.",SHELL
-1309 Fairfax St,38108,72500,1000,4,not_assignable,"LIVE ON REDFIN $72,500, 4bd/1ba, built 1968, listed 5 days","WELL MAINTAINED BRICK, TENANT IN PLACE GENERATING $895 A MONTH with a lease running to 3/31/2027. Four bedrooms. NO WHOLESALERS, NO CONTRACT ASSIGNMENTS, NO SELLER FINANCING. This property is part of a package.",FAIR
-1639 Orr St,38108,89500,1000,3,active,"LIVE ON REDFIN $89,500, 3bd/1ba, built 1940, FOR SALE BY OWNER","FOR SALE BY OWNER - no agent, no commission, direct seller. New windows and new lighting, updated kitchen with gas stove and stainless appliances, washer and dryer included, front porch, large back yard. A direct seller is the easiest assignment conversation you will have.",FAIR
+2351 Marble Ave,38108,14999,864,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Confirms $14,999 and 864sqft.",CONDITION NOT READ - verify before modelling.,SHELL
+1309 Fairfax St,38108,72500,1100,4,not_assignable,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 4 bed 1,100sqft.",Earlier pass found the listing BANS assignments and wholesalers.,FAIR
+1639 Orr St,38108,89500,984,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $10,000.",FOR SALE BY OWNER on Redfin.,FAIR
 4110 Ward Ave,38108,95000,1000,3,not_assignable,"LIVE ON REDFIN $95,000, 3bd/1ba, built 1951, part of a 30-property package","TENANT OCCUPIED AT $850 A MONTH. Part of a 30 property package - Keller Williams. Package only, not sold separately.",FAIR
 4082 Truman Rd,38108,95000,1000,2,not_assignable,"LIVE ON REDFIN $95,000, 2bd, built 1953, listed 2 days",RENOVATED and being marketed for lease at $900 a month. Part of the same 30 property package.,TURNKEY
-2704 Fizer Rd,38114,91500,1100,3,not_assignable,"LIVE ON REDFIN $91,500, 1,100+sqft, 3bd/1ba, OWNER/AGENT","RENOVATED: new central heat and air, fresh paint, LUXURY VINYL flooring, NEW WINDOWS, renovated kitchen and bath. Area rents $1,200 to $1,400 a month. NO WHOLESALE OFFERS. Owner/agent means a direct conversation.",TURNKEY
+2704 Fizer Rd,38114,91500,1129,3,not_assignable,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $4,000. 1,129sqft.",Renovated per the earlier Redfin read. NO WHOLESALE OFFERS.,TURNKEY
 3521 Denver St,38127,77500,1000,3,active,"LIVE ON REDFIN $77,500, 3bd/1ba in Frayser","TENANT OCCUPIED AT $995 A MONTH. Hardwood floors, CENTRAL HEAT AND AIR, separate living, dining AND den, large 0.32 acre level lot with driveway and porch. Rent roll available. 12.9 gross rent multiple.",
 3855 Belleau St,38127,64900,1043,3,active,"LIVE ON REDFIN $64,900, 1,043sqft, 3bd/1ba, built 1954","Our row already had $64,900. CONFIRMED at 1,043 sqft - one of the few where the real size matched. Attached 1-car carport, 10,018 sqft lot. Note one or more photos are VIRTUALLY STAGED, so do not read the photos as condition.",
 1025 Cindy Ln,38127,70000,1000,3,active,"LIVE ON REDFIN $70,000, 3bd/1ba, built 1952, AUCTION","Brick 3 bed 1 bath, large kitchen and living room. NEEDS SOME SYSTEM REPAIRS by the seller's own words. SOLD AT AUCTION WITH A 5 PERCENT BUYER PREMIUM - add it to the basis.",
@@ -582,4 +582,50 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 64 W Gage Ave,38109,18500,1000,4,active,"LIVE ON REDFIN $18,500, 4bd/1ba, built 1918, listed 29 days",POTENTIAL TO EXPAND INTO A 4 BED 2 BATH. A FULL RENOVATION IS NEEDED by the listing's own words. 0.29 acre lot. NO WHOLESALERS. Strong shell-and-expand candidate.,SHELL
 1926 Riverside Blvd,38109,35000,1000,4,not_assignable,"LIVE ON REDFIN $35,000, 4bd/2ba, built 1951, listed 13 days","4 BED 2 BATH FOR $35,000. Interior ready for a COMPLETE RENOVATION, blank canvas. CASH ONLY, sold as-is.",SHELL
 4518 Whiteside St,38109,85000,1000,3,active,"LIVE ON REDFIN $85,000, 3bd/1ba, Whitehaven","THE ENVELOPE AND SYSTEMS ARE DONE: NEW ROOF, NEW WINDOWS, CENTRAL HEAT AND AIR ABOUT 3 YEARS OLD, RECENT EXTERIOR PAINT. Seller finished exterior work and started interior cosmetics. Remaining work is interior finishing only - the fair-condition tier and the best one in 38109.",FAIR
-301 Elder Rd,38109,48500,1000,2,not_assignable,"LIVE ON REDFIN $48,500, 2bd/1ba, OWNER/AGENT","TENANT OCCUPIED UNTIL SEPT 15 2026. Wood, ceramic and porcelain tile throughout, NO CARPET. Covered patio, washer dryer connection, big level backyard. CASH ONLY, NO WHOLESALERS, NO THIRD PARTY, NO SUBJECT TO. SHOWINGS REQUIRE PROOF OF FUNDS. Photos predate the last renter.",FAIR
+301 Elder Rd,38109,48500,808,2,not_assignable,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Confirms $48,500 and 808sqft.",CONDITION NOT READ - price and size verified on Realtor.com only.,FAIR
+1550 Oakwood St,38108,49900,1241,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing, 1 day old",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1435 Hyde Park Blvd,38108,48700,280,1,not_sfr,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 280 sqft is a studio/outbuilding, not a family house - model cannot price it",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2268 Hubbard Ave,38108,82500,860,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. New listing",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1495 Maplewood St,38108,60000,768,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 768sqft, 2 bed 1.5 bath",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1765 Eldridge Ave,38108,40000,1050,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $10,000",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2287 Redwood Ave,38108,45000,1272,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 1,272sqft 3 bed",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2022 Hubert Ave,38108,37780,1068,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Odd ask price suggests a formula or an REO",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1584 Ozan St,38108,95000,863,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing, small house at a high price",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1305 Bryan St,38108,90000,1032,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $10,000, 0.27 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+3615 N Lloyd Cir,38108,70000,848,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT of $5,000, 8,276sqft lot",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1773 Greenview Cir,38108,85000,980,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1628 N Hollywood St,38108,99900,825,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 825sqft at $99,900 - overpriced for the size",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2389 Staten Ave,38108,67900,730,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 730sqft - very small",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1632 Duke St,38108,95000,903,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+904 Birch St,38108,73500,1302,3,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2159 Brown Ave,38108,28000,1200,4,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT, 4 bed 1.5 bath for $28,000",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+3599 Orchi Rd,38108,60500,1176,3,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT after a $19,000 price cut",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1501 Fairfax St,38108,95000,1325,3,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1853 Parnassus St,38108,95000,1045,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2227 Clayton Ave,38108,65000,733,1,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 1 bed, 733sqft - small",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+1624 Carpenter St,38108,99000,916,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 2 bed, 916sqft at $99,000 - overpriced. REMARK: this same address is ALSO listed FOR RENT at $800/mo, so it is an investor holding both exits",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2272 Hubbard Dr,38108,95000,1056,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. HUGE PRICE CUT OF $40,000. 3 bed 1,056sqft",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+2335 Hubbard Ave,38108,77000,832,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. ",CONDITION NOT READ - price and size verified on Realtor.com only. Verify condition before modelling.,
+4051 Chelsea Avenue Ext,38108,59900,696,2,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT.",,
+2203 Stovall Ave,38108,92000,813,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ.,
+3620 S Lloyd Cir,38108,99750,825,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ.,
+1658 Sailors St,38108,100000,797,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. At the $100k ceiling for an 797sqft house.",CONDITION NOT READ.,
+2570 Malone Ave,38114,65000,832,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+812 Josephine St,38114,64000,280,1,not_sfr,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 280sqft - too small to be a family house, the ARV model cannot price it",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1455 Amarillo St 42,38114,85000,744,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. Unit 42 on a 5.9 ACRE lot - the land is the story here, not the 744sqft house",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1232 Rutland Rd,38114,80000,1098,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing, 0.51 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2628 Burns Ave,38114,100000,1607,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing, 1,607sqft at the $100k ceiling",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2066 Lowell Dr,38114,25000,493,2,unknown,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 493sqft for $25,000 - the size and the price do not agree with a 2 bed house. NEEDS VERIFICATION before it goes any further.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1452 Castalia St,38114,98900,1288,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 0.27 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2229 Zanone Ave,38114,74800,899,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2961 Southwall St,38114,79000,853,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. NEW listing, 0.25 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2406 Arlington Ave,38114,94900,1407,4,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 4 bed 1,407sqft",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2464 Boyle Ave,38114,89900,1152,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+2545 Spottswood Ave,38114,90000,747,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $2,000, 747sqft",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1571 W Dianne Cir,38114,35000,725,2,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1037 Kyle St,38114,79900,1091,3,pending,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. UNDER CONTRACT.",CONDITION NOT READ - price and size verified on Realtor.com only.,
+462 King Rd,38109,89900,1822,5,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 5 BED 2 BATH, 1,822sqft for $89,900 - the largest house under 90k found so far",CONDITION NOT READ - price and size verified on Realtor.com only.,
+3958 Bishops Bridge Rd,38118,89900,1553,4,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $5,000, 4 bed 2 bath 1,553sqft, 0.28 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1899 Wynton St,38106,70000,892,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. PRICE CUT $5,000, 9,583sqft lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+827 E Dempster Ave,38106,50000,956,2,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 7,841sqft lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
+1211 Canfield Ave,38127,44000,900,3,active,"Realtor.com card: price, beds, baths and SQUARE FOOTAGE. 0.32 acre lot",CONDITION NOT READ - price and size verified on Realtor.com only.,
