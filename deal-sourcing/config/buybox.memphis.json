@@ -28,9 +28,17 @@
   "require_contact": false,
   "require_contact_note": "A sourcing list is for finding deals first. Missing contact demotes a row, it does not hide it.",
   "arv_bands": {
+    "38103": [
+      185,
+      240
+    ],
+    "38104": [
+      142,
+      186
+    ],
     "38105": [
-      65,
-      85
+      117,
+      153
     ],
     "38106": [
       70,
@@ -52,6 +60,10 @@
       95,
       125
     ],
+    "38112": [
+      105,
+      140
+    ],
     "38114": [
       80,
       105
@@ -64,13 +76,29 @@
       85,
       105
     ],
+    "38117": [
+      130,
+      170
+    ],
     "38118": [
       80,
       100
     ],
+    "38119": [
+      115,
+      150
+    ],
+    "38120": [
+      130,
+      175
+    ],
     "38122": [
       100,
       125
+    ],
+    "38125": [
+      115,
+      150
     ],
     "38126": [
       75,
@@ -83,9 +111,33 @@
     "38128": [
       85,
       105
+    ],
+    "38131": [
+      55,
+      80
+    ],
+    "38132": [
+      50,
+      75
+    ],
+    "38133": [
+      120,
+      155
+    ],
+    "38134": [
+      105,
+      140
+    ],
+    "38135": [
+      120,
+      155
+    ],
+    "38141": [
+      105,
+      135
     ]
   },
-  "bands_note": "Base bands only. Condition and size adjustments are applied on top by atl_deals.condition. Do not read these as finished ARVs.",
+  "bands_note": "Base bands for all 27 Memphis ZIPs, anchored to each ZIP's reported median $/sf at roughly 0.88x-1.15x. That ratio was validated on 38109, where it reproduced the observed $145-156/sf on 899sf remodeled comps. Size and condition adjust on top; these are not ARVs.",
   "underwriting": {
     "arv_factor": 0.7,
     "wholesale_fee": 10000,
@@ -105,5 +157,6 @@
     "allow_double_close": true,
     "prefer_double_close": true,
     "note": "Double close is the wider door in Memphis because much of the inventory bans assignment. It costs about $4,500 and needs the cash to fund rehab."
-  }
+  },
+  "zip_coverage": 27
 }

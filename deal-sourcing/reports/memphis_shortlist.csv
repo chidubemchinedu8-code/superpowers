@@ -1,0 +1,65 @@
+#,BAND,ADDRESS,ZIP,ASK,SQFT,TIER,ARV,REHAB,CEILING,PROFIT,OFF_ASK,EXIT,CONDITION_EVIDENCE
+1,TAKE,1074 Overton Park Ave,38105,25000,1200,FAIR,182520,24000,89264,64264,,double_close,"remarks say ""cosmetic"""
+2,TAKE,509 Leath St,38105,45000,1000,LIGHT,169650,30000,74255,29255,,double_close,no remarks; assumed LIGHT
+3,TAKE,891 Meagher St,38108,9900,1080,LIGHT,117450,32400,35315,25415,,double_close,no condition language; assumed LIGHT
+4,TAKE,2633 Midland Ave,38111,25000,800,LIGHT,121600,24000,46620,21620,,double_close,no remarks; assumed LIGHT
+5,TAKE,993 Alaska St,38107,27000,1000,LIGHT,130500,30000,46850,19850,,double_close,no remarks; assumed LIGHT
+6,TAKE,4028 Spring Hollow Dr,38115,55000,1300,TURNKEY,135200,6500,73640,18640,,double_close,"remarks say ""fully renovated"""
+7,TAKE,3203 Seminole Rd,38111,48000,1038,FAIR,142984,20760,64829,16829,,double_close,"remarks say ""tenant occupied"""
+8,TAKE,92 Silverage Ave,38109,20000,960,LIGHT,111360,28800,34652,14652,,double_close,no condition language; assumed LIGHT
+9,TAKE,3160 Range Line Ave,38127,15000,1000,LIGHT,101500,30000,26550,11550,,assignment,no remarks; assumed LIGHT
+10,TAKE,1592 Sydney St,38108,20000,993,LIGHT,107989,29790,31302,11302,,assignment,"remarks say ""as-is"""
+11,TAKE,250 E Alston Ave,38126,25000,1299,LIGHT,126652,38970,35186,10186,,assignment,"remarks say ""as is"""
+12,TAKE,3497 Mayflower Ave,38122,49900,1200,LIGHT,156000,36000,58700,8800,,assignment,no remarks; assumed LIGHT
+13,TAKE,2139 Lyon Ave,38108,22000,817,LIGHT,98040,24510,29618,7618,,assignment,no condition language; assumed LIGHT
+14,THIN,707 Craft Rd,38116,40000,1100,LIGHT,135575,33000,47402,7402,,assignment,no remarks; assumed LIGHT
+15,THIN,3044 Green Rd,38109,29999,840,LIGHT,107520,25200,35564,5565,,assignment,no remarks; assumed LIGHT
+16,THIN,2157 Wabash Ave,38114,28000,1108,LIGHT,115232,33240,32922,4922,,assignment,"remarks say ""as is"""
+17,THIN,2236 Stovall Ave,38108,27000,1000,LIGHT,108750,30000,31625,4625,,assignment,no remarks; assumed LIGHT
+18,THIN,766 Hastings St,38107,45000,1026,LIGHT,133893,30780,48445,3445,,assignment,no condition language; assumed LIGHT
+19,THIN,1563 Maplewood St,38108,25000,768,LIGHT,92160,23040,26972,1972,,assignment,no remarks; assumed LIGHT
+20,THIN,2316 Eldridge Ave,38108,29900,1000,LIGHT,108750,30000,31625,1725,,assignment,no remarks; assumed LIGHT
+21,THIN,2226 Eldridge Ave,38108,30000,1000,LIGHT,108750,30000,31625,1625,,assignment,no remarks; assumed LIGHT
+22,THIN,2181 Brown Ave,38108,30000,1000,LIGHT,108750,30000,31625,1625,,assignment,no remarks; assumed LIGHT
+23,THIN,4955 Amboy Rd,38117,90000,1200,LIGHT,202800,36000,91460,1460,,assignment,no remarks; assumed LIGHT
+24,THIN,341 E Mclemore Ave,38106,24900,1184,LIGHT,107744,35520,25401,501,,assignment,no condition language; assumed LIGHT
+25,THIN,80 E Bodley Ave,38109,39900,1067,LIGHT,123772,32010,40130,230,,assignment,no condition language; assumed LIGHT
+26,THIN,2331 Staten Ave,38108,29500,1148,LIGHT,111930,34440,29411,-89,,assignment,no condition language; assumed LIGHT
+27,THIN,1410 Hemlock St,38106,27000,1000,LIGHT,101500,30000,26550,-450,,assignment,no remarks; assumed LIGHT
+28,THIN,119 Dove Ave,38106,30949,1092,LIGHT,110838,32760,30327,-622,,assignment,no remarks; assumed LIGHT
+29,THIN,3108 Beaumont Ave,38114,39900,900,LIGHT,115200,27000,39140,-760,,assignment,no remarks; assumed LIGHT
+30,THIN,2481 Peres Ave,38108,35000,1044,LIGHT,113535,31320,33654,-1346,,assignment,no remarks; assumed LIGHT
+31,THIN,123 W Frank Ave,38109,28900,700,LIGHT,89600,21000,27220,-1680,,assignment,no remarks; assumed LIGHT
+32,THIN,817 S Parkway Ave E,38106,28900,1000,LIGHT,101500,30000,26550,-2350,,assignment,no remarks; assumed LIGHT
+33,THIN,1011 Harrison St,38108,37439,1075,LIGHT,116906,32250,35084,-2355,,assignment,no remarks; assumed LIGHT
+34,THIN,808 Columbia St,38112,59000,808,LIGHT,135744,24240,56281,-2719,,assignment,no remarks; assumed LIGHT
+35,THIN,432 W Peebles Rd,38109,42000,1041,LIGHT,120756,31230,38799,-3201,,assignment,no remarks; assumed LIGHT
+36,THIN,1339 Stonewall St,38108,40000,800,FAIR,96000,16000,36700,-3300,,assignment,"remarks say ""renovated"""
+37,THIN,2281 Alameda Cv,38108,35000,1000,LIGHT,108750,30000,31625,-3375,,assignment,no remarks; assumed LIGHT
+38,NEGOTIATE,1021 Chelsea Ave,38107,37500,2000,LIGHT,153000,60000,32600,-4900,400,double_close,no condition language; assumed LIGHT
+39,NEGOTIATE,4721 Queens Lace Ct 56,38118,46000,1079,LIGHT,125164,32370,40745,-5255,755,double_close,no remarks; assumed LIGHT
+40,NEGOTIATE,941 Jehl Ave,38107,35000,1330,LIGHT,119700,39900,29390,-5610,1110,double_close,no remarks; assumed LIGHT
+41,NEGOTIATE,2352 Shasta Ave,38108,39500,1259,LIGHT,122752,37770,33656,-5844,1344,double_close,no remarks; assumed LIGHT
+42,NEGOTIATE,1501 Hamilton St,38114,45000,900,LIGHT,115200,27000,39140,-5860,1360,double_close,no remarks; assumed LIGHT
+43,NEGOTIATE,1594 Maplewood St,38108,35000,806,LIGHT,96720,24180,29024,-5976,1476,double_close,no condition language; assumed LIGHT
+44,NEGOTIATE,753 Lipford St,38112,77500,1100,LIGHT,167475,33000,69732,-7768,3268,double_close,no remarks; assumed LIGHT
+45,NEGOTIATE,3430 Hendricks Ave,38111,65000,825,FAIR,125400,16500,56780,-8220,3720,double_close,"remarks say ""rented"""
+46,NEGOTIATE,2387 Norman Ave,38108,50000,1000,FAIR,108750,20000,41625,-8375,3875,double_close,"remarks say ""renovated"""
+47,NEGOTIATE,400 Hazelwood Rd,38109,30000,1386,LIGHT,110880,41580,21536,-8464,3964,double_close,no condition language; assumed LIGHT
+48,NEGOTIATE,268 E Alston Ave,38126,40000,1200,LIGHT,117000,36000,31400,-8600,4100,double_close,no condition language; assumed LIGHT
+49,NEGOTIATE,1049 S Willett Ave,38114,30000,2000,LIGHT,136000,60000,20700,-9300,4800,double_close,no remarks; assumed LIGHT
+50,NEGOTIATE,3243 Thirteen Colony Mall 2B,38115,62500,1452,TURNKEY,106867,7260,53047,-9453,4953,double_close,"remarks say ""new roof"""
+51,NEGOTIATE,6692 Whispering Oak Pl 2,38120,99000,900,LIGHT,187200,27000,89540,-9460,4960,double_close,no remarks; assumed LIGHT
+52,NEGOTIATE,3061 Southern Ave,38111,59900,840,LIGHT,127680,25200,49676,-10224,5724,double_close,no remarks; assumed LIGHT
+53,NEGOTIATE,1408 Eloise Rd,38106,34500,1150,LIGHT,104650,34500,24255,-10245,5745,double_close,no remarks; assumed LIGHT
+54,NEGOTIATE,3621 Royal Wood Dr,38128,55000,1043,LIGHT,128550,31290,44195,-10805,6305,double_close,no remarks; assumed LIGHT
+55,NEGOTIATE,2609 Dunn Ave,38114,60000,894,FAIR,114432,17880,47722,-12278,7778,double_close,"remarks say ""newer roof"""
+56,NEGOTIATE,674 Edith Ave,38126,44000,1000,LIGHT,108750,30000,31625,-12375,7875,double_close,no condition language; assumed LIGHT
+57,NEGOTIATE,761 Moon St,38111,79900,1233,FAIR,152276,24660,67433,-12467,7967,double_close,"remarks say ""cosmetic"""
+58,NEGOTIATE,573 Stephens Place,38126,44900,1200,LIGHT,117000,36000,31400,-13500,9000,double_close,no condition language; assumed LIGHT
+59,NEGOTIATE,3597 Baine Ave,38111,76000,875,FAIR,133000,17500,61100,-14900,10400,double_close,"remarks say ""rented"""
+60,NEGOTIATE,3983 Grahamdale Cir 3983A,38122,70000,1140,LIGHT,148200,34200,55040,-14960,10460,double_close,no condition language; assumed LIGHT
+61,NEGOTIATE,743 S Prescott St,38111,65000,1137,LIGHT,140420,34110,49684,-15316,10816,double_close,no condition language; assumed LIGHT
+62,NEGOTIATE,2397 Shasta Ave,38108,54900,962,FAIR,104618,19240,39493,-15407,10907,double_close,"remarks say ""rented"""
+63,NEGOTIATE,552 Stanley Dr,38122,75000,900,LIGHT,144000,27000,59300,-15700,11200,double_close,no remarks; assumed LIGHT
+64,NEGOTIATE,4171 Cliffdale St,38127,54900,1223,FAIR,111293,24460,38945,-15955,11455,double_close,"remarks say ""updated kitchen"""
