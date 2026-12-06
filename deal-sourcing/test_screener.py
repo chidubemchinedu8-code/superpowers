@@ -48,14 +48,23 @@ def test_arv_matches_the_memphis_evidence():
 
 # --- condition ----------------------------------------------------------
 
-def test_turnkey_needs_less_rehab_than_shell():
-    t = condition.rehab_cost(1000, "TURNKEY")
-    s = condition.rehab_cost(1000, "SHELL")
-    assert s > t
+def test_rehab_is_not_modelled():
+    """The operator runs rehab. This tool must not invent a spend."""
+    with pytest.raises(NotImplementedError):
+        condition.rehab_cost(1000, "LIGHT")
 
 
-def test_rehab_scales_with_size():
-    assert condition.rehab_cost(2000, "LIGHT") == 2 * condition.rehab_cost(1000, "LIGHT")
+def test_rehab_budget_falls_as_the_ask_rises():
+    """The budget is an output of the ask, so a dearer house budgets less."""
+    cheap = condition.rehab_budget(120_000, 40_000)
+    dear = condition.rehab_budget(120_000, 80_000)
+    assert cheap > dear
+    assert cheap == 120_000 * 0.70 - 10_000 - 40_000
+
+
+def test_rehab_budget_can_go_negative():
+    """A house priced above MAO has no rehab budget at all."""
+    assert condition.rehab_budget(100_000, 95_000) < 0
 
 
 @pytest.mark.parametrize("remarks,expected", [
@@ -74,12 +83,21 @@ def test_inference_reports_its_evidence():
     assert "new roof" in reason
 
 
-def test_condition_moves_the_ceiling():
-    """Same house, same ask: a shell must not grade the same as a turnkey."""
+def test_condition_does_not_move_the_ceiling():
+    """Same house, same ask: the room is the room, whoever grades it.
+
+    This test used to assert the opposite - a shell ceiling sat below a turnkey
+    one because $60/sf of rehab was subtracted. That made this tool the author
+    of the rehab number. Now the ceiling is ARV, fee and funding only, and the
+    tier is a label the operator prices against.
+    """
     band = (80.0, 105.0)
     turnkey = opportunity.evaluate("A", 40_000, condition.model(band, 1_000, tier="TURNKEY"))
     shell = opportunity.evaluate("A", 40_000, condition.model(band, 1_000, tier="SHELL"))
-    assert turnkey.ceiling_double_close > shell.ceiling_double_close
+    assert turnkey.ceiling_double_close == shell.ceiling_double_close
+    assert turnkey.rehab_budget == shell.rehab_budget
+    # The tier still survives as information.
+    assert turnkey.cond.tier != shell.cond.tier
 
 
 # --- grading ------------------------------------------------------------
@@ -92,9 +110,24 @@ def test_cheap_small_house_is_take():
 
 
 def test_overpriced_house_needs_a_named_discount():
+    """$90k on a $121.75k ARV leaves negative room, so the discount is named.
+
+    $18.8k of $90k is 21%, inside the negotiate band - a real conversation, not
+    a rejection. The old version of this test expected WATCH because another
+    $30k of invented rehab was loaded on top.
+    """
     opp = opportunity.evaluate("X", 90_000, condition.model((80.0, 105.0), 1_000, tier="LIGHT"),
                               status="active")
-    assert opp.band in (opportunity.BAND_WATCH, opportunity.BAND_PASS)
+    assert opp.rehab_budget < 0
+    assert opp.band == opportunity.BAND_NEGOTIATE
+    assert opp.discount_needed == abs(opp.rehab_budget)
+
+
+def test_absurd_ask_is_pass_not_negotiate():
+    """A gap too big to argue away is PASS, and it says so."""
+    opp = opportunity.evaluate("X", 200_000, condition.model((80.0, 105.0), 1_000, tier="LIGHT"),
+                              status="active")
+    assert opp.band == opportunity.BAND_PASS
     assert opp.discount_needed > 0
 
 
@@ -243,7 +276,7 @@ def test_normal_priced_house_is_not_flagged_verify():
 # rent at $1,075/mo) which was shipping in the call list at $79,000 as if live.
 # ---------------------------------------------------------------------------
 
-def _opp(status, ask=25_000, sqft=1_200, evidence=""):
+def _opp(status, ask=50_000, sqft=1_200, evidence=""):
     from atl_deals import condition
     cfg = load_config(MEMPHIS)
     band = cfg["arv_bands"]["38105"]

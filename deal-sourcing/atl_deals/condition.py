@@ -28,17 +28,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-# Condition tiers and the cost to bring the house to retail condition, $/sqft.
-# Memphis labour is cheap; these are not national averages.
-TIER_REHAB_PSF = {
-    "TURNKEY": 5,       # retail-ready now; only carrying and cosmetic
-    "FAIR": 20,         # rentable today, cosmetic plus maybe one system
-    "LIGHT": 30,        # paint, floors, kitchen, one or two systems
-    "DISTRESSED": 45,   # several systems, partial gut, likely vacant
-    "SHELL": 60,        # boarded, no utilities, full gut
-}
-
-# Order matters: used for sorting and for upgrading, never downgrading.
+# Condition tiers, ordered worst to best. The tier still matters as a LABEL on
+# the sheet and for sorting, but it no longer prices anything: this tool does
+# not model rehab. The operator runs their own rehab numbers, and the sheet
+# shows the budget the deal can absorb instead of a guessed spend.
 TIER_ORDER = ["SHELL", "DISTRESSED", "LIGHT", "FAIR", "TURNKEY"]
 
 # Size adjustment applied to the ZIP band. A 900 sqft house prices at a large
@@ -65,10 +58,31 @@ def size_factor(sqft: int | None) -> float:
 
 
 def rehab_cost(sqft: int | None, tier: str) -> int:
-    """Modelled cost to bring the house to retail condition."""
-    if not sqft or sqft <= 0:
+    """DEPRECATED. Rehab is not modelled by this tool.
+
+    Left in place only so old callers fail loudly rather than silently
+    computing a number nobody should be using. See rehab_budget().
+    """
+    raise NotImplementedError(
+        "rehab is not modelled here - the operator runs their own rehab numbers. "
+        "Use rehab_budget() to read the ceiling, not rehab_cost() to set the spend."
+    )
+
+
+def rehab_budget(arv_low: int, ask: int, factor: float = 0.70,
+                 fee: int = 10_000) -> int:
+    """How much rehab the deal can absorb before the spread is gone.
+
+    This is the only rehab-shaped number this tool produces, and it is an
+    output, not an input. It answers "what can I spend?" instead of
+    "what will it cost?" - the second question belongs to the operator.
+
+    A negative budget means even a perfect house loses money at this ask, and
+    the ask has to come down by at least that much.
+    """
+    if arv_low <= 0:
         return 0
-    return int(round(sqft * TIER_REHAB_PSF.get(tier, TIER_REHAB_PSF["LIGHT"])))
+    return int(round(arv_low * factor - fee - ask))
 
 
 def adjusted_arv(band: tuple[float, float], sqft: int | None) -> tuple[int, int]:
@@ -164,7 +178,10 @@ class ConditionModel:
     tier_reason: str
     arv_low: int
     arv_high: int
-    rehab: int
+    # Ceiling on what rehab can cost before the deal stops working. An OUTPUT
+    # of the ARV and the ask, not an estimate of the work. The operator spends
+    # against this number; this tool never predicts the spend.
+    rehab_budget: int = 0
 
     @property
     def arv(self) -> int:
@@ -177,11 +194,15 @@ def model(
     sqft: int | None,
     remarks: str | None = None,
     tier: str | None = None,
+    ask: int | None = None,
 ) -> ConditionModel:
     """Build the condition model for one property.
 
     Pass `tier` when a human has established condition; otherwise it is
     inferred from remarks and the reason records that it was inferred.
+
+    Pass `ask` to get a rehab budget back. Without it there is no budget,
+    because the budget depends on what you are paying.
     """
     if tier is None:
         tier, reason = infer_tier(remarks)
@@ -195,5 +216,5 @@ def model(
         tier_reason=reason,
         arv_low=arv_low,
         arv_high=arv_high,
-        rehab=rehab_cost(sqft, tier),
+        rehab_budget=rehab_budget(arv_low, ask) if ask else 0,
     )

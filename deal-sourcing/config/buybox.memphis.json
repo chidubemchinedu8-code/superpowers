@@ -149,8 +149,10 @@
     "opening_offer_note": "Open at 70% of ask and negotiate up. Never open above the ceiling.",
     "closing_cost_double_close": 4500,
     "closing_cost_assignment": 0,
-    "max_profit_before_verify": 75000,
-    "max_profit_note": "A modelled profit above this means the inputs are wrong, not that the deal is excellent. Real Memphis deals clear $10k-$30k; $75k+ signals a bad ARV or a condition the remarks hid."
+    "min_rehab_budget_take": 25000,
+    "min_rehab_budget_note": "Rehab is set by the operator, not by this tool. A deal is TAKE when the spread leaves at least this much room for the work. Below it, no discount heroics help: the house simply cannot fund its own repair.",
+    "ceiling_gate_before_verify": 75000,
+    "ceiling_gate_note": "A rehab budget above this on a sub-$100k ask means the ARV input is wrong, not that the deal is amazing. This is a data-error tripwire, not a profit target."
   },
   "exit": {
     "allow_assignment": true,

@@ -23,9 +23,18 @@ same address being re-screened next week.
 Two exit modes, because they are different businesses:
 
     assignment      you never take title. You need MAO_assign = 0.70 x ARV -
-                    fee - rehab, and the buyer pays that plus your fee.
+                    fee, and the buyer pays that plus your fee.
     double_close    you take title. You fund rehab and two closings, and
-                    0.70 x ARV - rehab is yours less costs.
+                    0.70 x ARV is yours less costs.
+
+REHAB IS NOT MODELLED HERE, ON PURPOSE. The operator runs their own rehab
+numbers. What this module computes instead is the BUDGET the deal can absorb:
+
+    rehab_budget = 0.70 x ARV_low - fee - ask
+
+A deal is TAKE when the operator's real rehab number fits inside the budget.
+The tool never guesses the spend, so it never predicts a profit it cannot
+stand behind - it states the room available and lets the operator fill it.
 
 A double close genuinely unlocks inventory whose remarks ban assignments --
 the ban cannot reach a second closing once you are the vested buyer. That is
@@ -104,6 +113,8 @@ class Opportunity:
 
     band: str = BAND_PASS
     status: str = STATUS_UNKNOWN
+    # Ceiling on rehab spend, not an estimate of it. See module docstring.
+    rehab_budget: int = 0
     status_evidence: str = ""
     exit_mode: str = "double_close"
     discount_needed: int = 0
@@ -123,7 +134,7 @@ class Opportunity:
         bits = [
             f"{self.address}: ask ${self.ask:,}, ceiling ${self.ceiling_double_close:,}"
             f" ({self.cond.tier}, ARV ${self.cond.arv_low:,}-${self.cond.arv_high:,},"
-            f" rehab ${self.cond.rehab:,})"
+         f" rehab budget ${self.rehab_budget:,})"
         ]
         if self.band == BAND_TAKE:
             bits.append(f"deal is here now, profit ${self.profit_double_close:,}")
@@ -140,13 +151,17 @@ class Opportunity:
         return "; ".join(bits)
 
 
-def _ceiling(arv_low: int, arv_high: int, rehab: int, factor: float, fee: int, closing: int) -> int:
-    """Ceiling from the LOW arv on purpose: never offer off the optimistic end."""
+def _ceiling(arv_low: int, arv_high: int, factor: float, fee: int, closing: int) -> int:
+    """Ceiling from the LOW arv on purpose: never offer off the optimistic end.
+
+    No rehab term. This is the most you can pay and still leave the fee, before
+    a single dollar of work. The rehab budget is this ceiling minus the ask.
+    """
     del arv_high
-    return int(round(arv_low * factor - fee - rehab - closing))
+    return int(round(arv_low * factor - fee - closing))
 
 
-def _ceiling_funded(arv_low: int, rehab: int, factor: float, fee: int,
+def _ceiling_funded(arv_low: int, factor: float, fee: int,
                     terms=None) -> int:
     """Ceiling for a double close, net of real transactional funding cost.
 
@@ -157,12 +172,12 @@ def _ceiling_funded(arv_low: int, rehab: int, factor: float, fee: int,
     from .funding import MODELLED
     terms = terms or MODELLED
     resale = int(round(arv_low * factor))
-    guess = int(round(resale - fee - rehab))
+    guess = int(round(resale - fee))
     if guess <= 0:
         return guess
     for _ in range(8):
         cost = funding_cost(guess, resale, terms)["total"]
-        nxt = int(round(resale - fee - rehab - cost))
+        nxt = int(round(resale - fee - cost))
         if nxt == guess:
             break
         guess = nxt
@@ -180,10 +195,17 @@ def evaluate(
     max_haircut: float = 0.25,
     watch_haircut: float = 0.40,
     max_profit: int = 75_000,
+    min_budget: int = 25_000,
     status: str = STATUS_UNKNOWN,
     status_evidence: str = "",
 ) -> Opportunity:
-    """Score one listing. Thresholds are config-driven, not hard-coded."""
+    """Score one listing. Thresholds are config-driven, not hard-coded.
+
+    Grading is on REHAB BUDGET, not on profit. Profit without a rehab number
+    is a number with the biggest cost missing, so this module refuses to rank
+    on it. The budget is what the house can absorb before the deal stops
+    paying; whether that is enough for the actual work is the operator's call.
+    """
     opp = Opportunity(
         address=address, ask=ask, cond=cond,
         status=status, status_evidence=status_evidence,
@@ -216,14 +238,21 @@ def evaluate(
     unverified = status == STATUS_UNKNOWN
 
     opp.ceiling_assign = _ceiling(
-        cond.arv_low, cond.arv_high, cond.rehab, factor, fee, CLOSING_COST_ASSIGNMENT
+        cond.arv_low, cond.arv_high, factor, fee, CLOSING_COST_ASSIGNMENT
     )
-    opp.ceiling_double_close = _ceiling_funded(
-        cond.arv_low, cond.rehab, factor, fee
-    )
+    opp.ceiling_double_close = _ceiling_funded(cond.arv_low, factor, fee)
+
+    # What rehab can cost before this deal stops paying. Negative means the ask
+    # is too high even for a turnkey house.
+    opp.rehab_budget = int(round(cond.arv_low * factor - fee - ask))
 
     # Assignment: the buyer pays MAO and you take `fee` on top, so the fee is
-    # already netted out of the ceiling above. Profit is the ceiling vs ask.
+    # already netted out of the ceiling above.
+    #
+    # These two are the spread with NO rehab subtracted. They are kept because
+    # the funding cost differs between the exits and the operator may want to
+    # compare, but they are NOT profit and nothing grades on them. Read
+    # rehab_budget instead - that is the same money, stated as a budget.
     opp.profit_assign = opp.ceiling_assign - ask
     opp.profit_double_close = opp.ceiling_double_close - ask
 
@@ -238,11 +267,11 @@ def evaluate(
     # at 21-30% of ARV (993 Alaska is $27k on a $130,500 ARV), so a ratio floor
     # flags the best rows. What is not real is a dollar profit so large that the
     # inputs must be wrong.
-    if opp.profit_double_close > max_profit:
+    if opp.rehab_budget > max_profit:
         opp.band = BAND_VERIFY
         opp.reasons.append(
-            f"modelled profit ${opp.profit_double_close:,} exceeds ${max_profit:,}"
-            " - verify ARV and condition before calling"
+            f"a ${opp.rehab_budget:,} rehab budget on a ${ask:,} ask is too much room"
+            f" - verify the ARV before calling"
         )
         opp.discount_needed = 0
         return opp
@@ -255,25 +284,30 @@ def evaluate(
         opp.discount_needed = 0
         return opp
 
-    # Grade on the better of the two exits; the double close is the wider door.
-    if opp.profit_double_close >= min_profit:
+    # Grade on the rehab budget. A deal is only worth working if the work fits
+    # inside what the spread can absorb.
+    #
+    #   budget >= min_budget   worth working at this ask
+    #   0 <= budget < min      clears, but the room is too thin to be worth the
+    #                          cash and time - and no phone call fixes that
+    #   budget < 0             you need the price down before the work is even
+    #                          fundable; the discount is named
+    if opp.rehab_budget >= min_budget:
         opp.band = BAND_TAKE
+        opp.exit_mode = (
+            "double_close" if opp.ceiling_double_close < opp.ceiling_assign
+            else "assignment"
+        )
+        opp.discount_needed = 0
+    elif opp.rehab_budget >= 0:
+        opp.band = BAND_THIN
         opp.exit_mode = "double_close"
         opp.discount_needed = 0
-    elif opp.profit_assign >= min_profit:
-        opp.band = BAND_TAKE
-        opp.exit_mode = "assignment"
-        opp.discount_needed = 0
-    elif max(opp.profit_assign, opp.profit_double_close) >= 0:
-        # It clears at today's ask but does not pay enough to be worth the
-        # cash and time. Distinct from NEGOTIATE: there is nothing to win on
-        # the phone, the deal is simply small. Visible so the operator decides.
-        opp.band = BAND_THIN
-        opp.exit_mode = "double_close" if opp.profit_double_close >= opp.profit_assign else "assignment"
-        opp.discount_needed = 0
+        opp.reasons.append(
+            f"only ${opp.rehab_budget:,} of room at the ask - under the ${min_budget:,} bar"
+        )
     else:
-        best_ceiling = max(opp.ceiling_assign, opp.ceiling_double_close)
-        opp.discount_needed = max(0, ask - best_ceiling)
+        opp.discount_needed = abs(opp.rehab_budget)
         need = opp.discount_needed / ask if ask else 1.0
         if need <= max_haircut:
             opp.band = BAND_NEGOTIATE

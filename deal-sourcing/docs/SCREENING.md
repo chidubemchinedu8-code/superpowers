@@ -34,27 +34,50 @@ answers *how much discount is required*, and never throws a row away.
 under $17,000 off the ask. Under the old gate every one of those was a
 rejection. They are the actual business.
 
-## Why the model deducts rehab
+## Why rehab is NOT modelled
 
-The production underwriting deliberately does not model repairs — the
-operator inspects and sets them. That is correct for one property and
-impossible for a thousand listings. Without a first-pass figure a $19,000
-boarded shell and a $19,000 tidy house score identically, which is exactly
-how the first Memphis pass ended up ranking shells at the top.
+Rehab is the operator's number. This tool does not estimate it, deduct it, or
+rank on it. That decision cost this project its previous version, and the
+reason it had to change is worth recording.
 
-Repairs are modelled by condition tier and flagged on every row. The
-operator's inspection still overrides it.
+The old model priced repairs by condition tier — $5/sqft turnkey up to $60/sqft
+shell — and subtracted that from the ceiling. It solved a real problem: without
+*some* figure, a $19,000 boarded shell and a $19,000 tidy house scored
+identically, which is how the first Memphis pass ranked shells at the top.
 
-| Tier | Rehab |
-|---|---|
-| TURNKEY | $5/sqft |
-| FAIR | $20/sqft |
-| LIGHT | $30/sqft |
-| DISTRESSED | $45/sqft |
-| SHELL | $60/sqft |
+But it solved it by inventing the largest number on the sheet. In practice
+879 of 890 Memphis rows carry no condition language at all, so the tier was a
+guess, and the guess was worth about $15,000 of rehab per house. Every profit
+figure the tool published was dominated by a cost nobody had established.
 
-Tier is inferred from remarks when not set by a human, and the row records
-which phrase decided it, so it can be argued with.
+The replacement is a **budget**, not an estimate:
+
+```
+rehab_budget = 0.70 × ARV_low − fee − ask
+```
+
+That is the same arithmetic rearranged to answer a question the tool is
+actually qualified to answer. Instead of *"this will cost $34,000 to fix"* it
+says *"you have $34,000 of room before this deal stops paying."* The operator
+spends against the budget with their own contractor numbers.
+
+Grading follows from it:
+
+| Band | Condition | Means |
+|---|---|---|
+| **TAKE** | budget ≥ $25,000 | worth working at this ask |
+| **THIN** | 0 ≤ budget < $25,000 | clears, but too little room to fund the work |
+| **NEGOTIATE** | budget < 0, gap ≤ 25% of ask | price has to come down |
+| **WATCH** | gap ≤ 40% of ask | bigger discount than likely |
+| **PASS** | anything worse | unreachable |
+
+The tier still appears on every row as a label, and the row records which
+phrase decided it so it can be argued with. It just no longer prices anything.
+
+Penny-wise: the ceiling tripwire that used to be called
+`max_profit_before_verify` is now `ceiling_gate_before_verify`. A rehab budget
+above $75,000 on a sub-$100k ask means the ARV input is wrong, not that the
+deal is excellent. It is a data-error alarm, not a profit target.
 
 ## Why size is adjusted
 
@@ -93,8 +116,8 @@ The Memphis config removes the constraints that were excluding real deals:
 
 | Exit | Ceiling | Cost | You fund |
 |---|---|---|---|
-| Assignment | `0.70 × ARV − fee − rehab` | $0 | Nothing |
-| Double close | same, minus $4,500 | ~$4,500 | Purchase + rehab |
+| Assignment | `0.70 × ARV − fee` | $0 | Nothing |
+| Double close | same, less funding cost | ~$4,500 | Purchase + your rehab |
 
 Both appear on each row because they are different businesses. An assignment
 earns a flat fee and takes no title; a double close earns the spread and
@@ -110,7 +133,7 @@ the two best rows in Memphis, because real deals there sit at 20–30% of ARV
 
 ## Files
 
-- `atl_deals/condition.py` — condition tiers, size factor, ARV, rehab
+- `atl_deals/condition.py` — condition tiers, size factor, ARV, rehab budget
 - `atl_deals/opportunity.py` — grading and ranking
 - `atl_deals/screener.py` — config, CSV in/out, CLI
 - `config/buybox.memphis.json` — market config, bands, thresholds

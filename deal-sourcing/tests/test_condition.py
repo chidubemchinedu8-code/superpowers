@@ -3,23 +3,32 @@ import pytest
 from atl_deals import condition as C
 from atl_deals import opportunity as O
 
-def test_gut_rehabs_are_never_graded_turnkey():
-    """A gut rehab must never fall out as the cheapest, most profitable TAKE.
+def test_condition_does_not_change_the_budget():
+    """Two houses at the same ask have the same room. Only the tier differs.
 
-    1732 Farrington St was the top line on the sheet at +$53,838 because the
-    tier was inferred from remarks that never mentioned the gut. Any listing
-    whose text says the interior is gutted has to price in the rebuild.
+    This used to be the opposite test: a gut rehab was priced at 3x the rehab
+    of a turnkey house so it could not rank as the top TAKE. That was this
+    tool doing the operator's job badly. A gutted house and a turnkey house
+    at the same ask now both show the same rehab budget; what the tier tells
+    you is how much of that budget the work will actually eat.
     """
     band = (80, 105)
-    turnkey = C.model(band, 969, "Sold as-is", "TURNKEY")
-    gutted = C.model(band, 969, "Full gut rehab, interior completely gutted", None)
+    turnkey = C.model(band, 969, "Sold as-is", "TURNKEY", ask=10_000)
+    gutted = C.model(band, 969, "Full gut rehab, interior completely gutted", None, ask=10_000)
 
     assert gutted.tier != "TURNKEY"
-    assert gutted.rehab > 4 * turnkey.rehab
+    assert gutted.rehab_budget == turnkey.rehab_budget
 
-    take = O.evaluate(address="x", ask=10000, cond=turnkey, status="active")
-    fixed = O.evaluate(address="x", ask=10000, cond=gutted, status="active")
-    assert take.profit_double_close > fixed.profit_double_close
+    a = O.evaluate(address="x", ask=10_000, cond=turnkey, status="active")
+    b = O.evaluate(address="x", ask=10_000, cond=gutted, status="active")
+    assert a.rehab_budget == b.rehab_budget
+
+
+def test_rehab_budget_is_the_ceiling_minus_the_ask():
+    band = (80, 105)
+    m = C.model(band, 969, ask=40_000)
+    o = O.evaluate(address="x", ask=40_000, cond=m, status="active")
+    assert o.rehab_budget == o.ceiling_assign - 40_000
 
 
 def test_explicit_tier_column_overrides_inferred_text():

@@ -1,74 +1,100 @@
 # Memphis SFR under $100k — full sweep
 
-**890 rows · 26 ZIPs · 461 active · 19 TAKE · 22 THIN · 54 NEGOTIATE · 67 WATCH**
+**890 rows · 26 ZIPs · 461 active · 57 TAKE · 142 THIN · 151 NEGOTIATE · 86 WATCH**
 
 Source of record: realtor.com `/type-single-family-home`, price-band sliced.
-Committed at `6c3da77`. Ranked CSV on Drive: `1HKBM-VMQsfEkpjQypRaANRoC9KQZ4x9-`
 
 ---
 
-## The 19 TAKEs
+## Correction: this tool no longer models rehab
 
-Ranked by double-close profit at 70% of ARV low, then discounted.
+The previous version of this report ranked 19 TAKEs by profit at a rehab cost
+per square foot that I invented. That was wrong. **Rehab is the operator's
+number, not the tool's.** Every profit figure in the previous run was
+dominated by a cost nobody had established — and on 879 of 890 rows there was
+no condition language at all, so the tier behind that cost was itself a guess.
 
-| ADDRESS | ZIP | ASK | SQFT | ARV LOW | PROFIT DC | CONDITION |
-|---|---|---|---|---|---|---|
-| 1204 Bammel Ave | 38107 | $3,500 | 784 | $112,896 | **$37,675** | unread |
-| 57 W Frank Ave | 38109 | $29,500 | 1,147 | $119,288 | **$33,538** | **TURNKEY** |
-| 2849 Harvard Ave | 38112 | $38,700 | 1,016 | $154,686 | **$23,583** | unread |
-| 993 Alaska St | 38107 | $27,000 | 1,000 | $130,500 | $19,951 | unread |
-| 953 Clack Pl | 38126 | $15,000 | 1,205 | $117,488 | $16,782 | unread |
-| 337 W Person Ave | 38109 | $13,500 | 744 | $95,232 | $16,597 | unread |
-| 1836 Farrington St | 38109 | $20,000 | 1,155 | $120,120 | $15,106 | unread |
-| 92 Silverage Ave | 38109 | $20,000 | 960 | $111,360 | $14,847 | unread |
-| 2481 Peres Ave | 38108 | $19,990 | 1,044 | $113,535 | $13,858 | unread |
-| 177 Modder Ave | 38109 | $25,000 | 1,235 | $128,440 | $13,496 | unread |
-| 1592 Sydney St | 38108 | $20,000 | 993 | $107,989 | $11,518 | unread |
-| 1732 Farrington St | 38109 | $10,000 | 969 | $112,404 | $10,823 | unread |
-| 3044 Green Rd | 38109 | $25,000 | 840 | $107,520 | $10,766 | unread |
-| 250 E Alston Ave | 38126 | $25,000 | 1,299 | $126,652 | $10,340 | unread |
-| 2157 Wabash Ave | 38114 | $23,000 | 1,108 | $115,232 | $10,113 | unread |
-| 2426 Hunter Ave | 38108 | $5,500 | 910 | $98,962 | $8,627 | unread |
-| 2139 Lyon Ave | 38108 | $22,000 | 817 | $98,040 | $7,866 | unread |
-| 3702 Grey Rd | 38108 | $25,000 | 1,232 | $120,120 | $7,804 | unread |
-| 140 Cedar Ave | 38107 | $45,000 | 1,295 | $151,515 | $6,740 | unread |
+The fix is not deleting the line and ranking on profit. Deleting it turns every
+row into an imaginary $80,000 winner, because the largest real cost is missing.
+So profit is gone from the grading and a **budget** replaces it:
 
-**Read this number first: 879 of 890 rows carry no condition language.**
+```
+rehab_budget = 0.70 × ARV_low − fee − ask
+```
 
-The model assumes LIGHT on an unread house because it has to assume something.
-That assumption is worth roughly $15,000 of rehab per house. So this is a list of
-houses to go read, not a list to offer on. Only 11 rows say anything real about
-condition — new roof, as-is, shell, turnkey.
+The same arithmetic rearranged. Instead of *"this will cost $34,000 to fix"*,
+the sheet says *"you have $34,000 of room before this deal stops paying."*
+You spend that budget with your own contractor's numbers.
 
-And per the condition-cliff math: **0 of the 19 survive being a shell, 3 survive
-being distressed.** The trade is a $40–60k discount, not a cheap list price.
+**This is why the TAKE count went from 19 to 57.** The old number was not the
+truth about the market; it was my rehab guess doing the filtering. Houses that
+were being dropped for having $34k of "rehab" applied to them now show the
+$34k as room they have.
 
-**57 W Frank Ave is the one exception.** It is the only TAKE where condition is
-stated — turnkey — and it still clears $33,538. Retail house, spread intact,
-which is exactly the case you said not to filter out.
+## How to read a row
 
----
+| Column | Meaning |
+|---|---|
+| `REHAB_BUDGET` | What your rehab can cost before the deal stops paying. Negative = ask is too high. |
+| `ceiling_assign` | Most you can pay via assignment and still take the fee. |
+| `ceiling_double_close` | Same, less real transactional funding cost. |
+| `CONDITION_RISK` | Label only — TURNKEY / FAIR / LIGHT / DISTRESSED / SHELL / unread. Prices nothing. |
+| `TIER_SOURCE` | `OPERATOR` if the listing actually said something about condition, `INFERRED` if not. |
 
-## What changed this run
+**879 of 890 are `INFERRED`.** That column is the honest one. A row that says
+`UNKNOWN_ASSUMED_LIGHT` has not been inspected and nobody knows what is inside.
 
-**38107 was the find.** Never swept. Sixteen SFRs under $75k, median listing
-$170,000 against $106/sf. It produced 3 TAKEs and 3 THINs from a ZIP that had 24
-rows total before. 738 Olympic, which I had only ever seen as a carousel card
-bleeding in from a neighbouring ZIP, turned out to be a 38107 property.
+## Grading
 
-**Band gaps closed** — the price-slicing trick finished what pagination blocks:
+| Band | Rule |
+|---|---|
+| **TAKE** | budget ≥ $25,000 at the ask |
+| **THIN** | $0 ≤ budget < $25,000 — clears, too little room to fund the work |
+| **NEGOTIATE** | budget negative, gap ≤ 25% of ask |
+| **WATCH** | gap ≤ 40% of ask |
+| **PASS** | worse than 40% |
 
-| ZIP | Band | Homes |
-|---|---|---|
-| 38109 | 50–70k | 32 complete |
-| 38109 | 70–100k | 69 complete |
-| 38111 | 75–100k | 29 complete |
-| 38114 | 75–100k | 26 complete |
-| 38108 | 75–100k | complete |
-| 38112 / 15 / 16 / 17 / 22 / 28 | under $75k | complete |
+The $25,000 floor is a judgement, not a law. It is `min_rehab_budget_take` in
+`config/buybox.memphis.json` — raise it and the list tightens, lower it and it
+loosens. It is not a rule about what work costs.
 
-**38134 is closed** — zero single-family homes under $100k. Not pending, not
-capped: zero.
+## Top 15 by budget
+
+| ADDRESS | ZIP | ASK | SQFT | ARV LOW | BUDGET |
+|---|---|---|---|---|---|
+| 1021 Chelsea Ave | 38107 | $37,500 | 2,304 | $161,741 | **$65,719** |
+| 1204 Bammel Ave | 38107 | $3,500 | 784 | $112,896 | **$65,527** |
+| 890 Craft Rd | 38116 | $65,000 | 2,999 | $198,834 | **$64,184** |
+| 2849 Harvard Ave | 38112 | $38,700 | 1,016 | $154,686 | $59,580 |
+| 1732 Farrington St | 38109 | $10,000 | 969 | $112,404 | $58,683 |
+| 953 Clack Pl | 38126 | $15,000 | 1,205 | $117,488 | $57,242 |
+| 2356 Dexter Ave | 38108 | $19,000 | 1,895 | $120,806 | $55,564 |
+| 177 Modder Ave | 38109 | $25,000 | 1,235 | $128,440 | $54,908 |
+| 993 Alaska St | 38107 | $27,000 | 1,000 | $130,500 | $54,350 |
+| 1836 Farrington St | 38109 | $20,000 | 1,155 | $120,120 | $54,084 |
+| 2426 Hunter Ave | 38108 | $5,500 | 910 | $98,962 | $53,773 |
+| 250 E Alston Ave | 38126 | $25,000 | 1,299 | $126,652 | $53,656 |
+| 5191 Orangewood Rd | 38134 | $49,900 | 1,802 | $160,828 | $52,680 |
+| 140 Cedar Ave | 38107 | $45,000 | 1,295 | $151,515 | $51,060 |
+| 2481 Peres Ave | 38108 | $19,990 | 1,044 | $113,535 | $49,484 |
+
+A $65,719 budget on a $37,500 ask does not mean the house needs $65k. It means
+$65k is the ceiling — if your number comes in under it, the deal works.
+
+## Where the TAKEs live
+
+| ZIP | TAKE |
+|---|---|
+| 38109 | 14 |
+| 38108 | 13 |
+| 38106 | 8 |
+| 38107 | 7 |
+| 38112 | 4 |
+| 38126 / 38134 / 38114 | 2 each |
+| 38115 / 38116 / 38117 / 38118 / 38127 | 1 each |
+
+38109 and 38108 still hold half the list. 38107 — never swept before this run —
+holds 7 from 14 active rows, the best hit rate in the city.
 
 ## Coverage
 
@@ -91,26 +117,11 @@ capped: zero.
 | 38134 | 0 | 15 | **ZERO — closed** |
 | 38103/04/05/19/20/25/31/33/35/41 | — | 35 | condo-only / no sub-$100k |
 
-## Where the TAKEs live
+## What to do with this
 
-| ZIP | TAKE | THIN | ACTIVE |
-|---|---|---|---|
-| 38109 | 7 | 5 | 81 |
-| 38108 | 5 | 3 | 48 |
-| 38107 | 3 | 3 | 14 |
-| 38126 | 2 | 0 | 5 |
-| 38112 | 1 | 2 | 5 |
-| 38114 | 1 | 1 | 43 |
+The budget column is a **filter, not an answer**. Work it in this order:
 
-38109 + 38108 hold 12 of 19. 38107 holds 3 from 14 active — the best hit rate in
-the city, and it had never been swept before this run.
-
-## Two corrections
-
-1. The sweep helper stamped `tier` on every row it touched, overwriting the
-   original derivation. All 890 rows read "set by operator", which was my own
-   sweep marker, not a real condition read. Reclassified from remarks text.
-2. The first matrix payload came back all-zero on UNVERIFIED for the same reason.
-   Rebuilt — the honest figure is 879 unverified.
-
-7 duplicate pairs removed (same house, two address spellings): 897 → 890.
+1. Sort by budget. Everything under $25,000 can be ignored until the ask moves.
+2. On the survivors, your own rehab number decides — the tool has no opinion.
+3. `TIER_SOURCE = INFERRED` means nobody has looked. The 11 `OPERATOR` rows
+   are the only ones where a listing actually said something about condition.

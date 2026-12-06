@@ -53,7 +53,11 @@ def thresholds(cfg: dict) -> dict:
         "min_profit": int(uw.get("min_profit_take", 12_000)),
         "max_haircut": float(uw.get("max_haircut_negotiate", 0.25)),
         "watch_haircut": float(uw.get("max_haircut_watch", 0.40)),
-        "max_profit": int(uw.get("max_profit_before_verify", 75_000)),
+        # Renamed: this was max_profit_before_verify, which read as a profit
+        # target. It is a data-error tripwire on the rehab budget.
+        "max_profit": int(uw.get("ceiling_gate_before_verify",
+                                 uw.get("max_profit_before_verify", 75_000))),
+        "min_budget": int(uw.get("min_rehab_budget_take", 25_000)),
     }
 
 
@@ -93,6 +97,7 @@ def screen_row(cfg: dict, row: dict) -> opportunity.Opportunity | None:
         sqft,
         remarks=row.get("remarks"),
         tier=(row.get("tier") or None),
+        ask=ask,
     )
     th = thresholds(cfg)
     return opportunity.evaluate(
@@ -125,7 +130,7 @@ def screen(cfg: dict, rows: list[dict]) -> tuple[list[opportunity.Opportunity], 
 HEADERS = [
     "band", "status", "status_evidence", "address", "zip", "ask", "sqft", "beds",
     "tier", "tier_reason",
-    "arv_low", "arv_high", "rehab", "ceiling_assign", "ceiling_double_close",
+    "arv_low", "arv_high", "rehab_budget", "ceiling_assign", "ceiling_double_close",
     "profit_assign", "profit_double_close", "discount_needed", "exit_mode",
 ]
 
@@ -148,7 +153,7 @@ def to_rows(opps: list[opportunity.Opportunity], src: dict[str, dict]) -> list[d
             "tier_reason": o.cond.tier_reason,
             "arv_low": o.cond.arv_low,
             "arv_high": o.cond.arv_high,
-            "rehab": o.cond.rehab,
+            "rehab_budget": o.rehab_budget,
             "ceiling_assign": o.ceiling_assign,
             "ceiling_double_close": o.ceiling_double_close,
             "profit_assign": o.profit_assign,
