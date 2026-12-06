@@ -1,12 +1,12 @@
 band,status,status_evidence,address,zip,ask,sqft,beds,tier,tier_reason,arv_low,arv_high,rehab,ceiling_assign,ceiling_double_close,profit_assign,profit_double_close,discount_needed,exit_mode
-TAKE,active,"Live FSBO on Zillow and Trulia at $10,000, contact William 615-349-0378. Our $45,000 was wrong by 4.5x.",1732 Farrington St,38109,10000,969,2,TURNKEY,"remarks say ""new roof""",112404,147530,4845,63838,59141,53838,49141,0,double_close
 TAKE,active,"confirmed live FSBO on Zillow at $29,500, 3bd/1ba, 1,147sf, brand new roof; also MLS 10209466 at $38,000",57 W Frank Ave,38109,29500,1147,3,TURNKEY,"remarks say ""new roof""",119288,156566,5735,67767,63038,38267,33538,0,double_close
 TAKE,active,"Live on Homes.com, Movoto, BHHS and Benchmark, MLS 10206641, HUD case 482-416078, agent Juan Brooks. Status Active.",2849 Harvard Ave,38112,38700,1016,2,LIGHT,no condition language; assumed LIGHT,154686,206248,30480,67800,62283,29100,23583,0,double_close
 TAKE,active,"Live FSBO on Zillow at $20,000, 3bd/2ba 960sf, 64 days on Zillow.",92 Silverage Ave,38109,20000,960,3,LIGHT,no condition language; assumed LIGHT,111360,146160,28800,39152,34847,19152,14847,0,double_close
-TAKE,active,"LIVE $19,990 after a $15,000 drop, 1,044sf, 4bd/1ba, The Home Partners Realty agent Elliot Cerezo",2481 Peres Ave,38108,19990,1044,4,LIGHT,no condition language; assumed LIGHT,113535,151380,31320,38154,33848,18164,13858,0,double_close
-TAKE,active,"LIVE $20,000, 993sf, 2bd/1ba, Groome and Co agent Sandra Tushek",1592 Sydney St,38108,20000,993,2,LIGHT,"remarks say ""as-is""",107989,143985,29790,35802,31518,15802,11518,0,assignment
+TAKE,active,"LIVE $19,990 after a $15,000 drop, 1,044sf, 4bd/1ba, The Home Partners Realty agent Elliot Cerezo",2481 Peres Ave,38108,19990,1044,4,LIGHT,set by operator,113535,151380,31320,38154,33848,18164,13858,0,double_close
+TAKE,active,"LIVE $20,000, 993sf, 2bd/1ba, Groome and Co agent Sandra Tushek",1592 Sydney St,38108,20000,993,2,LIGHT,set by operator,107989,143985,29790,35802,31518,15802,11518,0,assignment
+TAKE,active,"LIVE ON REDFIN $10,000, 969sqft, 2bd/1ba, FOR SALE BY OWNER, William 615-349-0378",1732 Farrington St,38109,10000,969,2,DISTRESSED,set by operator,112404,147530,43605,25078,20823,15078,10823,0,assignment
 TAKE,active,"Live on Homes.com, Century 21 and HomeFinder at $25,000, 3bd/1ba 1,299sf, DIYFlatFee.Com. Confirmed.",250 E Alston Ave,38126,25000,1299,3,LIGHT,"remarks say ""as-is""",126652,160426,38970,39686,35340,14686,10340,0,assignment
-TAKE,active,"LIVE $5,500, 910sf, 3bd/1ba, Progressive Realty agent Sonja Hester",2426 Hunter Ave,38108,5500,910,3,DISTRESSED,"remarks say ""shell""",98962,131950,40950,18323,14127,12823,8627,0,assignment
+TAKE,active,"LIVE $5,500, 910sf, 3bd/1ba, Progressive Realty agent Sonja Hester",2426 Hunter Ave,38108,5500,910,3,DISTRESSED,set by operator,98962,131950,40950,18323,14127,12823,8627,0,assignment
 TAKE,active,"New listing at $25,000 on REMAX by Sell Your Home Services. Prior sale 12/5/2025 for $18,000.",3702 Grey Rd,38108,25000,1232,2,LIGHT,no condition language; assumed LIGHT,120120,160160,36960,37124,32804,12124,7804,0,assignment
 TAKE,active,"Live FSBO on Zillow at $22,000, 2bd/1ba 817sf, 2 days on Zillow. Confirmed.",2139 Lyon Ave,38108,22000,817,2,LIGHT,no condition language; assumed LIGHT,98040,130720,24510,34118,29866,12118,7866,0,assignment
 THIN,active,"confirmed live on Redfin and REMAX MLS 10233355 at $17,680, 2bd/1ba, 657sf",175 W Frank Ave,38109,17680,657,2,LIGHT,"remarks say ""fixer""",84096,110376,19710,29157,24960,11477,7280,0,assignment
@@ -14,45 +14,51 @@ THIN,active,"ACTIVE $33,000, 3bd/1.5ba",3803 S Mendenhall Rd,38115,33000,1000,3,
 THIN,active,"ACTIVE $18,000 to $20,000 depending on source, 600 to 648sf, 2bd/1ba, Crye-Leike agents William Haynes and Tyler Tapley, MLS 10193465",2076 Farrington St,38109,18000,600,2,LIGHT,no condition language; assumed LIGHT,76800,100800,18000,25760,21594,7760,3594,0,assignment
 THIN,active,"Active, $25,000, 2bd/1ba 768sf, vacant, new windows",1563 Maplewood St,38108,25000,768,2,LIGHT,"remarks say ""investor special""",92160,122880,23040,31472,27245,6472,2245,0,assignment
 THIN,active,"ACTIVE $24,900 after a $5,000 drop, 1,184sf, 3bd/1ba, tin roof",341 E Mclemore Ave,38106,24900,1184,3,LIGHT,no condition language; assumed LIGHT,107744,138528,35520,29901,25640,5001,740,0,assignment
-THIN,active,"LIVE $29,500 after an $11,000 drop, 1,148sf, 4bd/1ba, REMAX Experts agent Christine Abston",2331 Staten Ave,38108,29500,1148,4,LIGHT,no condition language; assumed LIGHT,111930,149240,34440,33911,29624,4411,124,0,assignment
+THIN,active,"LIVE $29,500 after an $11,000 drop, 1,148sf, 4bd/1ba, REMAX Experts agent Christine Abston",2331 Staten Ave,38108,29500,1148,4,LIGHT,set by operator,111930,149240,34440,33911,29624,4411,124,0,assignment
 THIN,active,"ACTIVE, 3bd/2ba, 1,092sf, 6,900sf lot",119 Dove Ave,38106,30949,1092,3,LIGHT,no remarks; assumed LIGHT,110838,142506,32760,34827,30540,3878,-409,0,assignment
-THIN,active,"ACTIVE $39,900, 912sf, 3bd/1ba, TRG Real Estate Services, listed 3 days",3108 Beaumont Ave,38114,39900,900,3,LIGHT,"remarks say ""as is""",115200,151200,27000,43640,39308,3740,-592,0,assignment
-THIN,active,"LIVE $9,900, 1,511sqft, 3bd/1ba, Process Realty agent Juan Brooks",126 Lucy Ave,38106,9900,1511,3,LIGHT,"remarks say ""as-is""",97308,125111,45330,12786,8615,2886,-1285,0,assignment
+THIN,active,"LIVE ON REDFIN $39,900, 3bd/1ba, built 1950, listed 47 days",3108 Beaumont Ave,38114,39900,900,3,LIGHT,"remarks say ""as-is""",115200,151200,27000,43640,39308,3740,-592,0,assignment
+THIN,active,"LIVE $9,900, 1,511sqft, 3bd/1ba, Process Realty agent Juan Brooks",126 Lucy Ave,38106,9900,1511,3,LIGHT,set by operator,97308,125111,45330,12786,8615,2886,-1285,0,assignment
 THIN,active,"ACTIVE $28,900, 700sf, 2bd/1ba, MLS 10235342, listed 12/5/2026",123 W Frank Ave,38109,28900,700,2,LIGHT,no condition language; assumed LIGHT,89600,117600,21000,31720,27499,2820,-1401,0,assignment
 THIN,active,"ACTIVE $28,900, 3bd/1ba",817 S Parkway Ave E,38106,28900,1000,3,LIGHT,no remarks; assumed LIGHT,101500,130500,30000,31050,26801,2150,-2099,0,assignment
 THIN,active,"ACTIVE $85,000, 3bd/1ba, The Home Partners Realty agent Elliot Cerezo",934 National St,38122,85000,1000,3,TURNKEY,"remarks say ""brand new electrical""",145000,181250,5000,86500,80925,1500,-4075,0,assignment
-THIN,active,"LIVE $59,900 after a $30,000 drop, 1,080sqft, 3bd/1ba, eXp agent Garth Warde",1656 Barton St,38106,59900,1080,3,TURNKEY,"remarks say ""move-in ready""",109620,140940,5400,61334,56653,1434,-3247,0,assignment
 THIN,active,"ACTIVE $42,000, 1,041sf, 3bd/1ba, built 1923, MLS 10231534, Crye-Leike agent Tyler Tapley, 61 days on market",432 W Peebles Rd,38109,42000,1041,3,LIGHT,no condition language; assumed LIGHT,120756,158492,31230,43299,38955,1299,-3045,0,assignment
 THIN,active,"ACTIVE $35,000, 3bd/1ba, 1,088sqft per public record",2281 Alameda Cv,38108,35000,1000,3,LIGHT,no remarks; assumed LIGHT,108750,145000,30000,36125,31838,1125,-3162,0,assignment
-THIN,active,"LIVE $74,900 after a $30,000 drop, 1,260sqft, 3bd/1ba, Trelora agent Carl Purifoy",3433 Beech Grove Rd,38118,74900,1260,3,TURNKEY,"remarks say ""move-in ready""",131040,163800,6300,75428,70639,528,-4261,0,assignment
+THIN,active,"LIVE $74,900 after a $30,000 drop, 1,260sqft, 3bd/1ba, Trelora agent Carl Purifoy",3433 Beech Grove Rd,38118,74900,1260,3,TURNKEY,set by operator,131040,163800,6300,75428,70639,528,-4261,0,assignment
 THIN,active,"Active, $49,900, 2bd/1ba 1,157sf, 42 days on market. Sold 6/9/2026 for $22,500",999 Leath St,38107,49900,1157,2,LIGHT,no condition language; assumed LIGHT,135369,172972,34710,50048,45641,148,-4259,0,assignment
 NEGOTIATE,active,"Active, $59,900, 2bd/1.5ba",402 Boston St,38111,59900,900,2,LIGHT,"remarks say ""needs work""",136800,180000,27000,58760,54019,-1140,-5881,1140,double_close
 NEGOTIATE,active,"Active, $33,000, 3bd/1ba 1,012sf, Empire Realty",1493 South Ave,38106,33000,1012,3,LIGHT,"remarks say ""as-is""",102718,132066,30360,31543,27289,-1457,-5711,1457,double_close
 NEGOTIATE,active,"Active, $35,000, 2bd/1ba 806sf, Renshaw Company agent Caleb Parr.",1594 Maplewood St,38108,35000,806,2,LIGHT,no condition language; assumed LIGHT,96720,128960,24180,33524,29278,-1476,-5722,1476,double_close
 NEGOTIATE,active,"ACTIVE $68,800, Fast Track Realty agent Jonathan Nunez",2892 Clearwood Rd,38134,68800,1000,0,LIGHT,no condition language; assumed LIGHT,152250,203000,30000,66575,61070,-2225,-7730,2225,double_close
-NEGOTIATE,active,"LIVE on the 38108 for-sale page at $58,000, 912sf, 2bd/1ba, KAIZEN Realty agent LaJuana Miller",1456 N Hollywood St,38108,58000,912,2,TURNKEY,"remarks say ""new roof""",99180,132240,4560,54866,50236,-3134,-7764,3134,double_close
 NEGOTIATE,active,"Active, $37,500, 4bd/1.1ba 2,304sf, built 1900, 90 days on market.",1021 Chelsea Ave,38107,37500,2304,4,LIGHT,no condition language; assumed LIGHT,161741,206669,69120,34099,28988,-3401,-8512,3401,double_close
 NEGOTIATE,active,"Active, $32,000, Harris & Harris Realty Group, listed 1 day ago",3088 Harvester Ln,38127,32000,792,2,LIGHT,no condition language; assumed LIGHT,88704,114048,23760,28333,24126,-3667,-7874,3667,double_close
+NEGOTIATE,active,"LIVE ON REDFIN $60,000, 998sqft, 3bd/2ba, updated inside and out",1393 Michigan St,38106,60000,998,3,TURNKEY,set by operator,101297,130239,4990,55918,51278,-4082,-8722,4082,double_close
 NEGOTIATE,active,"Active, $48,400, 2bd/1ba",1355 Ethlyn Ave,38106,48400,900,2,FAIR,"remarks say ""renovated""",100800,129600,18000,42560,38270,-5840,-10130,5840,double_close
 NEGOTIATE,active,"Active, $35,000 to $50,000 depending on source, Harris & Harris Realty Group",3115 Morningside St,38127,35000,803,2,LIGHT,no condition language; assumed LIGHT,89936,115632,24090,28865,24654,-6135,-10346,6135,double_close
 NEGOTIATE,active,"Active, $43,900, 1bd/1ba",842 Hilton St,38114,43900,800,1,LIGHT,no condition language; assumed LIGHT,102400,134400,24000,37680,33404,-6220,-10496,6220,double_close
 NEGOTIATE,active,"LIVE $43,000, 984sf, 2bd/1ba, built 1951, KAIZEN Realty agent Curtis Bleeker",1773 N Hollywood St,38108,43000,984,2,LIGHT,no condition language; assumed LIGHT,107010,142680,29520,35387,31107,-7613,-11893,7613,double_close
 NEGOTIATE,active,"Active, $79,900, 2bd/1ba 1,233sf",761 Moon St,38111,79900,1233,2,FAIR,"remarks say ""cosmetic""",152276,200362,24660,71933,66408,-7967,-13492,7967,double_close
+NEGOTIATE,active,"LIVE ON REDFIN $49,900, 1,002sqft, 2bd/1ba",3451 Birdsong Ferry Rd,38118,49900,1002,2,LIGHT,no condition language; assumed LIGHT,116232,145290,30060,41302,36977,-8598,-12923,8598,double_close
+NEGOTIATE,active,dup guard,2681 Donna Ave,38114,55000,804,2,FAIR,set by operator,102912,135072,16080,45958,41650,-9042,-13350,9042,double_close
 NEGOTIATE,active,"Active, $40,000, 1bd/1ba 686sf",2868 Choctaw Ave,38114,40000,686,1,LIGHT,no condition language; assumed LIGHT,87808,115248,20580,30886,26672,-9114,-13328,9114,double_close
 NEGOTIATE,active,"confirmed live on Redfin 38115 fixer-upper page at $55,000, 8,712sf lot, built 1976",4028 Spring Hollow Dr,38115,55000,1300,3,LIGHT,no remarks; assumed LIGHT,135200,169000,39000,45640,41250,-9360,-13750,9360,double_close
 NEGOTIATE,active,"Active, $80,000, 2bd/1.5ba 1,054sf",675 Miles Dr,38111,80000,1054,2,FAIR,"remarks say ""cosmetic""",145188,191038,21080,70552,65050,-9448,-14950,9448,double_close
 NEGOTIATE,active,"Active, $39,999, 3bd/2ba 1,200sf",1299 Gaither St,38106,39999,1200,3,LIGHT,no condition language; assumed LIGHT,109200,140400,36000,30440,26173,-9559,-13826,9559,double_close
 NEGOTIATE,active,"ACTIVE $75,000, 900sf, 2bd/1ba brick, Sowards & Associates agent Amiee Mathis",3526 Rockwood Ave,38122,75000,900,2,LIGHT,"remarks say ""as-is""",144000,180000,27000,63800,58326,-11200,-16674,11200,double_close
-NEGOTIATE,active,"Active, $75,000, 4bd/1ba",3673 S Deerwood Ave,38111,75000,1100,4,LIGHT,no condition language; assumed LIGHT,151525,199375,33000,63068,57577,-11932,-17423,11932,double_close
-NEGOTIATE,active,"LIVE $84,888 after a $4,000 drop, 1,218sqft, 4bd/1ba, eXp agent Aaron Ivey",855 Hilton St,38114,84888,1218,4,TURNKEY,"remarks say ""new roof""",126672,166257,6090,72580,67814,-12308,-17074,12308,double_close
+NEGOTIATE,active,"LIVE ON REDFIN $75,000, 4BED 1 bath, fireplace",3673 S Deerwood Ave,38111,75000,1100,4,LIGHT,"remarks say ""as-is""",151525,199375,33000,63068,57577,-11932,-17423,11932,double_close
+NEGOTIATE,active,"LIVE ON REDFIN $64,900, 947sqft, 3bd/1ba, built 1952",3460 Kirby Ave,38111,64900,947,3,LIGHT,set by operator,130449,171644,28410,52904,48500,-11996,-16400,11996,double_close
+NEGOTIATE,active,"LIVE $69,900, 827sqft, 2bd/1ba, Bluff City Realty agent Robert Grisham",3787 Fairmont Ave,38122,69900,827,2,LIGHT,"remarks say ""needs work""",132320,165400,24810,57814,53088,-12086,-16812,12086,double_close
+NEGOTIATE,active,"LIVE $84,888 after a $4,000 drop, 1,218sqft, 4bd/1ba, eXp agent Aaron Ivey",855 Hilton St,38114,84888,1218,4,TURNKEY,set by operator,126672,166257,6090,72580,67814,-12308,-17074,12308,double_close
+NEGOTIATE,active,"LIVE $54,900 after a $25,000 drop, 920sqft, 2bd/1ba, Trelora agent LaQuita Jordan",4167 Windermere Rd,38128,54900,920,2,LIGHT,no condition language; assumed LIGHT,113390,140070,27600,41773,37453,-13127,-17447,13127,double_close
+NEGOTIATE,active,"LIVE listed on the 38122 page, 2bd, rental, Renshaw agent Caleb Parr",3334 Given Ave,38122,79900,900,2,LIGHT,no condition language; assumed LIGHT,144000,180000,27000,63800,58326,-16100,-21574,16100,double_close
+NEGOTIATE,active,,3875 Fizer Ave,38111,74900,1000,3,LIGHT,no remarks; assumed LIGHT,137750,181250,30000,56425,51690,-18475,-23210,18475,double_close
 NEGOTIATE,active,"ACTIVE $84,900, 1,117sf, 3bd/2ba, 1-car garage",5616 Maple Tree Dr,38115,84900,1117,3,TURNKEY,"remarks say ""move-in ready""",116168,145210,5585,65733,61019,-19167,-23881,19167,double_close
 NEGOTIATE,active,"ACTIVE $79,900, 985sf, 3bd/1ba, built 1951, MLS 10222251, Trelora Realty",949 Sumter St,38122,79900,985,3,LIGHT,no condition language; assumed LIGHT,142825,178531,29550,60428,55665,-19472,-24235,19472,double_close
 NEGOTIATE,active,"ACTIVE $95,000, 3bd/2ba, BHHS Taliesyn Realty agent Arlexus Holmes",2180 Henrietta Rd,38134,95000,1300,3,LIGHT,no remarks; assumed LIGHT,177450,236600,39000,75215,69612,-19785,-25388,19785,double_close
 NEGOTIATE,active,"Live on Homes.com and MLS 10211346 at $90,000, eXp Realty agent Kayla Luu. Our $48,000 was wrong.",3203 Seminole Rd,38111,90000,1038,2,FAIR,"remarks say ""tenant occupied""",142984,188138,20760,69329,63838,-20671,-26162,20671,double_close
 VERIFY,unknown,,125 Lucy Ave,38106,9900,1000,3,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,21150,16901,0,double_close
 VERIFY,unknown,,258 Cambridge Ave,38106,28900,1000,3,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,2150,-2099,0,double_close
-VERIFY,unknown,,4721 Queens Lace Ct 56,38118,46000,1079,2,LIGHT,no remarks; assumed LIGHT,125164,156455,32370,45245,40883,-755,-5117,0,double_close
 VERIFY,unknown,,1501 Hamilton St,38114,45000,900,2,LIGHT,no remarks; assumed LIGHT,115200,151200,27000,43640,39308,-1360,-5692,0,double_close
+VERIFY,unknown,,1431 Gaither St,38106,4000,1000,2,SHELL,set by operator,101500,130500,60000,1050,1050,-2950,-2950,0,double_close
 VERIFY,unknown,,753 Lipford St,38112,77500,1100,3,LIGHT,no remarks; assumed LIGHT,167475,223300,33000,74232,68659,-3268,-8841,0,double_close
 VERIFY,unknown,,3430 Hendricks Ave,38111,65000,825,2,FAIR,"remarks say ""rented""",125400,165000,16500,61280,56559,-3720,-8441,0,double_close
 VERIFY,unknown,,3142 Harvester Ln E,38127,34900,1000,2,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,-3850,-8099,0,double_close
@@ -71,7 +77,6 @@ VERIFY,unknown,,1263 Dunnavant St,38106,20000,1200,3,DISTRESSED,"remarks say ""f
 VERIFY,unknown,,2609 Dunn Ave,38114,60000,894,2,FAIR,"remarks say ""newer roof""",114432,150192,17880,52222,47861,-7778,-12139,0,double_close
 VERIFY,unknown,,3218 Thirteen Colony Mall 4B,38115,29000,1450,3,LIGHT,"remarks say ""as is""",106720,133400,43500,21204,16977,-7796,-12023,0,double_close
 VERIFY,unknown,,674 Edith Ave,38126,44000,1000,3,LIGHT,no condition language; assumed LIGHT,108750,137750,30000,36125,31838,-7875,-12162,0,double_close
-VERIFY,unknown,,3787 Fairmont Ave,38122,69900,1000,2,LIGHT,"remarks say ""needs work""",145000,181250,30000,61500,56031,-8400,-13869,0,double_close
 VERIFY,unknown,,1764 Orr St,38108,45000,1000,3,LIGHT,no remarks; assumed LIGHT,108750,145000,30000,36125,31838,-8875,-13162,0,double_close
 VERIFY,unknown,,573 Stephens Place,38126,44900,1200,3,LIGHT,no condition language; assumed LIGHT,117000,148200,36000,35900,31593,-9000,-13307,0,double_close
 VERIFY,unknown,,900 Faxon Ave,38105,90000,900,2,LIGHT,no condition language; assumed LIGHT,168480,220320,27000,80936,75335,-9064,-14665,0,double_close
@@ -83,9 +88,10 @@ VERIFY,unknown,,2397 Shasta Ave,38108,54900,962,3,FAIR,"remarks say ""rented""",
 VERIFY,unknown,,552 Stanley Dr,38122,75000,900,2,LIGHT,no remarks; assumed LIGHT,144000,180000,27000,63800,58326,-11200,-16674,0,double_close
 VERIFY,unknown,,1625 Patton St,38106,45000,900,2,LIGHT,no remarks; assumed LIGHT,100800,129600,27000,33560,29303,-11440,-15697,0,double_close
 VERIFY,unknown,,4171 Cliffdale St,38127,54900,1223,3,FAIR,"remarks say ""updated kitchen""",111293,143091,24460,43445,39124,-11455,-15776,0,double_close
+VERIFY,unknown,,106 Dover Ave,38106,13000,1000,4,SHELL,set by operator,101500,130500,60000,1050,1050,-11950,-11950,0,double_close
 VERIFY,unknown,,1463 S Willett St,38106,54500,1200,2,FAIR,"remarks say ""tenant occupied""",109200,140400,24000,42440,38129,-12060,-16371,0,double_close
 VERIFY,unknown,,2997 Walnut Grove Rd 3,38111,59900,745,2,LIGHT,no remarks; assumed LIGHT,113240,149000,22350,46918,42580,-12982,-17320,0,double_close
-VERIFY,unknown,,1759 Marble Ave,38108,49500,1000,2,LIGHT,no remarks; assumed LIGHT,108750,145000,30000,36125,31838,-13375,-17662,0,double_close
+VERIFY,unknown,not on the 38108 under-100k page or the Redfin under-100k view,1759 Marble Ave,38108,49500,1000,3,LIGHT,no condition language; assumed LIGHT,108750,145000,30000,36125,31838,-13375,-17662,0,double_close
 VERIFY,unknown,,838 Ioka Ave,38126,70000,1400,3,TURNKEY,"remarks say ""new roof""",105000,133000,7000,56500,51849,-13500,-18151,0,double_close
 VERIFY,unknown,,5250 Flowering Peach Dr 1,38115,85000,1200,3,TURNKEY,"remarks say ""move in ready""",124800,156000,6000,71360,66603,-13640,-18397,0,double_close
 VERIFY,unknown,,958 Semmes St,38111,95000,900,2,TURNKEY,"remarks say ""turnkey""",136800,180000,4500,81260,76436,-13740,-18564,0,double_close
@@ -94,7 +100,6 @@ VERIFY,unknown,,3482 Hadley Rd,38111,85000,1200,2,FAIR,"remarks say ""rented""",
 VERIFY,unknown,,1585 Court Ave,38104,149000,1157,3,TURNKEY,"remarks say ""move-in ready""",213582,279763,5785,133722,126664,-15278,-22336,0,double_close
 VERIFY,unknown,,1297 Aubra Rd,38111,76000,1250,3,LIGHT,"remarks say ""as is""",154375,203125,37500,60562,55073,-15438,-20927,0,double_close
 VERIFY,unknown,,1969 Dupont Ave,38127,45000,956,2,LIGHT,no condition language; assumed LIGHT,97034,124758,28680,29244,25012,-15756,-19988,0,double_close
-VERIFY,unknown,,3334 Given Ave,38122,79900,900,2,LIGHT,no remarks; assumed LIGHT,144000,180000,27000,63800,58326,-16100,-21574,0,double_close
 VERIFY,unknown,,3981 Grahamdale Cir 3981B,38122,80000,1200,3,LIGHT,no remarks; assumed LIGHT,156000,195000,36000,63200,57698,-16800,-22302,0,double_close
 VERIFY,unknown,,1373 South Ave,38106,44900,1116,4,LIGHT,no remarks; assumed LIGHT,101556,130572,33480,27609,23372,-17291,-21528,0,double_close
 VERIFY,unknown,,1657 S Perkins Rd,38117,109500,1000,2,LIGHT,"remarks say ""fixer""",188500,246500,30000,91950,86166,-17550,-23334,0,double_close
@@ -146,14 +151,12 @@ VERIFY,unknown,,5247 Loch Lomond Rd,38116,74900,1000,3,LIGHT,no remarks; assumed
 VERIFY,unknown,,4130 Hobson Rd,38128,74900,1000,3,LIGHT,no remarks; assumed LIGHT,123250,152250,30000,46275,41914,-28625,-32986,0,double_close
 VERIFY,unknown,,794 Margie Dr,38127,59900,1004,3,LIGHT,no remarks; assumed LIGHT,101906,131022,30120,31214,26963,-28686,-32937,0,double_close
 VERIFY,unknown,,2347 Norman Ave,38108,65000,1000,3,LIGHT,"remarks say ""as is""",108750,145000,30000,36125,31838,-28875,-33162,0,double_close
-VERIFY,unknown,,1972 Whitney Ave,38127,85000,1000,3,TURNKEY,"remarks say ""fully renovated""",101500,130500,5000,56050,51409,-28950,-33591,0,double_close
 VERIFY,unknown,,1645 Ash St,38108,65000,1200,4,LIGHT,no remarks; assumed LIGHT,117000,156000,36000,35900,31593,-29100,-33407,0,double_close
 VERIFY,unknown,,1345 Austin St,38108,65500,1000,3,LIGHT,no remarks; assumed LIGHT,108750,145000,30000,36125,31838,-29375,-33662,0,double_close
 VERIFY,unknown,,3727 Deerwood Cove,38111,84900,758,2,FAIR,"remarks say ""cosmetic""",115216,151600,15160,55491,50817,-29409,-34083,0,double_close
 VERIFY,unknown,,1616 Harmen St,38108,65000,840,2,LIGHT,no remarks; assumed LIGHT,100800,134400,25200,35360,31097,-29640,-33903,0,double_close
 VERIFY,unknown,,930 Faxon Ave,38105,90000,1754,3,LIGHT,no remarks; assumed LIGHT,174435,228108,52620,59484,53947,-30516,-36053,0,double_close
 VERIFY,unknown,,3814 Windcrest Rd,38116,74900,1145,3,LIGHT,no remarks; assumed LIGHT,126522,156292,34350,44215,39852,-30685,-35048,0,double_close
-VERIFY,unknown,,3417 Rockwood Ave,38122,100000,1300,4,LIGHT,no remarks; assumed LIGHT,169000,211250,39000,69300,63741,-30700,-36259,0,double_close
 VERIFY,unknown,,805 Marianna St,38114,96900,900,2,TURNKEY,"remarks say ""move in ready""",115200,151200,4500,66140,61426,-30760,-35474,0,double_close
 VERIFY,unknown,,1299 Raymond St,38114,72000,1000,2,LIGHT,no condition language; assumed LIGHT,116000,152250,30000,41200,36876,-30800,-35124,0,double_close
 VERIFY,unknown,,1095 S Orleans St,38126,80000,1050,3,FAIR,"remarks say ""renovated""",114188,144638,21000,48932,44584,-31068,-35416,0,double_close
@@ -176,20 +179,15 @@ VERIFY,unknown,,1562 Preston St,38107,65000,1448,4,LIGHT,no remarks; assumed LIG
 VERIFY,unknown,,2815 Alvin Ave,38114,74000,962,3,LIGHT,no remarks; assumed LIGHT,111592,146464,28860,39254,34948,-34746,-39052,0,double_close
 VERIFY,unknown,,1576 David St,38114,78900,900,2,LIGHT,no remarks; assumed LIGHT,115200,151200,27000,43640,39308,-35260,-39592,0,double_close
 VERIFY,unknown,,2067 Corry Rd,38106,69000,900,2,LIGHT,no remarks; assumed LIGHT,100800,129600,27000,33560,29303,-35440,-39697,0,double_close
-VERIFY,unknown,,5039 Childs Dr,38116,82500,1200,3,LIGHT,no condition language; assumed LIGHT,132600,163800,36000,46820,42432,-35680,-40068,0,double_close
 VERIFY,unknown,,4254 Sidney Rd,38116,79900,1144,3,LIGHT,no remarks; assumed LIGHT,126412,156156,34320,44168,39806,-35732,-40094,0,double_close
 VERIFY,unknown,,1493 Alcy Rd,38106,48500,1200,3,DISTRESSED,"remarks say ""boarded""",109200,140400,54000,12440,8239,-36060,-40261,0,double_close
 VERIFY,unknown,,2235 Charjean St,38114,79900,900,3,LIGHT,no remarks; assumed LIGHT,115200,151200,27000,43640,39308,-36260,-40592,0,double_close
-VERIFY,unknown,,3644 Faxon Ave,38122,100000,1200,3,LIGHT,no remarks; assumed LIGHT,156000,195000,36000,63200,57698,-36800,-42302,0,double_close
-VERIFY,unknown,,2455 Twain Ave,38114,80700,900,2,LIGHT,no remarks; assumed LIGHT,115200,151200,27000,43640,39308,-37060,-41392,0,double_close
 VERIFY,unknown,,163 W Mckellar Ave,38109,70000,720,2,LIGHT,no remarks; assumed LIGHT,92160,120960,21600,32912,28680,-37088,-41320,0,double_close
 VERIFY,unknown,,1141 Margaret Rd,38109,75000,800,3,LIGHT,no condition language; assumed LIGHT,102400,134400,24000,37680,33404,-37320,-41596,0,double_close
 VERIFY,unknown,,2764 Burns Ave,38114,90000,900,2,FAIR,"remarks say ""tenant occupied""",115200,151200,18000,52640,48275,-37360,-41725,0,double_close
 VERIFY,unknown,,2768 Burns Ave,38114,90000,900,2,FAIR,"remarks say ""tenant occupied""",115200,151200,18000,52640,48275,-37360,-41725,0,double_close
 VERIFY,unknown,,498 Tuton Cove,38109,79900,1022,3,LIGHT,no remarks; assumed LIGHT,118552,155600,30660,42326,37991,-37574,-41909,0,double_close
 VERIFY,unknown,,4072 Leroy Ave,38108,68500,752,2,LIGHT,no remarks; assumed LIGHT,90240,120320,22560,30608,26389,-37892,-42111,0,double_close
-VERIFY,unknown,"Unresolved size conflict: our row says 1,100sf, Zillow says 2,999sf 4bd/2ba",890 Craft Rd,38116,89900,1100,3,LIGHT,no condition language; assumed LIGHT,135575,167475,33000,51902,47487,-37998,-42413,0,double_close
-VERIFY,unknown,,4167 Windermere Rd,38128,79900,920,2,LIGHT,no remarks; assumed LIGHT,113390,140070,27600,41773,37453,-38127,-42447,0,double_close
 VERIFY,unknown,,3755 Cambridge Station Dr,38115,62833,1312,3,LIGHT,no condition language; assumed LIGHT,104960,131200,39360,24112,19879,-38721,-42954,0,double_close
 VERIFY,unknown,,1149 Merchant St,38108,99900,1000,3,TURNKEY,"remarks say ""completely renovated""",108750,145000,5000,61125,56447,-38775,-43453,0,double_close
 VERIFY,unknown,,2481 Kimball Ave,38114,90000,1000,2,FAIR,"remarks say ""tenant occupied""",116000,152250,20000,51200,46839,-38800,-43161,0,double_close
@@ -206,16 +204,13 @@ VERIFY,unknown,,4215 Boyce Ave,38111,99901,895,3,LIGHT,no remarks; assumed LIGHT
 VERIFY,unknown,,1456 Britton St,38108,74900,800,2,LIGHT,no remarks; assumed LIGHT,96000,128000,24000,33200,28957,-41700,-45943,0,double_close
 VERIFY,unknown,,3818 Faxon Ave,38122,105000,1200,3,LIGHT,no remarks; assumed LIGHT,156000,195000,36000,63200,57698,-41800,-47302,0,double_close
 VERIFY,unknown,,1715 Russwood Rd,38108,79000,1226,3,LIGHT,no remarks; assumed LIGHT,119535,159380,36780,36894,32576,-42106,-46424,0,double_close
-VERIFY,unknown,,759 Ellsworth St,38111,99000,1000,3,LIGHT,no remarks; assumed LIGHT,137750,181250,30000,56425,51690,-42575,-47310,0,double_close
 VERIFY,unknown,,2119 Dublin Ave,38114,85000,1223,3,LIGHT,no condition language; assumed LIGHT,127192,166940,36690,42344,37986,-42656,-47014,0,double_close
 VERIFY,unknown,,1579 Harrison St,38108,78900,1000,2,LIGHT,no remarks; assumed LIGHT,108750,145000,30000,36125,31838,-42775,-47062,0,double_close
-VERIFY,unknown,,3471 Heckle Ave,38111,95000,720,2,FAIR,"remarks say ""rented""",109440,144000,14400,52208,47860,-42792,-47140,0,double_close
 VERIFY,unknown,,1489 Boxwood St,38108,65000,1400,3,LIGHT,no remarks; assumed LIGHT,105000,140000,42000,21500,17277,-43500,-47723,0,double_close
 VERIFY,unknown,,3472 Hadley Rd,38111,97000,955,3,LIGHT,no remarks; assumed LIGHT,131551,173094,28650,53436,49026,-43564,-47974,0,double_close
 VERIFY,unknown,,2046 Portland Ave,38127,74900,850,2,LIGHT,no remarks; assumed LIGHT,95200,122400,25500,31140,26906,-43760,-47994,0,double_close
 VERIFY,unknown,,856 White Clover Ln,38109,85000,1000,3,LIGHT,no remarks; assumed LIGHT,116000,152250,30000,41200,36876,-43800,-48124,0,double_close
 VERIFY,unknown,,572 Burlington Cir,38127,75000,1000,3,LIGHT,no remarks; assumed LIGHT,101500,130500,30000,31050,26801,-43950,-48199,0,double_close
-VERIFY,unknown,,3240 Mario St,38127,75000,1000,3,LIGHT,no remarks; assumed LIGHT,101500,130500,30000,31050,26801,-43950,-48199,0,double_close
 VERIFY,unknown,,3672 Maid Marian Ln,38111,99900,1400,2,FAIR,"remarks say ""tenant occupied""",133000,175000,28000,55100,50383,-44800,-49517,0,double_close
 VERIFY,unknown,,2255 Alameda Cove,38108,81000,1000,2,LIGHT,no remarks; assumed LIGHT,108750,145000,30000,36125,31838,-44875,-49162,0,double_close
 VERIFY,unknown,,5597 Loch Lomond Rd,38116,89900,975,3,LIGHT,no condition language; assumed LIGHT,120169,148444,29250,44868,40519,-45032,-49381,0,double_close
@@ -230,8 +225,6 @@ VERIFY,unknown,,2316 Norman Ave,38108,83000,1000,2,LIGHT,no remarks; assumed LIG
 VERIFY,unknown,,686 Delta Rd,38109,95000,948,3,FAIR,"remarks say ""tenant occupied""",109968,144333,18960,48018,43684,-46982,-51316,0,double_close
 VERIFY,unknown,,1860 Hearst Ave,38114,99900,900,2,FAIR,"remarks say ""renovated""",115200,151200,18000,52640,48275,-47260,-51625,0,double_close
 VERIFY,unknown,,1633 Orr St,38108,82000,825,2,LIGHT,no remarks; assumed LIGHT,99000,132000,24750,34550,30295,-47450,-51705,0,double_close
-VERIFY,unknown,,5433 Loch Lomond Rd,38116,90000,1109,3,LIGHT,no condition language; assumed LIGHT,122544,151378,33270,42511,38166,-47489,-51834,0,double_close
-VERIFY,unknown,,2174-2176 Carnes Ave,38114,74000,2666,6,LIGHT,no remarks; assumed LIGHT,166358,218345,79980,26471,21376,-47529,-52624,0,double_close
 VERIFY,unknown,,3189 Yale Ave,38112,120000,1072,3,LIGHT,no remarks; assumed LIGHT,163212,217616,32160,72088,66534,-47912,-53466,0,double_close
 VERIFY,unknown,,3223 Guernsey Ave,38112,99900,1640,4,LIGHT,no remarks; assumed LIGHT,158424,211232,49200,51697,46530,-48203,-53370,0,double_close
 VERIFY,unknown,,574 Mckinley St,38126,67500,1600,4,LIGHT,"remarks say ""as is""",110400,139840,48000,19280,15051,-48220,-52449,0,double_close
@@ -276,7 +269,6 @@ VERIFY,unknown,,3679 Suzanne Dr,38127,90000,1004,3,LIGHT,no condition language; 
 VERIFY,unknown,,2723 Barron Ave,38114,99990,1000,2,LIGHT,"remarks say ""as-is""",116000,152250,30000,41200,36876,-58790,-63114,0,double_close
 VERIFY,unknown,,3449 Hallbrook St,38127,90000,1000,3,LIGHT,no remarks; assumed LIGHT,101500,130500,30000,31050,26801,-58950,-63199,0,double_close
 VERIFY,unknown,,1984 N Dianne Cir,38114,100000,725,2,FAIR,"remarks say ""renovated""",92800,121800,14500,40460,36199,-59540,-63801,0,double_close
-VERIFY,unknown,,1764 Childers Cv,38127,95000,1100,3,LIGHT,no remarks; assumed LIGHT,111650,143550,33000,35155,30865,-59845,-64135,0,double_close
 VERIFY,unknown,,3114 Mensi St,38127,95000,1100,3,LIGHT,no remarks; assumed LIGHT,111650,143550,33000,35155,30865,-59845,-64135,0,double_close
 VERIFY,unknown,,2755 Dalewood Ave,38127,94900,1085,3,LIGHT,no remarks; assumed LIGHT,110128,141592,32550,34540,30256,-60360,-64644,0,double_close
 VERIFY,unknown,,1062 Talley Pl,38106,69900,2347,4,LIGHT,"remarks say ""fixer""",128146,164759,70410,9292,5054,-60608,-64846,0,double_close
@@ -303,7 +295,6 @@ VERIFY,unknown,,3527 Shemwell Ave,38118,105000,940,3,LIGHT,no remarks; assumed L
 VERIFY,unknown,,934 N Willett St,38107,101400,1200,3,DISTRESSED,"remarks say ""full rehab""",140400,179400,54000,34280,29918,-67120,-71482,0,double_close
 VERIFY,unknown,,566 Hewlett Rd,38116,115000,1025,4,LIGHT,no remarks; assumed LIGHT,126331,156056,30750,47682,43307,-67318,-71693,0,double_close
 VERIFY,unknown,,2606 Deadrick Ave,38114,105000,919,2,LIGHT,no remarks; assumed LIGHT,106604,139918,27570,37053,32769,-67947,-72231,0,double_close
-VERIFY,unknown,,3076 Jean Dr,38118,107000,950,3,LIGHT,no condition language; assumed LIGHT,110200,137750,28500,38640,34340,-68360,-72660,0,double_close
 VERIFY,unknown,,3981 Hammett Dr,38109,134000,893,3,TURNKEY,"remarks say ""move in ready""",114304,150024,4465,65548,60840,-68452,-73160,0,double_close
 VERIFY,unknown,,3332 Clearbrook St,38118,109900,1200,3,LIGHT,no remarks; assumed LIGHT,124800,156000,36000,41360,37013,-68540,-72887,0,double_close
 VERIFY,unknown,,3044 Egypt Central Rd,38128,100000,1639,3,LIGHT,no condition language; assumed LIGHT,128170,158327,49170,30549,26233,-69451,-73767,0,double_close
@@ -328,7 +319,6 @@ VERIFY,unknown,,5262 Cottonwood Rd,38118,125000,1072,3,LIGHT,no remarks; assumed
 VERIFY,unknown,,4151 Arrowood Ave,38118,127000,1064,3,LIGHT,no remarks; assumed LIGHT,123424,154280,31920,44477,40121,-82523,-86879,0,double_close
 VERIFY,unknown,,2872 Churchill St,38118,129000,1100,3,LIGHT,no remarks; assumed LIGHT,127600,159500,33000,46320,41947,-82680,-87053,0,double_close
 VERIFY,unknown,,7778 Shadowland Dr,38125,160000,1160,2,LIGHT,no condition language; assumed LIGHT,173420,226200,34800,76594,70997,-83406,-89003,0,double_close
-VERIFY,unknown,,3421 Piney Woods Ave,38118,125000,1200,3,LIGHT,no remarks; assumed LIGHT,124800,156000,36000,41360,37013,-83640,-87987,0,double_close
 VERIFY,unknown,,4488 Hollow Valley Cv,38141,150000,1600,3,FAIR,"remarks say ""renovated""",154560,198720,32000,66192,60682,-83808,-89318,0,double_close
 VERIFY,unknown,,5991 Lofty Oak Rd,38115,110000,1666,3,LIGHT,no remarks; assumed LIGHT,122618,153272,49980,25853,21568,-84147,-88432,0,double_close
 VERIFY,unknown,,3076 Clarendon Rd,38118,129900,1300,3,LIGHT,no remarks; assumed LIGHT,135200,169000,39000,45640,41250,-84260,-88650,0,double_close
@@ -384,72 +374,103 @@ VERIFY,unknown,,7317 Eggleston Rd,38125,214900,1420,3,LIGHT,no remarks; assumed 
 VERIFY,unknown,,5655 Falling Bark Dr,38134,230000,2650,4,LIGHT,no remarks; assumed LIGHT,217035,289380,79500,62424,56767,-167576,-173233,0,double_close
 VERIFY,unknown,,5533 Lacey Cv,38135,235000,1800,4,LIGHT,no condition language; assumed LIGHT,183600,237150,54000,64520,58941,-170480,-176059,0,double_close
 VERIFY,unknown,,1271 Harbert Ave,38104,263900,2065,3,LIGHT,"remarks say ""fixer""",228719,299590,61950,88153,82335,-175747,-181565,0,double_close
+WATCH,active,"LIVE ON REDFIN at $14,999, 864sqft, 3bd/1ba, built 1926, listed 31 days",2351 Marble Ave,38108,14999,864,3,SHELL,set by operator,103680,138240,51840,10736,6556,-4263,-8443,4263,double_close
+WATCH,active,"LIVE ON REDFIN $18,500, 4bd/1ba, built 1918, listed 29 days",64 W Gage Ave,38109,18500,1000,4,SHELL,set by operator,116000,152250,60000,11200,6987,-7300,-11513,7300,double_close
 WATCH,active,"Active, $42,000, 2bd/1ba, as-is cash sale",788 E Waldorf Ave,38106,42000,1000,2,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,-10950,-15199,10950,double_close
 WATCH,active,"LIVE $55,995 after a $4,000 drop, 875sqft, 3bd/1ba, Enterprise REALTORS agent Suzanne Smith",771 Carrolton Ave,38127,55995,875,3,FAIR,"remarks say ""excellent condition""",98000,126000,17500,41100,36822,-14895,-19173,14895,double_close
-WATCH,active,dup guard,2681 Donna Ave,38114,55000,804,2,LIGHT,no condition language; assumed LIGHT,102912,135072,24120,37918,33639,-17082,-21361,17082,double_close
 WATCH,active,"LIVE $55,000, 1,222sf, 2bd/1ba, Keller Williams agent Caleb Hall",1444 Springdale St,38108,55000,1222,2,LIGHT,no condition language; assumed LIGHT,119145,158860,36660,36742,32426,-18258,-22574,18258,double_close
 WATCH,active,"Active, $55,000 after a $25K drop, Crye-Leike agent Kevin Woods",2729 Fizer Rd,38114,55000,1444,3,FAIR,"remarks say ""cosmetic""",106278,139490,28880,35515,31237,-19485,-23763,19485,double_close
 WATCH,active,"Active, $50,000, 4bd/2ba 1,200sf, Crye-Leike agent Lee Williams",1380 Quinn Ave,38106,50000,1200,4,LIGHT,no condition language; assumed LIGHT,109200,140400,36000,30440,26173,-19560,-23827,19560,double_close
 WATCH,active,"LIVE $49,900 after a $25,000 drop, 831sqft, 3bd/1ba, ResiAmerica agent Chris Mosby",1654 Ely St,38106,49900,831,3,LIGHT,"remarks say ""as-is""",93072,119664,24930,30220,25996,-19680,-23904,19680,double_close
-WATCH,active,"ACTIVE $59,900, 5bd/2ba brick, approx 2,508sf, Fox Meadows, 2 days on market",5284 Flowering Peach Dr,38115,59900,973,2,LIGHT,"remarks say ""as-is""",112868,141085,29190,39818,35506,-20082,-24394,20082,double_close
-WATCH,active,"LIVE $55,000, 946sf, 3bd/1ba, Crye-Leike agent Tyler Tapley",2323 Shasta Ave,38108,55000,946,3,LIGHT,no condition language; assumed LIGHT,102878,137170,28380,33635,29372,-21365,-25628,21365,double_close
+WATCH,active,"LIVE $59,900, 973sqft, 2bd/1.5ba CONDO, eXp agent Abdullah Abunasrahe - OWNER FINANCING AVAILABLE",5284 Flowering Peach Dr,38115,59900,973,2,LIGHT,no condition language; assumed LIGHT,112868,141085,29190,39818,35506,-20082,-24394,20082,double_close
+WATCH,active,"LIVE ON REDFIN $65,000, 2bd/1ba, built 1944, listed 71 days",2455 Twain Ave,38114,65000,900,2,LIGHT,no condition language; assumed LIGHT,115200,151200,27000,43640,39308,-21360,-25692,21360,double_close
+WATCH,active,"LIVE $55,000, 946sf, 3bd/1ba, Crye-Leike agent Tyler Tapley",2323 Shasta Ave,38108,55000,946,3,LIGHT,set by operator,102878,137170,28380,33635,29372,-21365,-25628,21365,double_close
 WATCH,active,"Active, $60,000, 2bd/1ba 1,032sf, Keller Williams",1752 Eldridge Ave,38108,60000,1032,2,LIGHT,no remarks; assumed LIGHT,112230,149640,30960,37601,33300,-22399,-26700,22399,double_close
+WATCH,active,"LIVE $65,000 after a $40,000 drop, 1,109sqft, 3bd/1ba, Crye-Leike agent Scott Housewirth",5433 Loch Lomond Rd,38116,65000,1109,3,LIGHT,no condition language; assumed LIGHT,122544,151378,33270,42511,38166,-22489,-26834,22489,double_close
+WATCH,active,"LIVE $79,900 after a $5,000 drop, 1,188sqft listed (agent text says 1,536), 3bd/1ba, Trelora agent LaQuita Jordan",1474 S Prescott St,38111,79900,1188,3,LIGHT,no condition language; assumed LIGHT,146718,193050,35640,57063,51607,-22837,-28293,22837,double_close
+WATCH,active,"LIVE $87,900, 1,182sqft, 3bd/2 FULL baths, Braden Braden and Braden agent John Cornes",753 Tate Ave,38126,87900,1182,3,TURNKEY,"remarks say ""move-in ready""",115245,145977,5910,64762,60054,-23138,-27846,23138,double_close
 WATCH,active,"ACTIVE $85,000, 1,250sf, 3bd/1ba, central heat and air",3406 Buchanan Ave,38122,85000,1000,3,LIGHT,no condition language; assumed LIGHT,145000,181250,30000,61500,56031,-23500,-28969,23500,double_close
+WATCH,active,"LIVE ON REDFIN $90,000, 2bd/1ba, built 1923, part of a 19-property portfolio",3215 Choctaw Ave,38111,90000,1000,2,FAIR,"remarks say ""tenant occupied""",137750,181250,20000,66425,61653,-23575,-28347,23575,double_close
+WATCH,active,"LIVE ON REDFIN $75,000, 3bd/1ba, built 1972, FOR SALE BY OWNER, listed 308 DAYS",3421 Piney Woods Ave,38118,75000,1000,3,FAIR,set by operator,116000,145000,20000,51200,46839,-23800,-28161,23800,double_close
 WATCH,active,"LIVE 4544 Sugar Creek RD at $89,000 after an $8,000 drop, 976sqft, 3bd/1ba",4544 Sugar Creek Dr,38118,89000,976,3,TURNKEY,"remarks say ""turnkey""",113216,141520,4880,64371,59670,-24629,-29330,24629,double_close
+WATCH,active,"LIVE $100,000, 1,162sqft, 3bd/1ba",3644 Faxon Ave,38122,100000,1162,3,FAIR,"remarks say ""newer roof""",151060,188825,23240,72502,66978,-27498,-33022,27498,double_close
+WATCH,active,"LIVE ON REDFIN $84,900, 3bd/2ba, built 1948, listed 80 days",3839 S Goodman Cir,38111,84900,1000,3,LIGHT,"remarks say ""as-is""",137750,181250,30000,56425,51690,-28475,-33210,28475,double_close
 WATCH,active,"ACTIVE $74,900, 3bd/1.5ba, sold as-is",1640 Buxton Ave,38116,74900,1000,3,LIGHT,"remarks say ""needs tlc""",123250,152250,30000,46275,41914,-28625,-32986,28625,double_close
+WATCH,active,"LIVE ON REDFIN $85,000, 3bd/1ba, FULLY RENOVATED",1972 Whitney Ave,38127,85000,1000,3,TURNKEY,set by operator,101500,130500,5000,56050,51409,-28950,-33591,28950,double_close
 WATCH,active,"Active, $76,000 after $4K drop, Kaizen Realty agent Curtis Bleeker",2607 Barron Ave,38114,76000,1100,3,LIGHT,no condition language; assumed LIGHT,127600,167475,33000,46320,41947,-29680,-34053,29680,double_close
+WATCH,active,"LIVE $90,000, 1,646sqft, 3bd/1ba, Crye-Leike agent Erin Dianni",1626 Robin Hood Ln,38111,90000,1646,3,FAIR,set by operator,143860,189290,32920,57782,52330,-32218,-37670,32218,double_close
+WATCH,active,"LIVE ON REDFIN $99,000, 3bd/1ba, built 1932, listed 12 days",759 Ellsworth St,38111,99000,1000,3,FAIR,"remarks say ""tenant occupied""",137750,181250,20000,66425,61653,-32575,-37347,32575,double_close
+WATCH,active,"LIVE ON REDFIN $99,900, 3bd/1.5ba",4084 Wildwood Dr,38111,99900,1000,3,FAIR,"remarks say ""cosmetic""",137750,181250,20000,66425,61653,-33475,-38247,33475,double_close
+WATCH,active,"LIVE ON REDFIN $85,000, 3bd/1ba, Whitehaven",4518 Whiteside St,38109,85000,1000,3,FAIR,set by operator,116000,152250,20000,51200,46839,-33800,-38161,33800,double_close
+WATCH,active,"LIVE ON REDFIN $90,000, 2bd/1ba, RECENTLY REHABBED",1772 Preston St,38106,90000,1000,2,TURNKEY,set by operator,101500,130500,5000,56050,51409,-33950,-38591,33950,double_close
 WATCH,active,"LIVE $97,000 after a $5,000 drop, 826sqft, 2bd/1ba, KAIZEN Realty agent Jeremy Veldman",2119 Pendleton St,38114,97000,826,2,TURNKEY,"remarks say ""fully renovated""",105728,138768,4130,59880,55214,-37120,-41786,37120,double_close
+WATCH,active,"LIVE $100,000, 1,613sqft, 4bd/1ba, Keller Williams agent Adam Watson",3417 Rockwood Ave,38122,100000,1613,4,FAIR,"remarks say ""renovated""",148396,185495,32260,61617,56140,-38383,-43860,38383,double_close
 PASS,active,"Active, $35,000, 3bd/2ba 1,525sf, Harris & Harris Realty",2396 Golden Ave,38108,35000,1525,3,LIGHT,no remarks; assumed LIGHT,105225,140300,45750,17908,13697,-17092,-21303,17092,double_close
 PASS,active,"Active on Zillow and Redfin, $39,900, Enterprise Realtors",5022 Harrington Ave,38118,39900,1465,3,LIGHT,no condition language; assumed LIGHT,107824,134780,43950,21527,17297,-18373,-22603,18373,double_close
 PASS,active,"Active, $35,000, 3bd/1ba 1,400sf",749 E Trigg Ave,38106,35000,1400,3,LIGHT,"remarks say ""as-is""",98000,126000,42000,16600,12413,-18400,-22587,18400,double_close
+PASS,active,"LIVE $59,900 after a $30,000 drop, 1,080sqft, 3bd/1ba, eXp agent Garth Warde",1656 Barton St,38106,59900,1080,3,LIGHT,set by operator,109620,140940,32400,34334,30052,-25566,-29848,25566,double_close
 PASS,active,"LIVE $60,000 after a $15,000 drop, 1,147sf, 3bd/1ba, Crye-Leike agent Heath West",2469 Dexter Ave,38108,60000,1147,3,LIGHT,no condition language; assumed LIGHT,111832,149110,34410,33872,29585,-26128,-30415,26128,double_close
 PASS,active,"LIVE $60,000, 1,272sqft, 4BED 1 bath, Crye-Leike agent Tyler Tapley",2984 Benjestown Rd,38127,60000,1272,4,LIGHT,"remarks say ""as-is""",115752,148824,38160,32866,28573,-27134,-31427,27134,double_close
 PASS,active,"Active, $40,000, Harris & Harris Realty Group. Same seller as 941 Jehl Ave.",3522 Debby Dr,38127,40000,1474,2,LIGHT,no condition language; assumed LIGHT,94926,122047,44220,12228,8065,-27772,-31935,27772,double_close
 PASS,active,"ACTIVE $49,900, 1,802sf, 3bd/2.5ba, MLS 10232100, Mainstay Brokerage agent Michelle Woodland-Lidster",5191 Orangewood Rd,38134,49900,1802,3,DISTRESSED,"remarks say ""fire damage""",160828,214438,81090,21490,16427,-28410,-33473,28410,double_close
-PASS,active,"ACTIVE $74,900, 964sf, 3bd/1ba, MLS 10224864, Trelora agent Carl Purifoy",5423 Lexie St,38116,74900,964,3,LIGHT,no condition language; assumed LIGHT,118813,146769,28920,44249,39906,-30651,-34994,30651,double_close
+PASS,active,"LIVE ON REDFIN $59,500, 4bd/1ba, built 1928, Soulsville",1189 Azalia St,38106,59500,1000,4,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,-28450,-32699,28450,double_close
+PASS,active,"LIVE $74,900 after a $20,000 drop, 964sqft, 3bd/1ba, Trelora agent Carl Purifoy",5423 Lexie St,38116,74900,964,3,LIGHT,no condition language; assumed LIGHT,118813,146769,28920,44249,39906,-30651,-34994,30651,double_close
 PASS,active,"LIVE $78,000, 812sqft, 2bd/1ba, Herenton Homes agent Michael Gray",2657 Enterprise Ave,38114,78000,812,2,FAIR,"remarks say ""tenant occupied""",103936,136416,16240,46515,42202,-31485,-35798,31485,double_close
+PASS,active,"LIVE $65,800, 1,352sf, 3bd/2ba, Fast Track Realty agent Henry Pineda",1212 Merchant St,38108,65800,1352,3,FAIR,set by operator,101400,135200,27040,33940,29680,-31860,-36120,31860,double_close
 PASS,active,"Active, $69,900, Renshaw Company agent Caleb Parr",689 Baltimore St,38114,69900,936,2,LIGHT,no condition language; assumed LIGHT,108576,142506,28080,37923,33629,-31977,-36271,31977,double_close
+PASS,active,"LIVE ON REDFIN $64,900, 1,043sqft, 3bd/1ba, built 1954",3855 Belleau St,38127,64900,1043,3,LIGHT,no condition language; assumed LIGHT,105864,136112,31290,32815,28547,-32085,-36353,32085,double_close
 PASS,active,"LIVE $79,000 after a $16,000 drop, 816sqft, 2bd/1ba, Tiger Realty agent Jennifer Clark",4711 Dalton Rd,38109,79000,816,2,FAIR,"remarks say ""tenant occupied""",104448,137088,16320,46794,42479,-32206,-36521,32206,double_close
 PASS,active,"Active, $65,000 after a $50,000 price drop, Empire Realty",1388 Preston St,38106,65000,1267,3,LIGHT,no condition language; assumed LIGHT,115297,148239,38010,32698,28407,-32302,-36593,32302,double_close
 PASS,active,"Active, $75,500 after a $25K drop, 2bd/1ba 834sf",1580 Marianna St,38114,75500,834,2,LIGHT,no condition language; assumed LIGHT,106752,140112,25020,39706,35411,-35794,-40089,35794,double_close
+PASS,active,"LIVE ON REDFIN $77,500, 3bd/1ba in Frayser",3521 Denver St,38127,77500,1000,3,FAIR,"remarks say ""tenant occupied""",101500,130500,20000,41050,36764,-36450,-40736,36450,double_close
+PASS,active,"LIVE $65,000 after a $5,000 drop, 1,519sqft, 4bd/1ba, Crye-Leike agent Scott Housewirth",600 E Mckellar Ave,38106,65000,1519,4,FAIR,set by operator,97824,125773,30380,28097,23869,-36903,-41131,36903,double_close
+PASS,active,"LIVE $82,500, 1,136sqft, 3bd/1ba, Crye-Leike agent Crystal Mitchell",5039 Childs Dr,38116,82500,1136,3,LIGHT,no condition language; assumed LIGHT,125528,155064,34080,43790,39432,-38710,-43068,38710,double_close
 PASS,active,"Active, $68,000 after a $12K drop, 2bd/1ba 658sf",832 Maywood St,38114,68000,658,2,LIGHT,no condition language; assumed LIGHT,84224,110544,19740,29217,25019,-38783,-42981,38783,double_close
 PASS,active,"Active, $70,000, 3bd/1ba, 1 acre of land, 42 days on market",2219 Pratt St,38106,70000,1000,3,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,-38950,-43199,38950,double_close
+PASS,active,"LIVE ON REDFIN $70,000, 3bd/1ba, built 1952, AUCTION",1025 Cindy Ln,38127,70000,1000,3,LIGHT,no condition language; assumed LIGHT,101500,130500,30000,31050,26801,-38950,-43199,38950,double_close
+PASS,active,"LIVE on the 38108 for-sale page at $58,000, 912sf, 2bd/1ba, KAIZEN Realty agent LaJuana Miller",1456 N Hollywood St,38108,58000,912,2,DISTRESSED,set by operator,99180,132240,41040,18386,14189,-39614,-43811,39614,double_close
+PASS,active,"LIVE ON REDFIN $95,000, 1,104sqft, 4bd/1.5ba, NEW ROOF",2556 Fontaine Rd,38106,95000,1104,4,TURNKEY,"remarks say ""new roof""",100464,129168,5520,54805,50172,-40195,-44828,40195,double_close
 PASS,active,"Active, $75,000, 1,295sf",1455 Doris Ave,38106,75000,1295,3,LIGHT,"remarks say ""as-is""",117845,151515,38850,33642,29341,-41358,-45659,41358,double_close
+PASS,active,"LIVE $93,900 after a $9,000 PRICE INCREASE, 720sqft, 2bd/1ba, Crye-Leike agent William Haynes",3471 Heckle Ave,38111,93900,720,2,FAIR,"remarks say ""tenant occupied""",109440,144000,14400,52208,47860,-41692,-46040,41692,double_close
 PASS,active,"Active, $83,000 after $5K drop, 3bd/1ba 1,195sf",1416 Alamo St,38114,83000,1195,3,LIGHT,no condition language; assumed LIGHT,124280,163118,35850,41146,36801,-41854,-46199,41854,double_close
 PASS,active,"LIVE $80,000, 1,248sf, 2bd/1ba, eXp Realty agent Michael Valenza",2601 Jackson Ave,38108,80000,1248,2,LIGHT,no condition language; assumed LIGHT,121680,162240,37440,37736,33410,-42264,-46590,42264,double_close
 PASS,active,"LIVE $85,000, 1,187sqft, 3bd/1ba, BenchMark agent Chelena Allen",1196 Cannon St,38106,85000,1187,3,FAIR,"remarks say ""tenant occupied""",108017,138879,23740,41872,37566,-43128,-47434,43128,double_close
+PASS,active,"LIVE ON REDFIN $89,500, 3bd/1ba, built 1940, FOR SALE BY OWNER",1639 Orr St,38108,89500,1000,3,FAIR,set by operator,108750,145000,20000,46125,41801,-43375,-47699,43375,double_close
+PASS,active,"LIVE ON REDFIN $94,950, 3bd/1ba, built 1953, listed 92 days",3076 Jean Dr,38118,94950,1000,3,FAIR,set by operator,116000,145000,20000,51200,46839,-43750,-48111,43750,double_close
+PASS,active,"LIVE ON REDFIN $95,000, 4bd/2ba, built 1945",3562 Fuller Rd,38118,95000,1000,4,FAIR,"remarks say ""good condition""",116000,145000,20000,51200,46839,-43800,-48161,43800,double_close
 PASS,active,"ACTIVE $89,900, approx 1,400sf, 2bd/1ba, Process Realty agent Juan Brooks",956 Dillworth St,38122,89900,1400,2,LIGHT,"remarks say ""dated""",140000,175000,42000,46000,41596,-43900,-48304,43900,double_close
+PASS,active,"LIVE ON REDFIN $75,000, 3bd/1ba, built 1970, listed 19 days",3240 Mario St,38127,75000,1000,3,LIGHT,"remarks say ""as-is""",101500,130500,30000,31050,26801,-43950,-48199,43950,double_close
 PASS,active,"LIVE $74,900 after a $40,000 drop, 1,181sqft, 3bd/1.5ba, Trelora agent LaQuita Jordan",3242 Markley St,38127,74900,1181,3,LIGHT,no condition language; assumed LIGHT,107471,138177,35430,29800,25539,-45100,-49361,45100,double_close
 PASS,active,"ACTIVE $70,000 to $75,000 depending on source, 1,551sf, 3bd/2.5ba, Assured Real Estate Services",3157 Tulip Poplar Dr,38115,70000,1551,3,LIGHT,no condition language; assumed LIGHT,114154,142692,46530,23378,19124,-46622,-50876,46622,double_close
 PASS,active,"LIVE $90,000 after a $5,000 drop, 891sqft, 3bd/1ba, Renshaw agent Caleb Parr",3125 Sheffield Cv,38118,90000,891,3,LIGHT,no condition language; assumed LIGHT,114048,142560,26730,43104,38777,-46896,-51223,46896,double_close
 PASS,active,"Active, $84,900, 5bd/2ba 2,169sf",530 Marianna St,38111,84900,2169,5,LIGHT,no condition language; assumed LIGHT,160723,211478,65070,37436,32314,-47464,-52586,47464,double_close
 PASS,active,"LIVE $37,900 after a $17,000 drop, 2bd/1ba, The Home Partners agent Nicole Sykes",2001 Belmar St,38106,37900,,2,LIGHT,no condition language; assumed LIGHT,0,0,0,-10000,-10000,-47900,-47900,47900,double_close
-PASS,active,"Active, $90,000, 3bd/1ba 1,646sf, Crye-Leike",1626 Robin Hood Ln,38111,90000,1646,3,LIGHT,no condition language; assumed LIGHT,143860,189290,49380,41322,36230,-48678,-53770,48678,double_close
+PASS,active,"LIVE ON REDFIN $95,000, 3bd/2ba, built 1960",1764 Childers Cv,38127,95000,1100,3,FAIR,"remarks say ""tenant occupied""",111650,143550,22000,46155,41824,-48845,-53176,48845,double_close
 PASS,active,"ACTIVE $95,000, 2,187sf, 4bd/2ba, C21 Patterson agent Taneisha Lomax",782 N Highland St,38122,95000,2187,4,LIGHT,"remarks say ""needs tlc""",170586,213232,65610,43800,38630,-51200,-56370,51200,double_close
-PASS,active,"LIVE $65,000 after a $5,000 drop, 1,519sqft, 4bd/1ba, Crye-Leike agent Scott Housewirth",600 E Mckellar Ave,38106,65000,1519,4,LIGHT,no condition language; assumed LIGHT,97824,125773,45570,12907,8734,-52093,-56266,52093,double_close
 PASS,active,"LIVE $97,900 after a $2,000 drop, 1,257sqft, 3bd/1ba, Memphis Metro Realty agent Randall Weatherall",2716 Dwight Rd,38114,97900,1257,3,LIGHT,no condition language; assumed LIGHT,130728,171580,37710,43800,39428,-54100,-58472,54100,double_close
 PASS,active,"Active, $95,000, 3bd/2ba 1,574sf, Crye-Leike agent Monica Bynum",3078 Chisca Ave,38111,95000,1574,3,LIGHT,no condition language; assumed LIGHT,137568,181010,47220,39078,34706,-55922,-60294,55922,double_close
 PASS,active,"ACTIVE $87,900, 3bd/1ba brick handyman special, Leco Realty agent Lowell Brister",1619 Buxton Ave,38116,87900,1000,3,DISTRESSED,"remarks say ""structural""",123250,152250,45000,31275,26969,-56625,-60931,56625,double_close
 PASS,active,"Active, $82,500 after $5K drop, 2bd/2ba 1,373sf",1515 Semmes St,38114,82500,1373,2,LIGHT,"remarks say ""as-is""",109840,144165,41190,25698,21446,-56802,-61054,56802,double_close
 PASS,active,"Active, $100,000, 3bd/1ba 1,026sf",3075 Edgeware Rd S,38118,100000,1026,3,LIGHT,no remarks; assumed LIGHT,119016,148770,30780,42531,38194,-57469,-61806,57469,double_close
 PASS,active,"ACTIVE $130,000, 2bd/2ba, 1,239sf",2205 Oldfield Dr,38134,130000,1239,2,LIGHT,no condition language; assumed LIGHT,169124,225498,37170,71217,65651,-58783,-64349,58783,double_close
+PASS,active,"LIVE $95,000, 1,432sqft, 4bd/2ba, Keller Williams agent Ashley Edwards",3616 Kimball Ave,38111,95000,1432,4,LIGHT,"remarks say ""as-is""",125157,164680,42960,34650,30327,-60350,-64673,60350,double_close
 PASS,active,"Active, $99,900, 2bd/1ba 821sf",2705 Mcmurray St,38118,99900,821,2,LIGHT,no remarks; assumed LIGHT,105088,131360,24630,38932,34645,-60968,-65255,60968,double_close
 PASS,active,"ACTIVE $110,000 to $120,000 depending on source, 4bd/2ba, 1,347sf, 0.73 ACRE lot, eXp Realty",2166 Thomas Rd,38134,110000,1347,4,LIGHT,no condition language; assumed LIGHT,141435,188580,40410,48594,44176,-61406,-65824,61406,double_close
 PASS,active,"LIVE $94,900 after a $35,000 drop, 1,683sqft, 3bd/2ba, Trelora agent LaQuita Jordan",2067 Wellons Ave,38127,94900,1683,3,FAIR,"remarks say ""cosmetic""",108385,139352,33660,32210,27938,-62690,-66962,62690,double_close
 PASS,active,"LIVE $99,900 after a $10,000 drop, 918sqft, 3bd/1ba, CrestCore agent Dean Harris",2877 Brewer Ave,38114,99900,918,3,LIGHT,no condition language; assumed LIGHT,106488,139766,27540,37002,32718,-62898,-67182,62898,double_close
 PASS,active,"ACTIVE $95,000, brick 3bd/1ba, Crye-Leike agent James Anson Underwood",5332 Millbranch Rd,38116,95000,1000,3,DISTRESSED,"remarks say ""no utilities""",123250,152250,45000,31275,26969,-63725,-68031,63725,double_close
-PASS,active,"LIVE $65,800, 1,352sf, 3bd/2ba, Fast Track Realty agent Henry Pineda",1212 Merchant St,38108,65800,1352,3,DISTRESSED,"remarks say ""structural""",101400,135200,60840,140,140,-65660,-65660,65660,double_close
 PASS,active,"Active, $89,000, 3bd/2ba 1,470sf",4801 James Kent Ct,38118,89000,1470,3,LIGHT,no remarks; assumed LIGHT,108192,135240,44100,21634,17402,-67366,-71598,67366,double_close
 PASS,active,"ACTIVE $99,900, 1,887sf, 4bd/3ba, MLS 10230369, Keller Williams, listed 9/13/2026",1785 Homedale Ave,38116,99900,1887,4,LIGHT,no condition language; assumed LIGHT,136336,168415,56610,28825,24494,-71075,-75406,71075,double_close
 PASS,active,"LIVE $89,900, 1,506sf, 4bd/2ba, Crye-Leike agent Scott Housewirth",962 Biggs St,38108,89900,1506,4,LIGHT,"remarks say ""dated""",103914,138552,45180,17560,13354,-72340,-76546,72340,double_close
-PASS,active,"LIVE $89,900 after a $25,000 drop, 1,026sqft, 3bd/1ba, Renshaw agent Caleb Parr",1532 Silver St,38106,89900,1026,3,DISTRESSED,"remarks say ""shell""",104139,133893,46170,16727,12523,-73173,-77377,73173,double_close
 PASS,active,"LIVE $99,900 after a $25,000 drop, 1,355sqft, all-brick DUPLEX, Crye-Leike agent Scott Housewirth",1481 Oaklawn St,38114,99900,1355,4,LIGHT,no condition language; assumed LIGHT,108400,142275,40650,25230,20984,-74670,-78916,74670,double_close
 PASS,active,"Active, $65,000 after $10K drop, 4bd/2.5ba 2,062sf",2575 Rozelle St,38114,65000,2062,4,DISTRESSED,"remarks say ""fire damage""",128669,168878,92790,-12722,-12722,-77722,-77722,77722,double_close
 PASS,active,"Active, $95,000, 3bd/1ba 1,465sf, Kaizen Realty",776 Newell St,38111,95000,1465,3,DISTRESSED,"remarks say ""gutted""",128041,168475,65925,13704,9450,-81296,-85550,81296,double_close
+PASS,active,"LIVE $89,900 after a $25,000 drop, 1,026sqft, 3bd/1ba, Renshaw agent Caleb Parr",1532 Silver St,38106,89900,1026,3,SHELL,set by operator,104139,133893,61560,1337,1337,-88563,-88563,88563,double_close
 PASS,active,"ACTIVE $120,000, 4bd/2ba, Haledale Village",1011 Haledale Rd,38116,120000,1400,4,LIGHT,"remarks say ""as-is""",119000,147000,42000,31300,27005,-88700,-92995,88700,double_close
+PASS,active,"LIVE $65,000 after a $25,000 drop, 2,999sqft on 1.08 ACRES, 4bd/2ba, Sell Your Home Services agent Daniel Demers",890 Craft Rd,38116,65000,2999,4,SHELL,set by operator,198834,245618,179940,-50756,-50756,-115756,-115756,115756,double_close
 PASS,active,"ACTIVE $270,000, 1,092sf, 3bd/2ba, MLS 10234735, Mossy Oak Properties, new listing",4955 Amboy Rd,38117,270000,1200,3,LIGHT,no condition language; assumed LIGHT,202800,265200,36000,95960,90066,-174040,-179934,174040,double_close
 DEAD,conflict,"Zillow shows $39,500 after a $10,450 cut on 10/27; Homes.com shows $49,950 after a $29K drop. Newly built, everything new.",2352 Shasta Ave,38108,49950,1259,3,LIGHT,no condition language; assumed LIGHT,122752,163670,37770,0,0,0,0,0,double_close
-DEAD,not_assignable,"LIVE $50,000, 1,553sf, 3bd/2ba, The Home Partners Realty agent Timishia Ortiz",2204 Clayton Ave,38108,50000,1553,3,LIGHT,no condition language; assumed LIGHT,107157,142876,46590,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE $50,000, 1,553sf, 3bd/2ba, The Home Partners Realty agent Timishia Ortiz",2204 Clayton Ave,38108,50000,1553,3,FAIR,set by operator,107157,142876,31060,0,0,0,0,0,double_close
 DEAD,not_assignable,"LIVE $19,000 after an $11,000 drop, 1,895sf, 3bd/1ba, Crye-Leike agent Tyler Tapley",2356 Dexter Ave,38108,19000,1895,3,LIGHT,no condition language; assumed LIGHT,120806,161075,56850,0,0,0,0,0,double_close
 DEAD,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",891 Meagher St,38108,9900,1080,2,LIGHT,no remarks; assumed LIGHT,117450,156600,32400,0,0,0,0,0,double_close
 DEAD,sold,"CLOSED 12/16/2022 for $20,000 after 574 days on market, MLS 10099633",2316 Eldridge Ave,38108,29900,1000,3,LIGHT,no condition language; assumed LIGHT,108750,145000,30000,0,0,0,0,0,double_close
@@ -459,9 +480,10 @@ DEAD,conflict,"Two records: Homes.com calls it OFF MARKET with a $21,350 estimat
 DEAD,sold,"SOLD 7/9/2025 for between $35,001 and $40,000, 1,075sf, 2bd/2ba, MLS 8766910",1011 Harrison St,38108,37439,1075,2,LIGHT,no condition language; assumed LIGHT,116906,155875,32250,0,0,0,0,0,double_close
 DEAD,sold,"SOLD 5/15/2025 for $50,000, MLS 10195174",2181 Brown Ave,38108,30000,1000,2,LIGHT,no condition language; assumed LIGHT,108750,145000,30000,0,0,0,0,0,double_close
 DEAD,sold,"sold twice on record: $16,000 on 12/8/2025 and $25,000 on 3/27/2026",2633 Midland Ave,38111,25000,800,2,LIGHT,no remarks; assumed LIGHT,121600,160000,24000,0,0,0,0,0,double_close
-DEAD,not_assignable,"Active, $94,900 after a $5K drop, 3bd/1ba 1,162sf",3246 Chisca Ave,38111,94900,1162,3,FAIR,"remarks say ""tenant occupied""",143507,188825,23240,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE $86,400 after a $14,000 drop, 1,162sqft, 3bd/1ba, CrestCore agent Dean Harris",3246 Chisca Ave,38111,86400,1162,3,LIGHT,no condition language; assumed LIGHT,143507,188825,34860,0,0,0,0,0,double_close
 DEAD,rental,"sold 12/1/2025 for $70,000; now listed for rent at $1,075/mo",1106 Parkland Rd,38111,79000,843,2,FAIR,"remarks say ""newer roof""",128136,168600,16860,0,0,0,0,0,double_close
-DEAD,not_assignable,"ACTIVE $42,000, 1,108sf, 3bd/2ba, MLS 10224870, Zach Taylor Real Estate, new listing",2157 Wabash Ave,38114,28000,1108,3,DISTRESSED,"remarks say ""no utilities""",115232,151242,49860,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $23,000, 1,108sqft, 3bd/1.5ba, built 1960, LISTED 155 DAYS",2157 Wabash Ave,38114,23000,1108,3,DISTRESSED,set by operator,115232,151242,49860,0,0,0,0,0,double_close
+DEAD,not_sfr,"LIVE ON REDFIN $74,000, 6bd/3ba, built 1964, listed 85 days",2174-2176 Carnes Ave,38114,74000,2666,6,LIGHT,"remarks say ""as is""",166358,218345,79980,0,0,0,0,0,double_close
 DEAD,not_sfr,"ACTIVE $30,000, 6bd/4ba DUPLEX, 1,372sqft, MLS 10227498, Crye-Leike agent Tyler Tapley",1049 S Willett Ave,38114,30000,2000,6,LIGHT,no condition language; assumed LIGHT,136000,178500,60000,0,0,0,0,0,double_close
 DEAD,sold,"sold; also the known comp trap, allow_multi false",1987 Murley Ave,38114,95000,3000,6,LIGHT,no condition language; assumed LIGHT,187200,245700,90000,0,0,0,0,0,double_close
 DEAD,not_sfr,"$95,000, 1,854sf, 4bd/2.5ba, newly renovated CONDO",3340 Kirby Trees Place 18,38115,95000,1400,3,FAIR,"remarks say ""rented""",112000,140000,28000,0,0,0,0,0,double_close
@@ -481,6 +503,7 @@ DEAD,not_assignable,"ACTIVE $59,000, 808sf, 2bd/1ba, built 1947, MLS 10234880, M
 DEAD,sold,"sold 10/2/2026 for $18,750; was part of an 8-unit duplex package, all 8 sold together",1074 Overton Park Ave,38105,25000,1200,2,FAIR,"remarks say ""cosmetic""",182520,238680,24000,0,0,0,0,0,double_close
 DEAD,conflict,"$55,000 on Redfin but $36,500 on a later Redfin page and $199,000 on REMAX; a McLemore Auction sold record also exists",509 Leath St,38105,45000,1000,3,LIGHT,no remarks; assumed LIGHT,169650,221850,30000,0,0,0,0,0,double_close
 DEAD,pending,"PENDING, MLS 10228206. Cut from $56,000 to $100,000 on 11/4/2026 which looks like a data error",2988 Danville Rd,38118,100000,1200,3,LIGHT,no condition language; assumed LIGHT,124800,156000,36000,0,0,0,0,0,double_close
+DEAD,not_sfr,"LIVE ON REDFIN $46,000, 2bd/2ba CONDO unit 56",4721 Queens Lace Ct 56,38118,46000,1079,2,LIGHT,no condition language; assumed LIGHT,125164,156455,32370,0,0,0,0,0,double_close
 DEAD,not_sfr,Bartlett Highlands condo,3374 Coachouse Cove 67B,38134,125000,1552,3,LIGHT,no condition language; assumed LIGHT,149923,199898,46560,0,0,0,0,0,double_close
 DEAD,not_sfr,"Condo unit 35, $79,900, 1,485sf",5573 Pleasant View Rd 35,38134,79900,1485,3,LIGHT,no condition language; assumed LIGHT,143451,191268,44550,0,0,0,0,0,double_close
 DEAD,not_sfr,"Condo, $100,000, 3bd/3ba, 1,381sf, community pool and tennis",1850 Quail Valley Cove,38134,100000,1381,3,FAIR,"remarks say ""rented""",145005,193340,27620,0,0,0,0,0,double_close
@@ -526,3 +549,11 @@ DEAD,not_sfr,"$99,000 after a $16,000 drop, 1,672sf, 3bd/2.5ba",4037 Graham Oaks
 DEAD,not_sfr,"$56,500, 1,635sf, 3bd/2.5ba",4040 Graham Oaks Ct 21,38122,56500,1635,3,LIGHT,no condition language; assumed LIGHT,150420,188025,49050,0,0,0,0,0,double_close
 DEAD,not_assignable,"LIVE $87,900 after a $3,000 drop, 1,032sqft, 3bd/1ba, KAIZEN Realty agent Raven Henderson",794 Nonconnah Rd,38109,87900,1032,3,TURNKEY,"remarks say ""turnkey""",119712,157122,5160,0,0,0,0,0,double_close
 DEAD,not_assignable,"LIVE $85,000, 1,047sqft, 3bd/1ba, Crye-Leike agent Tyler Tapley",4987 Appleville St,38109,85000,1047,3,FAIR,"remarks say ""tenant occupied""",121452,159406,20940,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE $90,000 after a $10,000 drop, 908sqft, 2bd/1ba, The Home Partners agent Lakesha Lilly Leatherwood",1023 Parkland Rd,38111,90000,908,2,FAIR,"remarks say ""tenant occupied""",125077,164575,18160,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $72,500, 4bd/1ba, built 1968, listed 5 days",1309 Fairfax St,38108,72500,1000,4,FAIR,set by operator,108750,145000,20000,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $95,000, 3bd/1ba, built 1951, part of a 30-property package",4110 Ward Ave,38108,95000,1000,3,FAIR,set by operator,108750,145000,20000,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $95,000, 2bd, built 1953, listed 2 days",4082 Truman Rd,38108,95000,1000,2,TURNKEY,set by operator,108750,145000,5000,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $91,500, 1,100+sqft, 3bd/1ba, OWNER/AGENT",2704 Fizer Rd,38114,91500,1100,3,TURNKEY,set by operator,127600,167475,5500,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN and HOMES.COM $50,000 after a $10,000 drop, 1,723sqft, 4bd/2ba, eXp agent Jordan Ray",778 S Parkway E,38106,50000,1723,4,SHELL,set by operator,102518,131810,103380,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $35,000, 4bd/2ba, built 1951, listed 13 days",1926 Riverside Blvd,38109,35000,1000,4,SHELL,set by operator,116000,152250,60000,0,0,0,0,0,double_close
+DEAD,not_assignable,"LIVE ON REDFIN $48,500, 2bd/1ba, OWNER/AGENT",301 Elder Rd,38109,48500,1000,2,FAIR,set by operator,116000,152250,20000,0,0,0,0,0,double_close
