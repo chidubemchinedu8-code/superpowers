@@ -83,3 +83,29 @@ ALL 8 TAKEs now carry a live source. ACTIVE rows citywide went 9 -> 18.
   the two largest untouched blocks.
 - Chase the five-property seller behind 941 Jehl Ave.
 - Get a real transactional funding quote to replace FundingTerms defaults.
+
+## T9 - 38118 and 38114 walked, five property seller found. DONE 2026-12-04
+- 38118: was 51 rows and zero verified. Now 58 rows, 6 confirmed active.
+  Newly live: 5022 Harrington $39,900 (tree damage), 4544 Sugar Creek $93,250,
+  2705 Mcmurray $99,900, 3125 Sheffield Cv $95,000, 4801 James Kent $89,000,
+  3075 Edgeware $100,000. 2988 Danville is pending.
+- 38114: was 48 rows and zero verified. Now 58 rows, 10 confirmed active.
+  Best lead is 1416 Alamo St, $83,000, VACANT and agent owned, was renting $975.
+  Also 2729 Fizer $55,000 with a pool, down $25,000.
+  2575 Rozelle is $65,000 for 2,062sf but has fire damage and is a short sale.
+- The five property seller behind 941 Jehl Ave resolved to Harris & Harris
+  Realty Group. Live listings confirmed: 3522 Debby $40,000 (1,474sf, best size
+  per dollar in the file), 3115 Morningside $35,000 (803sf), 3088 Harvester
+  $32,000 (792sf), 3406 Buchanan $85,000 (1,250sf, tenant $700). A sixth,
+  1571 Jackson Ave, is in the package but priced nowhere - ask the agent.
+  NOTE: this seller bans assignments outright, so any deal here is a double
+  close or nothing.
+
+ACTIVE rows citywide: 18 -> 38. Rows: 459 -> 481.
+
+## T10 - Next block (not started)
+- 417 of 481 rows still unverified, including 38106 (39 rows, zero verified)
+  and 38111 (31 rows, 1 verified) which are now the largest untouched blocks.
+- 38109 has 26 unverified against 4 verified.
+- Call Harris & Harris for 1571 Jackson Ave pricing and for the whole package.
+- Get a real transactional funding quote to replace FundingTerms defaults.
