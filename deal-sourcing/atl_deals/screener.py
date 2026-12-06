@@ -25,6 +25,7 @@ from dataclasses import asdict
 from pathlib import Path
 
 from . import condition, opportunity
+from .dedupe import merge_rows
 from .condition import ConditionModel
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -180,13 +181,19 @@ def main(argv: list[str] | None = None) -> int:
 
     cfg = load_config(args.config)
     with Path(args.listings).open(newline="", encoding="utf-8") as fh:
-        rows = list(csv.DictReader(fh))
+        raw = list(csv.DictReader(fh))
+
+    # Collapse duplicate rows BEFORE screening. Screening the same property
+    # twice double-counts it and can report two different profits for one house.
+    rows = merge_rows(raw)
+    dupes = len(raw) - len(rows)
 
     opps, skipped = screen(cfg, rows)
     src = {r.get("address", ""): r for r in rows}
 
     print(f"market: {cfg.get('market')}")
-    print(f"read {len(rows)} rows, graded {len(opps)}, ungradeable {len(skipped)}")
+    print(f"read {len(raw)} rows, {dupes} duplicate rows merged, {len(rows)} properties")
+    print(f"graded {len(opps)}, ungradeable {len(skipped)}")
     counts: dict[str, int] = {}
     for o in opps:
         counts[o.band] = counts.get(o.band, 0) + 1

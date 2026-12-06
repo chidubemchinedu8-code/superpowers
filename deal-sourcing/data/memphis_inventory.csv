@@ -134,19 +134,19 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 2119 Dublin Ave,38114,85000,1223,3,,,modern open concept
 3218 Thirteen Colony Mall 4B,38115,29000,1450,3,,,as is no wholesalers no assignments
 3243 Thirteen Colony Mall 2B,38115,62500,1452,3,,,brand new roof tenant
-5616 Maple Tree Dr,38115,84900,1117,3,,,
-5997 Lofty Oak Rd 59,38115,85000,1567,3,,,just rehabbed move in
+5616 Maple Tree Dr,38115,84900,1117,3,active,"ACTIVE $84,900, 1,117sf, 3bd/2ba, 1-car garage",Move-in ready per the listing
+5997 Lofty Oak Rd 59,38115,85000,1567,3,unknown,,No confirmation found either way
 3755 Cambridge Station Dr,38115,62833,1312,3,,,package sale
 3760 Cambridge Station Dr,38115,60000,952,2,,,package sale
 3746 Clarke Rd,38115,100000,1451,3,,,auction needs full makeover
 4028 Spring Hollow Dr,38115,55000,1300,3,active,"confirmed live on Redfin 38115 fixer-upper page at $55,000, 8,712sf lot, built 1976",
 5250 Flowering Peach Dr 1,38115,85000,1200,3,,,totally remodeled move in ready new hvac
-5284 Flowering Peach Dr,38115,59900,973,2,,,
+5284 Flowering Peach Dr,38115,59900,973,2,active,"ACTIVE $59,900, 5bd/2ba brick, approx 2,508sf, Fox Meadows, 2 days on market","5 bedrooms and 2,508sf for $59,900. Separate den, fireplace, workshop, storage building, generous lot. Needs updating and TLC, sold strictly as-is"
 5504 Elmhurst Ave,38115,229900,2402,3,,,completely refreshed move in ready new roof
 6128 Raintree Dr,38115,135000,1821,3,,,
 5994 Lofty Oak Rd 66,38115,109000,1518,3,,,
-3340 Kirby Trees Place 18,38115,95000,1400,3,,,
-3814 Caravel Dr,38115,95000,1400,3,,,
+3340 Kirby Trees Place 18,38115,95000,1400,3,not_sfr,"$95,000, 1,854sf, 4bd/2.5ba, newly renovated CONDO","Condo, not a house. Rented $1,600/mo. Bought at a tax sale with a title risk endorsement. A $6,000 price INCREASE"
+3814 Caravel Dr,38115,95000,1400,3,not_assignable,"ACTIVE, 3bd/2ba English Tudor, Ridgeway East, sold AS-IS by AUCTION MEANS","EXTERIOR ACCESS ONLY, no interior access or inspections before close. 5 percent buyer premium. Long-term tenant and a brand new roof. Auction means no assignment"
 5350 Lochinvar Rd,38116,71900,984,3,,,ready for rehab but liveable
 4254 Sidney Rd,38116,79900,1144,3,,,
 5423 Lexie St,38116,74900,964,3,active,"ACTIVE $74,900, 964sf, 3bd/1ba, MLS 10224864, Trelora agent Carl Purifoy","CUT THREE TIMES: $94,900 to $84,900 to $79,900 to $74,900 between Jun and Nov 2026. That seller is done waiting. Nearby comps sold $45,000 to $70,000."
@@ -158,7 +158,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1311 Marlin Rd,38116,89000,1498,3,,,
 3814 Windcrest Rd,38116,74900,1145,3,,,
 5247 Loch Lomond Rd,38116,74900,1000,3,,,
-890 Craft Rd,38116,89900,1100,3,active,"ACTIVE $89,900, SELL YOUR HOME SERVICES LLC agent Daniel Demers","SQFT CONFLICT: our row says 1,100sf, Zillow says 2,999sf with 4bd/2ba. Do not price off this row until an agent confirms. Wraparound porch."
+890 Craft Rd,38116,89900,1100,3,unknown,"Unresolved size conflict: our row says 1,100sf, Zillow says 2,999sf 4bd/2ba","DO NOT SCREEN THIS ROW. A 2.7x size gap swings ARV by roughly $200,000 and would produce a fake TAKE either way. Needs an agent call before it can be graded."
 2091 Wooden Heart Ct 26,38116,85000,1750,3,not_assignable,"ACTIVE $85,000, 1,750sf, 3bd/2.5ba, CrestCore Realty agent Dean Harris, MLS 10228336","Townhouse Village Shelby, built 1973. Listing states NO WHOLESALER OR ASSIGNMENT OF CONTRACT OFFERS."
 2097 Wooden Heart Ct 29,38116,85000,1640,2,not_assignable,"ACTIVE $85,000, 1,640sf, 2bd/2.5ba, CrestCore Realty agent Dean Harris, MLS 10228337","Townhouse Village Shelby, built 1973. Listing states NO WHOLESALER OR ASSIGNMENT OF CONTRACT OFFERS."
 2109 E Shelby Dr 11,38116,85000,1440,2,not_sfr,"Townhouse Village Shelby unit, CrestCore, $85,000",Unit 11 of a townhouse complex. Not a house.
@@ -173,14 +173,14 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 3967 Grahamdale Cir 3967B,38122,75900,1344,3,,,rentals permitted
 3983 Grahamdale Cir 3983A,38122,70000,1140,2,,,new carpet laminate
 3706 Townes Ave,38122,82500,893,2,,,
-1126 N Holmes St,38122,89999,816,2,,,tenant 1000 no creative no wholesale
-956 Dillworth St,38122,89900,1400,2,,,no blind offers no wholesaler
+1126 N Holmes St,38122,89999,816,2,not_assignable,"ACTIVE $89,999, 816sf, 2bd/1ba, Crye-Leike agent Flor Bernal","Tenant pays $1,000/mo. NO CREATIVE OFFERS, NO WHOLESALE OR ASSIGNMENT. Smallest house in the ZIP"
+956 Dillworth St,38122,89900,1400,2,active,"ACTIVE $89,900, approx 1,400sf, 2bd/1ba, Process Realty agent Juan Brooks","Recently updated, fenced backyard. Same agent as 2849 Harvard, which is a TAKE"
 3644 Faxon Ave,38122,100000,1200,3,,,
 552 Stanley Dr,38122,75000,900,2,,,
 3334 Given Ave,38122,79900,900,2,,,
 1191 N Graham St,38122,95000,900,2,,,
 3417 Rockwood Ave,38122,100000,1300,4,,,
-3406 Buchanan Ave,38122,85000,1000,3,,,
+3406 Buchanan Ave,38122,85000,1000,3,active,"ACTIVE $85,000, 1,250sf, 3bd/1ba, central heat and air",PART OF THE HARRIS AND HARRIS FIVE PROPERTY SELLER. Bans assignments outright
 3818 Faxon Ave,38122,105000,1200,3,,,
 3981 Grahamdale Cir 3981B,38122,80000,1200,3,,,
 613 Wicks Ave,38126,50000,600,2,,,
@@ -368,7 +368,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 2409 Warren St E,38106,101000,1400,3,,,
 1106 Mississippi Blvd,38126,59999,1600,5,,,corner lot creative financing ok
 4136 Garden Birch Cv,38115,125000,1400,3,,,
-3157 Tulip Poplar Dr,38115,70000,1551,3,,,
+3157 Tulip Poplar Dr,38115,70000,1551,3,active,"ACTIVE $70,000 to $75,000 depending on source, 1,551sf, 3bd/2.5ba, Assured Real Estate Services","24 days on market. Garage, built 1973"
 5991 Lofty Oak Rd,38115,110000,1666,3,,,
 3015 S Mendenhall Rd,38115,145000,1400,3,,,as is some tlc priced to sell
 77 Vance Ave 301,38103,55000,1250,3,,,condo unit downtown cond estate verify HOA and structural - OUTLIER price vs band
@@ -509,10 +509,26 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 1640 Buxton Ave,38116,74900,1000,3,active,"ACTIVE $74,900, 3bd/1.5ba, sold as-is","Fenced backyard, needs TLC, pitched at investors and owner-occupants"
 1011 Haledale Rd,38116,120000,1400,4,active,"ACTIVE $120,000, 4bd/2ba, Haledale Village","Needs improvements, will not go FHA or conventional, cash as-is with no appraisal contingency"
 1767 Second Green Dr 39,38116,44900,1000,3,not_sfr,"$44,900, 3bd/2.5ba, BACK ON MARKET, condo with community pool","Condo unit, not a house"
-5191 Orangewood Rd,38134,49900,1802,3,active,"ACTIVE $49,900, 3bd/3ba, 1,802sf, Mainstay Brokerage","1,802sf for $49,900 is FAR below the 38134 band. Confirm it is a house and not a condo or misprint before spending time"
+5191 Orangewood Rd,38134,49900,1802,3,active,"ACTIVE $49,900, 1,802sf, 3bd/2.5ba, MLS 10232100, Mainstay Brokerage agent Michelle Woodland-Lidster","CONFIRMED A REAL HOUSE, not a condo. Built 1978, two story, 0.25 acre, attached 2-car garage, 5 days on market. BUT IT IS FIRE DAMAGED. Our earlier read assumed LIGHT and showed it $1,380 from break-even; DISTRESSED is the honest tier and it does not clear. Re-run condition before calling."
 2892 Clearwood Rd,38134,68800,1000,0,active,"ACTIVE $68,800, Fast Track Realty agent Jonathan Nunez",Cheapest confirmed listing in 38134. Beds and size not published
 2180 Henrietta Rd,38134,95000,1300,3,active,"ACTIVE $95,000, 3bd/2ba, BHHS Taliesyn Realty agent Arlexus Holmes",
 2166 Thomas Rd,38134,110000,1347,4,active,"ACTIVE $110,000 to $120,000 depending on source, 4bd/2ba, 1,347sf, 0.73 ACRE lot, eXp Realty","The 0.73 acre lot is the play. Also seen $10,000 below earlier asking"
 1766 Crompton 6th A Sq 27,38134,59900,1000,2,not_sfr,"Condo, $59,900, 2bd/2ba",Condo. Not a house.
 1770 Crompton 6th Sq 29,38134,83000,1296,3,not_sfr,"Condo, $83,000, 3bd/2ba, 1,296sf",Condo. Not a house.
 2205 Oldfield Dr,38134,130000,1239,2,active,"ACTIVE $130,000, 2bd/2ba, 1,239sf",Above the band for the size
+3803 S Mendenhall Rd,38115,33000,1000,3,active,"ACTIVE $33,000, 3bd/1.5ba",Cheapest HOUSE in 38115 by a wide margin. Confirm condition and that it is not a condo
+3756 Cambridge Station Dr 3756,38115,32500,1000,2,not_sfr,"$32,500, 2bd/1.5ba, Cambridge Station",Condo unit. Not a house
+3346 Kirby Trees Pl 3346,38115,22500,1000,3,not_sfr,"$22,500, 3bd/2.5ba, foreclosure, 9 days on market","Condo. Was used as a BOARDING HOME with rooms converted to 5 makeshift bedrooms. Fully rehab, cash only, no blind offers"
+5583 Gates Cove 44,38115,42500,1431,2,not_sfr,"$42,500 after a $17,000 price drop, 1,431sf, 2bd/2.5ba",Condo. Not a house
+3700 Hyacinth Dr,38115,76900,1406,2,not_sfr,"$76,900 after a $33,000 price drop, 1,406sf, 2bd/2.5ba, built 1984","Townhouse/condo, not a house. A 33k cut is a motivated seller but the asset class is wrong"
+5660 Los Gatos Dr 2,38115,35000,696,1,not_sfr,"$35,000 after a $5,000 drop, 696sf, 1bd/1ba",Condo in a portfolio with 5655 Encino Cv 1 and 5698 Los Gatos Dr 101. Rented $740/mo
+2829 Los Gatos Ct 1,38115,50000,900,1,not_sfr,"$50,000, 1bd/1ba downstairs flat",Condo. Rented $845/mo through Oct 2026
+5197 Flowering Peach Dr T8,38115,54900,849,2,not_sfr,"$54,900 after an $8,000 drop, 849sf, 2bd/1.5ba",Condo. Not a house
+3526 Rockwood Ave,38122,75000,900,2,active,"ACTIVE $75,000, 900sf, 2bd/1ba brick, Sowards & Associates agent Amiee Mathis",As-is where-is. Detached two car garage. 13 days on market
+949 Sumter St,38122,79900,985,3,active,"ACTIVE $79,900, 985sf, 3bd/1ba, built 1951, MLS 10222251, Trelora Realty",4 days on market
+782 N Highland St,38122,95000,2187,4,active,"ACTIVE $95,000, 2,187sf, 4bd/2ba, C21 Patterson agent Taneisha Lomax","BACK ON MARKET, no fault of seller. 2,187sf for $95,000 plus a detached 26x22 workshop and garage and an upstairs bonus area. Needs TLC. Most square footage per dollar in 38122"
+934 National St,38122,85000,1000,3,active,"ACTIVE $85,000, 3bd/1ba, The Home Partners Realty agent Elliot Cerezo","BEST CONDITION IN 38122: brand new plumbing 2025, brand new electrical 2025, new ceiling sheetrock and walls, fully gutted and remodeled bathroom, joists reinforced with new plywood, UTILITIES ARE ON. Only cosmetic finish work left. The fair-condition tier"
+3372 Buchanan Ave,38122,87900,1182,2,not_assignable,"ACTIVE $87,900, 1,182sf, 2bd/1ba, CrestCore owner-agent Dean Harris","PART OF A PACKAGE OF 10 RENTAL HOUSES, NOT SOLD SEPARATELY. NO WHOLESALER OR ASSIGNMENT OFFERS"
+3640 Hazelwood Ave,38122,87900,1120,3,not_assignable,"ACTIVE $87,900, 1,120sf, 3bd/1ba, CrestCore owner-agent Dean Harris","SAME 10 HOUSE PACKAGE AS 3372 BUCHANAN. Not sold separately, no assignment"
+4037 Graham Oaks Ct 30,38122,99000,1672,3,not_sfr,"$99,000 after a $16,000 drop, 1,672sf, 3bd/2.5ba",Condo in Grahamwood. Not a house
+4040 Graham Oaks Ct 21,38122,56500,1635,3,not_sfr,"$56,500, 1,635sf, 3bd/2.5ba","Condo. Dropped from $86,000 and again from $62,500"

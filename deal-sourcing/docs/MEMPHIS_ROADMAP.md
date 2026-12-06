@@ -182,3 +182,52 @@ Rows 502 -> 516. Active 55 -> 67. DEAD 30 -> 47.
 - 890 Craft Rd sqft must be resolved.
 - Still need a real transactional funding quote for FundingTerms.
 - Still need 1571 Jackson Ave pricing from Harris & Harris.
+
+## T12 - 38115 and 38122 walked, plus a duplicate defect fixed. DONE 2026-12-04
+### THE DEFECT (this was corrupting every total since T9)
+Every row added in T9, T10 and T11 duplicated a row already in the file that
+had a blank status. 517 rows were really 492 properties. 25 duplicate pairs,
+some disagreeing:
+  1515 Semmes 900 vs 1,373 sqft | 3125 Sheffield 891 vs 1,183 sqft
+  1455 Doris $55,000 vs $75,000 | 2988 Danville $128,000 vs $100,000 pending
+  1355 Ethlyn 900 vs 1,000 sqft | two 3406 Buchanan rows
+A duplicate shows one house twice with two different profits.
+FIXED IN CODE: atl_deals/dedupe.py. Merges on normalised (address, zip),
+keeps the best-status row, fills blanks from the loser, and writes any
+price/size clash into remarks rather than averaging. 8 tests in
+tests/test_dedupe.py. screener.main() now dedupes every run and prints the
+merge count. 136 tests pass.
+
+### CORRECTION to my own T11 claim
+I called 5191 Orangewood Rd "the tightest deal at $1,380 from break-even".
+That used an ASSUMED LIGHT tier. It is now confirmed: a real house, 1,802sqft,
+3bd, built 1978, 0.25 acre, MLS 10232100, Mainstay Brokerage agent Michelle
+Woodland-Lidster. BUT IT IS FIRE DAMAGED. The honest tier is DISTRESSED and at
+that tier it does not clear. Lesson: a tier assumption can manufacture a TAKE.
+
+- 38115: 20 rows / 1 verified -> 28 properties / 5 active / 8 CONDO.
+  Only clear: 3803 S Mendenhall $33,000 1,000sqft -> THIN +$3,876.
+  Best condition-tier house: 5284 Flowering Peach $59,900 for 2,508sqft 5bd.
+  3814 Caravel is auction-means, exterior access only, no assignment.
+- 38122: 16 rows / 1 verified -> 23 properties / 6 active / 2 condo.
+  Only THIN: 934 National $85,000 - new plumbing 2025, new electrical 2025,
+  joists reinforced, utilities ON, cosmetic finish only. Real TURNKEY profile.
+  782 N Highland $95,000 for 2,187sqft plus a 26x22 detached workshop.
+
+### SELLER FIND - Dean Harris, CrestCore Realty
+A PACKAGE OF 10 RENTAL HOUSES, NOT SOLD SEPARATELY, no wholesaler or
+assignment offers. In 38122: 3372 Buchanan $87,900 and 3640 Hazelwood $87,900.
+He also carries 2091/2097 Wooden Heart, 885 Blanchard, 890 Craft and
+250 E Alston (a TAKE). Single most important contact after Harris & Harris.
+
+889 Craft Rd stays UNGRADED - 1,100 vs 2,999 sqft is a $200,000 ARV swing.
+
+507 properties. Active 75. COVERAGE COMPLETE: all 26 ZIPs walked.
+
+## T13 - Next block (not started)
+- 371 of 507 still unverified. This is now the only real work left.
+- Biggest unverified: 38108 51, 38118 46, 38114 44, 38127 33, 38106 31,
+  38109 26, 38111 23.
+- 38119 remains 0 verified houses - genuinely a condo market, no action.
+- Loose ends: real transactional funding quote; 1571 Jackson Ave price;
+  890 Craft Rd sqft; confirm 3803 S Mendenhall is a house.
