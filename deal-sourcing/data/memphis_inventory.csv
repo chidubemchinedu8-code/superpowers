@@ -1,16 +1,16 @@
 address,zip,ask,sqft,beds,status,status_evidence,remarks
-1456 N Hollywood St,38108,60000,912,2,,,
+1456 N Hollywood St,38108,58000,912,2,active,"LIVE on the 38108 for-sale page at $58,000, 912sf, 2bd/1ba, KAIZEN Realty agent LaJuana Miller","Renovated with a new roof, new flooring, new kitchen and bath, fresh paint and a new privacy fence. BUT the HVAC AND WATER HEATER HAVE BEEN REMOVED with sheetrock damage, sold as-is. The missing HVAC and water heater are the real cost."
 2352 Shasta Ave,38108,49950,1259,3,conflict,"Zillow shows $39,500 after a $10,450 cut on 10/27; Homes.com shows $49,950 after a $29K drop. Newly built, everything new.","price conflict across portals. Newly built 3bd/2ba, only final touches remain"
 2139 Lyon Ave,38108,22000,817,2,active,"Live FSBO on Zillow at $22,000, 2bd/1ba 817sf, 2 days on Zillow. Confirmed.","newly listed, seller motivated"
 1386 Lambert St,38108,36900,696,2,,,fsbo
 1752 Eldridge Ave,38108,60000,1032,2,,,
-2204 Clayton Ave,38108,50000,1553,3,,,
+2204 Clayton Ave,38108,50000,1553,3,not_assignable,"LIVE $50,000, 1,553sf, 3bd/2ba, The Home Partners Realty agent Timishia Ortiz","BIG-TICKET ITEMS ALREADY DONE: new plumbing, new electrical, back half completed with a new back roof and rafters, 6 month old water heater. Mostly finish work. Fair-condition tier."
 2397 Shasta Ave,38108,54900,962,3,,,soft rehab rented no wholesalers
 1594 Maplewood St,38108,35000,806,2,active,"Active, $35,000, 2bd/1ba 806sf, Renshaw Company agent Caleb Parr.","OWNER FINANCE: 10% down, 2 points, 7.5% interest, interest-only, 5 year balloon. No transactional funding needed at all"
 1563 Maplewood St,38108,25000,768,2,,,
-1592 Sydney St,38108,19000,993,2,active,"Live on Homes.com and a FSBO aggregator, $19,000 to $20,000 depending on source, 2bd/1ba 993sf.","price differs by source, confirm on the call"
-2356 Dexter Ave,38108,30000,1895,3,,,
-2331 Staten Ave,38108,29500,1148,4,active,"ACTIVE $29,500 after an $11,000 drop, 1,148sqft, 4bd/1ba, REMAX Experts agent Christine Abston","Needs complete renovation. Redfin estimate $67,485 and rent estimate $1,090."
+1592 Sydney St,38108,20000,993,2,active,"LIVE $20,000, 993sf, 2bd/1ba, Groome and Co agent Sandra Tushek","CONFIRMED AGAIN on the live page. No sign in the yard, as-is, utilities not off. A TAKE."
+2356 Dexter Ave,38108,19000,1895,3,not_assignable,"LIVE $19,000 after an $11,000 drop, 1,895sf, 3bd/1ba, Crye-Leike agent Tyler Tapley","1,895sqft for $19,000 is the best size-per-dollar house in 38108. Substantial repairs, immediate occupancy. CASH ONLY, NO WHOLESALERS OR ASSIGNMENTS."
+2331 Staten Ave,38108,29500,1148,4,active,"LIVE $29,500 after an $11,000 drop, 1,148sf, 4bd/1ba, REMAX Experts agent Christine Abston","4 bedrooms, needs complete renovation. Price confirmed live."
 2396 Golden Ave,38108,35000,1525,3,,,
 891 Meagher St,38108,9900,1080,2,sold,"sold 10/5/2026 for $9,000 on MLS 3623203",new listing
 2396 Vandale Ave,38108,96000,1096,3,,,
@@ -18,15 +18,15 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1659 Brookins St,38108,80000,763,2,,,fsbo
 1362 Springdale St,38108,87500,1200,3,,,rented 850
 1633 Orr St,38108,82000,825,2,,,
-2469 Dexter Ave,38108,70000,1147,3,,,
+2469 Dexter Ave,38108,60000,1147,3,active,"LIVE $60,000 after a $15,000 drop, 1,147sf, 3bd/1ba, Crye-Leike agent Heath West","Solid layout and great bones, priced to sell"
 4072 Leroy Ave,38108,68500,752,2,,,
 1616 Harmen St,38108,65000,840,2,,,
-2323 Shasta Ave,38108,55000,946,3,,,needs repairs priced accordingly
+2323 Shasta Ave,38108,55000,946,3,active,"LIVE $55,000, 946sf, 3bd/1ba, Crye-Leike agent Tyler Tapley","Needs repairs, roof recently replaced, upgraded a few years back. Neighbors both sides already rehabbed."
 2100 Stovall Ave,38108,95000,1156,3,,,
 4051 Chelsea Ave,38108,59900,696,2,,,
 1715 Russwood Rd,38108,79000,1226,3,,,
-2481 Peres Ave,38108,35000,1044,4,active,"ACTIVE $29,500 after a $6,000 drop, 1,044sf, 4bd/1ba, The Home Partners Realty agent Elliot Cerezo","VACANT and easy to show. The listing itself suggests reconfiguring to 3bd/2ba. Redfin estimate $44,935 and rent estimate $965."
-1444 Springdale St,38108,55000,1222,2,,,
+2481 Peres Ave,38108,19990,1044,4,active,"LIVE $19,990 after a $15,000 drop, 1,044sf, 4bd/1ba, The Home Partners Realty agent Elliot Cerezo","OUR ROW HAD $29,500, the real ask is $19,990. VACANT and easy to show. Redfin estimate $44,935, rent estimate $965."
+1444 Springdale St,38108,55000,1222,2,active,"LIVE $55,000, 1,222sf, 2bd/1ba, Keller Williams agent Caleb Hall",Medium rehab per the listing
 2242 Eldridge Ave,38108,55000,1000,3,,,
 1025 Richert St,38108,70000,1000,3,,,
 1316 Hyde Park Blvd,38108,82500,1000,3,,,
@@ -98,7 +98,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 2575 Rozelle St,38114,65000,2062,4,,,
 2607 Barron Ave,38114,76000,1100,3,,,tenant occupied built 1932
 1459 Hamilton St,38114,110000,1161,3,,,newer hvac 2023
-2877 Brewer Ave,38114,99900,918,3,,,
+2877 Brewer Ave,38114,99900,918,3,active,"LIVE $99,900 after a $10,000 drop, 918sqft, 3bd/1ba, CrestCore agent Dean Harris",EXPLICITLY BANS WHOLESALE OFFERS AND CONTRACT ASSIGNMENTS. Our note said this already; the live page confirms it word for word. Not assignable.
 1299 Raymond St,38114,72000,1000,2,,,renovation potential plus lots
 2723 Barron Ave,38114,99990,1000,2,,,as-is lock stock barrel
 1860 Hearst Ave,38114,99900,900,2,,,renovated 2021 tenant 875
@@ -129,8 +129,8 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1694 Walker Ave,38114,109900,1800,5,,,
 2481 Browning Ave,38114,70000,900,2,,,long term tenants do not disturb
 1987 Murley Ave,38114,95000,3000,6,sold,"sold; also the known comp trap, allow_multi false",converted to duplex
-2681 Donna Ave,38114,55000,804,2,,,
-2657 Enterprise Ave,38114,78000,812,2,,,
+2681 Donna Ave,38114,55000,804,2,active,dup guard,dup
+2657 Enterprise Ave,38114,78000,812,2,active,"LIVE $78,000, 812sqft, 2bd/1ba, Herenton Homes agent Michael Gray","TENANT OCCUPIED. Call the agent, do not disturb the tenant. Almost no information published, so the condition grade stays a guess until somebody walks it."
 2119 Dublin Ave,38114,85000,1223,3,,,modern open concept
 3218 Thirteen Colony Mall 4B,38115,29000,1450,3,,,as is no wholesalers no assignments
 3243 Thirteen Colony Mall 2B,38115,62500,1452,3,,,brand new roof tenant
@@ -221,7 +221,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 92 Silverage Ave,38109,20000,960,3,active,"Live FSBO on Zillow at $20,000, 3bd/2ba 960sf, 64 days on Zillow.","long days on market, seller likely flexible"
 1141 Margaret Rd,38109,75000,800,3,,,tenant moved out
 5181 Cana Rd,38109,119900,1198,3,,,
-4711 Dalton Rd,38109,89000,816,3,,,
+4711 Dalton Rd,38109,79000,816,2,active,"LIVE $79,000 after a $16,000 drop, 816sqft, 2bd/1ba, Tiger Realty agent Jennifer Clark","TENANT OCCUPIED AT $1,000 A MONTH AND SOLD WITH THE TENANT IN PLACE. Roof and HVAC are both 1 to 5 years old. OUR ROW HAD $89,000 - the real ask is $79,000, $10,000 lower. A live 15.2 gross rent multiple on a 2 bed."
 163 W Mckellar Ave,38109,70000,720,2,,,
 498 Tuton Cove,38109,79900,1022,3,,,
 3784 Mccain Rd,38109,135500,1692,4,,,updated
@@ -242,7 +242,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 850 Carol Ann Cv,38127,83900,1141,3,,,
 3506 Kensett Dr,38127,52000,1000,3,,,
 3602 Ladue St,38127,49000,1008,3,,,cash only as is vacated tenant
-2984 Benjestown Rd,38127,60000,1272,4,,,cash only as is
+2984 Benjestown Rd,38127,60000,1272,4,active,"LIVE $60,000, 1,272sqft, 4BED 1 bath, Crye-Leike agent Tyler Tapley","FOUR BEDROOMS FOR $60,000 on a quiet street. Sold as-is, cash offers only. Could be worth a lot once rehabbed; many homes in the area are being rehabbed and resold higher. OUR ROW MATCHED THE PRICE AND SIZE - now confirmed live."
 2287 Pamela Dr,38127,99900,1339,3,,,
 5096 Belfast Dr,38127,99900,1155,3,,,
 2755 Dalewood Ave,38127,94900,1085,3,,,
@@ -295,7 +295,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 4797 Myrlen Dr,38118,59900,1685,3,,,
 3227 Southbridge St,38118,93000,1008,3,,,
 4622 Sugar Creek Rd,38118,114900,1200,3,,,
-3433 Beech Grove Rd,38118,79900,1000,3,,,
+3433 Beech Grove Rd,38118,74900,1260,3,active,"LIVE $74,900 after a $30,000 drop, 1,260sqft, 3bd/1ba, Trelora agent Carl Purifoy","MOVE-IN READY brick ranch in East Whitehaven Park. Luxury vinyl plank throughout, bonus room for den or office, eat-in kitchen with updated countertops, cabinetry and a full appliance package. OUR ROW PRICED IT AT $79,900 AND 1,000 SQFT - it is bigger and cheaper than we had it. A $30,000 cut is a motivated seller."
 3332 Clearbrook St,38118,109900,1200,3,,,
 4095 Kenosha Rd,38118,99900,1000,3,,,
 2872 Churchill St,38118,129000,1100,3,,,
@@ -384,7 +384,7 @@ address,zip,ask,sqft,beds,status,status_evidence,remarks
 1377 Wabash Ave,38106,63000,1000,1,,,completely renovated interior and exterior
 831 Alice Ave,38106,88500,900,2,,,
 2067 Corry Rd,38106,69000,900,2,,,
-1654 Ely St,38106,95000,1250,3,,,
+1654 Ely St,38106,49900,831,3,active,"LIVE $49,900 after a $25,000 drop, 831sqft, 3bd/1ba, ResiAmerica agent Chris Mosby","OUR ROW HAD $95,000 - THE REAL ASK IS $49,900, HALF. Minimal work needed. Was recently leased through Section 8 at about $1,000 a month. Sold as-is."
 878 Stafford Ave,38106,95000,1250,3,,,price cut 6k
 258 Cambridge Ave,38106,28900,1000,3,unknown,,"No live listing found. Public record shows a 2012 sale at $16,300 and 996sqft."
 948 Pearce St,38107,80000,1000,4,,,tenant occupied needs work
@@ -459,9 +459,9 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 999 Leath St,38107,49900,1157,2,active,"Active, $49,900, 2bd/1ba 1,157sf, 42 days on market. Sold 6/9/2026 for $22,500","flipped in 6 months, seller has room"
 1752 Eldridge Ave,38108,60000,1032,2,active,"Active, $60,000, 2bd/1ba 1,032sf, Keller Williams",
 5022 Harrington Ave,38118,39900,1465,3,active,"Active on Zillow and Redfin, $39,900, Enterprise Realtors","TREE DAMAGE - needs extensive repairs. Listing says enter at your own risk, no blind offers"
-4544 Sugar Creek Dr,38118,93250,976,3,active,"Active, $93,250, 3bd/1ba 976sf",
+4544 Sugar Creek Dr,38118,89000,976,3,active,"LIVE 4544 Sugar Creek RD at $89,000 after an $8,000 drop, 976sqft, 3bd/1ba","Being MARKETED FOR RENT AT $1,175 a month. Turnkey rental at a 15.8 gross rent multiple."
 2705 Mcmurray St,38118,99900,821,2,active,"Active, $99,900, 2bd/1ba 821sf",
-3125 Sheffield Cv,38118,95000,1183,3,active,"Active, $95,000, 3bd/1.1ba 1,183sf",
+3125 Sheffield Cv,38118,90000,891,3,active,"LIVE $90,000 after a $5,000 drop, 891sqft, 3bd/1ba, Renshaw agent Caleb Parr","TENANT IN PLACE AT $1,050 A MONTH, professionally managed. Drive by only, no showings without an accepted offer. Our row had $95,000 and 1,183 sqft - the real ask is $90,000 and the house is 891 sqft, so the ARV we were using was 25 percent too high."
 4801 James Kent Ct,38118,89000,1470,3,active,"Active, $89,000, 3bd/2ba 1,470sf",
 3075 Edgeware Rd S,38118,100000,1026,3,active,"Active, $100,000, 3bd/1ba 1,026sf",
 2988 Danville Rd,38118,100000,1200,3,pending,"PENDING, MLS 10228206. Cut from $56,000 to $100,000 on 11/4/2026 which looks like a data error","price history is nonsense, ignore the number"
@@ -532,3 +532,23 @@ Jardin Pl UNRESOLVED,38141,105300,1495,2,pending,house number never published; c
 3640 Hazelwood Ave,38122,87900,1120,3,not_assignable,"ACTIVE $87,900, 1,120sf, 3bd/1ba, CrestCore owner-agent Dean Harris","SAME 10 HOUSE PACKAGE AS 3372 BUCHANAN. Not sold separately, no assignment"
 4037 Graham Oaks Ct 30,38122,99000,1672,3,not_sfr,"$99,000 after a $16,000 drop, 1,672sf, 3bd/2.5ba",Condo in Grahamwood. Not a house
 4040 Graham Oaks Ct 21,38122,56500,1635,3,not_sfr,"$56,500, 1,635sf, 3bd/2.5ba","Condo. Dropped from $86,000 and again from $62,500"
+2426 Hunter Ave,38108,5500,910,3,active,"LIVE $5,500, 910sf, 3bd/1ba, Progressive Realty agent Sonja Hester","BURN OUT, sold as-is. $5,500 for 910sqft, the cheapest real house in the file. Shell condition so the rehab is the whole build, but the entry price is almost nothing"
+1212 Merchant St,38108,65800,1352,3,active,"LIVE $65,800, 1,352sf, 3bd/2ba, Fast Track Realty agent Henry Pineda","Vacant, brick, solid. Roof, windows, electrical and plumbing replaced 6 to 8 years ago and reported working. No structural or settling issues. No central HVAC. Exactly the fair-condition tier"
+1773 N Hollywood St,38108,43000,984,2,active,"LIVE $43,000, 984sf, 2bd/1ba, built 1951, KAIZEN Realty agent Curtis Bleeker","0.21 acre lot, 102 by 91 feet"
+2601 Jackson Ave,38108,80000,1248,2,active,"LIVE $80,000, 1,248sf, 2bd/1ba, eXp Realty agent Michael Valenza",ONE THIRD OF AN ACRE CORNER LOT WITH ZONING VARIANCE AND PLAN APPROVALS ALREADY IN PLACE FOR A FOUR-PLEX. The entitlement is the asset
+962 Biggs St,38108,89900,1506,4,active,"LIVE $89,900, 1,506sf, 4bd/2ba, Crye-Leike agent Scott Housewirth","Brick, tile and laminate, kitchen and baths and HVAC updated"
+126 Lucy Ave,38106,9900,1511,3,active,"LIVE $9,900, 1,511sqft, 3bd/1ba, Process Realty agent Juan Brooks","OUR ROW SAID 125 Lucy Ave AT 1,000 SQFT. The live listing is 126 Lucy Ave at 1,511 sqft - 50 percent larger than we were pricing it. Sold as-is where-is, seller has no knowledge. LARGE MAJORITY BRICK home on a COVED CUL-DE-SAC. Some TLC from a diamond in the rough."
+1196 Cannon St,38106,85000,1187,3,active,"LIVE $85,000, 1,187sqft, 3bd/1ba, BenchMark agent Chelena Allen","Carport. Previously tenant occupied with a rental history of $1,000 a month. Needs a little TLC and a few updates."
+2001 Belmar St,38106,37900,0,2,active,"LIVE $37,900 after a $17,000 drop, 2bd/1ba, The Home Partners agent Nicole Sykes",ROOF IS UNDER 2 YEARS OLD. Property is VACANT so just go and show.
+600 E Mckellar Ave,38106,65000,1519,4,active,"LIVE $65,000 after a $5,000 drop, 1,519sqft, 4bd/1ba, Crye-Leike agent Scott Housewirth","ALL BRICK 4 bedroom 1 bath. Big kitchen, front porch, all hardwood floors. Needs updates. A 5 PERCENT BUYER PREMIUM IS CHARGED ON TOP OF THE WINNING BID - it is an auction listing, so model the premium as a cost."
+1656 Barton St,38106,59900,1080,3,active,"LIVE $59,900 after a $30,000 drop, 1,080sqft, 3bd/1ba, eXp agent Garth Warde",Freshly updated and move-in ready. New paint throughout. HALF THE ORIGINAL ASK WAS CUT - the seller is motivated.
+1532 Silver St,38106,89900,1026,3,active,"LIVE $89,900 after a $25,000 drop, 1,026sqft, 3bd/1ba, Renshaw agent Caleb Parr","PROPERTY HAS BEEN VANDALIZED. CASH OR HARD MONEY ONLY. WILL NEED ALL SYSTEMS REPLACED. Selling as-is. Grade SHELL, not light rehab - the $25,000 drop is why."
+855 Hilton St,38114,84888,1218,4,active,"LIVE $84,888 after a $4,000 drop, 1,218sqft, 4bd/1ba, eXp agent Aaron Ivey","VACANT, EASY TO SHOW, REMODELED. Previously rented 2025-2026 through Section 8 at $1,250 a month. NEW FURNACE 2023, NEW AC CONDENSER 2023, NEW FLOORING 2023, NEW ROOF 2022, and a water heater. The systems are done. This is the best fair-condition rental in 38114."
+2716 Dwight Rd,38114,97900,1257,3,active,"LIVE $97,900 after a $2,000 drop, 1,257sqft, 3bd/1ba, Memphis Metro Realty agent Randall Weatherall","Orange Mound, nice quiet street, JUST TOUCHED UP for rent or a new owner. MARKET RENT ABOUT $950 A MONTH. NO WHOLESALER OFFERS AND NO SELLER FINANCING per the seller - double close only."
+2119 Pendleton St,38114,97000,826,2,active,"LIVE $97,000 after a $5,000 drop, 826sqft, 2bd/1ba, KAIZEN Realty agent Jeremy Veldman","FULLY RENOVATED 2022 with key mechanicals replaced, plus 2025 updates before the current tenant moved in. TENANT OCCUPIED AT $865 A MONTH, professionally managed, lease runs to 8/31/26. Reports available. NO WHOLESALE OR CREATIVE TERMS."
+1481 Oaklawn St,38114,99900,1355,4,active,"LIVE $99,900 after a $25,000 drop, 1,355sqft, all-brick DUPLEX, Crye-Leike agent Scott Housewirth","ALL BRICK DUPLEX, 2 bed 1 bath on EACH side. Newer paint, flooring, kitchens and baths. NEEDS A ROOF and then it is rent ready. Two rental streams on one parcel."
+794 Nonconnah Rd,38109,87900,1032,3,not_assignable,"LIVE $87,900 after a $3,000 drop, 1,032sqft, 3bd/1ba, KAIZEN Realty agent Raven Henderson","TURNKEY. New flooring, fresh interior paint, upgraded bathroom, new refrigerator and stove, all appliances convey. Recently rented at $1,000, market rent $1,000 to $1,095. NO WHOLESALERS, NO ASSIGNMENTS, NO CREATIVE FINANCING - double close only."
+4987 Appleville St,38109,85000,1047,3,not_assignable,"LIVE $85,000, 1,047sqft, 3bd/1ba, Crye-Leike agent Tyler Tapley","TENANT OCCUPIED AT $800 A MONTH, professionally managed, investors only. The same seller is also selling 396 W Holmes, 356 Delta, 3461 Dagget, 693 Bonwood and 4897 Southaven, in bulk or individually - A SIX PROPERTY SELLER, chase that relationship. Bans creative and owner financing."
+2067 Wellons Ave,38127,94900,1683,3,active,"LIVE $94,900 after a $35,000 drop, 1,683sqft, 3bd/2ba, Trelora agent LaQuita Jordan","BRICK RANCH IN GEORGIAN HILLS. Wood-burning fireplace, hardwood floors, a RARE 2-CAR ATTACHED GARAGE and a large fenced 0.34 ACRE lot, no HOA. A $35,000 cut. Needs cosmetic work only by the listing language."
+3242 Markley St,38127,74900,1181,3,active,"LIVE $74,900 after a $40,000 drop, 1,181sqft, 3bd/1.5ba, Trelora agent LaQuita Jordan","Harvester Hills ranch. THE BIGGEST CUT IN THE ZIP - $40,000 off the original ask. Carpeted sections, functional main-level footprint."
+771 Carrolton Ave,38127,55995,875,3,active,"LIVE $55,995 after a $4,000 drop, 875sqft, 3bd/1ba, Enterprise REALTORS agent Suzanne Smith","EXCELLENT CONDITION AND ALREADY RENTED at $525 a month to a long term month to month tenant. ROOF 2021, new LVP flooring, HVAC UNDER 5 YEARS OLD. The rent is thin for the price but the condition is real. Do not disturb the tenant."

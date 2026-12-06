@@ -286,3 +286,66 @@ VERIFY 347 | DEAD 74 | confirmed active 86. 142 tests pass.
 - Still open: real transactional funding quote; 1571 Jackson Ave price;
   890 Craft Rd sqft (1,100 vs 2,999); confirm 3803 S Mendenhall is a house;
   confirm 432 W Peebles live price (42k vs 67k).
+
+## T15 - DONE: BULK VERIFICATION THROUGH PUBLIC SYNDICATION
+
+The user pushed back on the "licensed feed" framing and was right. Every row
+already had a street address. What they lacked was a confirmed status.
+
+### THE METHOD THAT WORKS
+homes.com/memphis-tn/ZIP/under-100k/ loads with no login and returns 40 live
+for-sale listings per page with address, price, square feet, beds, condition
+remarks and the named listing agent. Footers state "Page 1 of N". This is bulk
+verification on public syndication, exactly as the brief asked. The unfiltered
+ZIP page is useless - it front-loads $99k-$211k portfolio product. The
+under-100k view surfaces the actual buy box.
+
+### ZIPs swept this pass: 38106, 38108, 38109, 38114, 38118, 38127
+### RESULT
+  20 previously unverified rows -> confirmed ACTIVE with a named agent
+  5 new properties added from the pages
+  2 new TAKEs
+  confirmed active 86 -> 114
+  527 properties | TAKE 10 | THIN 17 | NEGOTIATE 23 | WATCH 15 | PASS 49 |
+  VERIFY 335 | DEAD 78
+
+### THE TWO NEW TAKES
+2481 Peres Ave 38108 $19,990 / 1,044sf - our file said $29,500. A $15,000 cut.
+  Vacant, 4 bed, Redfin estimate $44,935, rent estimate $965. Spread +$18,164.
+2426 Hunter Ave 38108 $5,500 / 910sf - burn out, sold as-is. The cheapest real
+  house in the file. Spread +$12,823 even graded DISTRESSED.
+
+### PRICE ERRORS THE PAGES CAUGHT
+  1654 Ely St $95,000 -> $49,900 (half, and it was a live Section 8 rental $1,000/mo)
+  3125 Sheffield Cv $95,000/1,183sf -> $90,000/891sf (ARV was 25 percent too high)
+  4711 Dalton Rd $89,000 -> $79,000, tenanted at $1,000/mo
+  3433 Beech Grove $79,900/1,000sf -> $74,900/1,260sf (bigger and cheaper)
+  126 Lucy Ave 1,000sf -> the live listing is 126 Lucy at 1,511sf and $9,900
+
+### BEST CONDITION FINDS
+  1212 Merchant St $65,800 - roof, windows, electrical and plumbing all done
+    6-8 years ago and working. No structural issues. Fair-condition tier.
+  855 Hilton St $84,888 - new furnace 2023, AC condenser 2023, flooring 2023,
+    roof 2022. Was leased to Section 8 at $1,250/mo.
+  2204 Clayton Ave $50,000 - new plumbing, new electrical, new back roof and
+    rafters, 6 month water heater.
+  2681 Donna Ave $55,000 - new roof 2023, rent $800-900.
+
+### BIGGEST DISCOVERY BEYOND THE MODEL
+  2601 Jackson Ave 38108 $80,000 - one third acre corner lot WITH ZONING
+    VARIANCE AND PLAN APPROVALS ALREADY IN PLACE FOR A FOUR-PLEX.
+  4987 Appleville St - the seller also owns 396 W Holmes, 356 Delta, 3461
+    Dagget, 693 Bonwood and 4897 Southaven. A SIX-PROPERTY SELLER.
+
+### HARD BLOCKERS CONFIRMED THIS PASS
+  794 Nonconnah Rd, 4987 Appleville St, 2877 Brewer Ave: explicit no-wholesale
+    and no-assignment language. 2356 Dexter Ave and 2204 Clayton Ave too.
+  600 E Mckellar Ave carries a 5 percent buyer premium on top of the bid.
+
+### STILL UNVERIFIED: 335 rows, concentrated in 38111 (23), 38118 (45),
+38106 (26), 38114 (38), 38127 (32). Same method, same URLs.
+
+### OPEN LOOSE ENDS CARRIED FORWARD
+  Real transactional funding quote; 1571 Jackson Ave price; 890 Craft Rd sqft
+  (1,100 vs 2,999); confirm 3803 S Mendenhall is a house; 432 W Peebles live
+  price (42k vs 67k).
