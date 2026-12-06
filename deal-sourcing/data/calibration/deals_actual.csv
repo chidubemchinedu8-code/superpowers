@@ -1,0 +1,4 @@
+deal_id,market,address,analysis_date,asking_price,contracted_price,closed,close_date,assignment_fee,arv_at_analysis,arv_actual_resale,repairs_actual,comp_count_used,comp_standard,anchor_formula,anchor_price,notes
+HUD-001,Columbus OH,"1527 E Hudson St, Columbus, OH 43211",2026-11-18,120000,110000,UNKNOWN,,,219100,,,5,5-comp/12mo,65pct_asking,78000,"Operator: under contract at 110k. Brief shows 5 supplied comps."
+PARK-001,Dayton OH,"45 E Parkwood Dr, Dayton, OH 45405",2026-11-18,46000,35750,UNKNOWN,,,99600,,,3,3-comp/6mo,65pct_asking,29900,"Operator: asking 46k, under contract 35,750. Repo comp screen ARV 102,000 (7-comp, 1mi, 6mo)."
+ATL-001,Atlanta GA,"Atlanta, GA 30318",2026-11-25,185000,145350,UNKNOWN,,,245000,,,0,none,65pct_asking,120250,"Operator: asking 185k, under contract 145,350. ZERO comps supplied; ARV unsupported."
