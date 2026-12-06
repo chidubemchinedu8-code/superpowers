@@ -510,3 +510,63 @@ Realtor.com single family counts under 100k: 38108 63, 38114 41, 38127 146.
 The 38127 number is the reason the file grew - 27 new properties from that one ZIP.
 Confirmed active went 151 -> 215 across T17 and T18.
 212 in-box rows still unverified. Still not claiming complete.
+
+## T19 - THE CONDITION CLIFF. EVERY DEAL IN THIS FILE IS A BET ON UNREAD CONDITION.
+
+This task finished the sweep across 38106, 38111, 38118, 38109, 38126 and 38108
+remainder, and confirmed active went 215 -> 244. Then it did something more
+useful than adding rows: it tested whether the TAKEs survive being wrong.
+
+### THE TEST
+Every TAKE was re-priced at three condition tiers: FAIR, DISTRESSED, SHELL.
+
+RESULT: 0 OF 14 TAKES CLEAR AT SHELL. Not one.
+
+  ADDRESS              ASK     SQFT  ASSUMED   AT FAIR   AT DISTR  AT SHELL
+  57 W Frank Ave    29,500    1,147  TURNKEY   +16,695   -11,874   -29,016
+  2849 Harvard Ave  38,700    1,016    LIGHT   +33,706    +8,699    -6,486
+  953 Clack Pl      15,000    1,205    LIGHT   +28,788    -1,226   -15,058
+  1732 Farrington   10,000      969 DISTRSSD   +34,959   +10,823    -3,659
+
+ONLY 3 OF 14 SURVIVE AT DISTRESSED: 2849 Harvard, 1732 Farrington, 2426 Hunter.
+The other 11 need FAIR OR BETTER.
+
+### THE REAL PROBLEM IS THE TIER SOURCE, NOT THE MATH
+9 of the 14 TAKEs carry the tier_reason "no condition language; assumed LIGHT".
+The listing said nothing about condition, so the model assumed the middle. That
+is the SAME failure as 1732 Farrington, just quieter - Farrington was caught
+because its remarks said "gutted"; these say nothing at all, and silence was
+read as LIGHT.
+
+The ranked sheet now carries three new columns so this cannot hide again:
+  TIER_SOURCE            OPERATOR (read on a live page) or INFERRED
+  PROFIT_AT_DISTRESSED   the same deal if it needs more work than assumed
+  PROFIT_AT_SHELL        the floor case
+  CONDITION_RISK         CRITICAL / HIGH / MEDIUM / LOW
+
+All 14 TAKEs land in CRITICAL (9) or HIGH (4) or MEDIUM (1). None are LOW.
+
+### WHAT TO DO WITH THIS - THE HONEST OPERATING CONCLUSION
+A TAKE in this file is NOT a deal. It is a NUMBER THAT SAYS "WALK THIS HOUSE".
+The rows worth a drive, in order, are the ones that survive DISTRESSED:
+  2849 Harvard Ave 38112 $38,700 - clears at DISTRESSED, still +$8,699
+  1732 Farrington St 38109 $10,000 - already modelled DISTRESSED, +$10,823
+  2426 Hunter Ave 38108 $5,500 - already modelled DISTRESSED, +$8,627
+Everything else needs eyes on it before it is worth a bid.
+
+### CLEANUP DONE THIS RUN
+28 duplicate addresses were being carried in the raw file and the screener was
+silently merging them. Deduped properly on the strongest row per address:
+668 raw -> 640 unique. The file now has zero duplicate addresses.
+
+### SIZE FLOOR, MEASURED
+Across all graded active rows, TAKE/THIN by size:
+  <=800 sqft     17 rows, median ask $58/sf, 4 good
+  801-950        46 rows, $83/sf,          4 good
+  951-1,100      66 rows, $72/sf,         11 good  <- best zone
+  1,101-1,400    59 rows, $64/sf,          7 good
+  1,401+         40 rows, $46/sf,          0 good  <- the 0.78 size factor kills every one
+Above 1,400 sqft a house has to be nearly free. 40 rows, zero deals.
+
+STATE: 649 properties, TAKE 14 | THIN 17 | NEGOTIATE 39 | WATCH 34 | PASS 140 |
+VERIFY 301 | DEAD 104. Confirmed active 244. 206 in-box rows still unverified.
