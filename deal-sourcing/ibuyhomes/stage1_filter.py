@@ -73,7 +73,7 @@ def parse_raw():
 PHYSICAL = ['as-is', 'as is', 'sold as is', 'as is where is', 'where-is', 'where is', 'needs work', 'tlc',
             'needs tlc', 'handyman', 'handyman special', 'fixer upper', 'fixer-upper', 'fixer',
             'sweat equity', 'bring tools', 'bring your tools', 'bring your contractor',
-            'deferred maintenance', 'gut rehab', 'needs complete rehab', 'full renovation',
+            'deferred maintenance', 'gut rehab', 'needs rehab', 'needs complete rehab', 'full renovation',
             'fire damage', 'water damage', 'roof leak', 'cosmetic updates', 'needs updating',
             'needs cosmetic', 'value add', 'great bones', 'original condition', 'dated', 'shell',
             'gutted', 'rough shape', 'rough condition', 'investor special']

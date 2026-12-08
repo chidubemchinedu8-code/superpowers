@@ -1,0 +1,650 @@
+# Homes.com 38128 under $100,000 -- "41" results: 40 on page 1 and 1 on page 2, 41 tiles
+# URL (page 1): https://www.homes.com/memphis-tn/38128/under-100k/
+# URL (page 2): https://www.homes.com/memphis-tn/38128/under-100k/p2/
+# note: photo galleries, agent photos and page furniture omitted; the description is cut by Homes.com where it ends mid-word.
+# note: the agent and brokerage print on one line for some tiles and on two lines for others; both are kept as printed.
+# note: Homes.com carries two tiles for the same Lakehurst Drive land parcel ("Lakehurst Dr" and "00 Lakehurst Drive Dr").
+# note: 3621 Royal Wood Dr carries a "Pre-Foreclosure" tag between the price and the address. It is kept as printed; the
+#       parser's tile pattern does not accept a tag there, so that tile yields no Homes row (Redfin and Zillow carry the
+#       property). The tag is a distress signal to carry into the hand-check.
+# note: two tiles on this page are not in 38128 -- 0 Warford St (38018) and, on page 2, 1905 Parnassus St (38108). Redfin's
+#       38128 page carries a third, 1690 Berkshire Ave (38108). All three are captured as printed and are filtered out of
+#       the 38128 inventory by the ingest --zip option.
+# note: Homes.com has no under-125k or under-150k bucket for this ZIP (its price links are under-200k, under-300k and
+#       under-400k), so the $100k-$125k band comes from Zillow and Redfin.
+# fetched 2026-12-08
+
+$80,000
+
+3418 Elk Point Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 917 Sq Ft
+
+Welcome to 3418 Elk Point Dr! This 3-bedroom, 1-bath home features a separate living room, a functional kitchen, and washer and dryer hookups. New windows throughout the home add an updated touch and all appliances stay. The exterior offers partial brick detailing, a covered carport, and a convenient storage room with space for tools, lawn equipment and more. Enjoy the spacious backyard, with
+
+Caleb Hall
+
+Keller Williams
+
+[3418 Elk Point Dr, Memphis, TN 38128](https://www.homes.com/property/3418-elk-point-dr-memphis-tn/tzl8rycw3yvz1/ "3418 Elk Point Dr, Memphis, TN 38128")
+
+$98,000
+
+3903 Drayon Cove, Memphis, TN 38128
+
+  - 3 Beds
+  - 2 Baths
+  - 1,110 Sq Ft
+
+A front porch welcomes you to this single-story, three-bedroom, two-bath home with a great room, separate dining room and driveway parking. Please do not disturb tenants. Offered as part of a 19-property Memphis portfolio. Buyer to verify property details and any applicable lease terms.
+
+Christine Simonsen
+
+Keller Williams
+
+[3903 Drayon Cove, Memphis, TN 38128](https://www.homes.com/property/3903-drayon-cove-memphis-tn/lr4swzpv6rpmh/ "3903 Drayon Cove, Memphis, TN 38128")
+
+$53,000
+
+$13K PRICE DROP
+
+Lakehurst Dr, Memphis, TN 38128
+
+  - Land
+  - 3.77 Acres
+  - $14,058 per Acre
+
+Discover the potential of this beautiful 3.77 acre wooded property located on Lakehurst Drive in the Forest Lake Neighborhood in Memphis, Tennessee. Featuring mature timber and a peaceful natural setting, this Shelby County property offers an excellent opportunity to build your dream home, create a private retreat, or invest in land with outstanding potential.Conveniently located just
+
+Payton ShinaultSmalltown Hunting Properties & Real Estate
+
+[Lakehurst Dr, Memphis, TN 38128](https://www.homes.com/property/lakehurst-dr-memphis-tn/zfy4jwgl2679n/ "Lakehurst Dr, Memphis, TN 38128")
+
+$79,900
+
+$10K PRICE DROP
+
+3769 Black Forest Dr, Memphis, TN 38128
+
+  - 4 Beds
+  - 2 Baths
+  - 1,228 Sq Ft
+
+Discover the possibilities at this inviting single-story home in the Timberlake community! Featuring 4 bedrooms, 2 full bathrooms, and 1,228 square feet of living space, this home offers a functional floor plan with plenty of flexibility for everyday living. Situated on a generous 10,018-square-foot lot, the property provides ample outdoor space for relaxing, entertaining, or creating your own
+
+Adam WoodringMainstay Brokerage, LLC
+
+[3769 Black Forest Dr, Memphis, TN 38128](https://www.homes.com/property/3769-black-forest-dr-memphis-tn/z0f3b2cjeqcby/ "3769 Black Forest Dr, Memphis, TN 38128")
+
+$87,900
+
+$1K PRICE DROP
+
+3270 Abbottsford Ave, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 926 Sq Ft
+
+Incredible investment opportunity available with tremendous cash flow and huge potential upside! This home is rented for $875/mo with a market rent of $1200. Tenant in place since 2020. Multiple properties available. Homes can be bought individually or in bulk. All homes are professionally managed. Most all of these are tenant occupied AND have value add upside. Many of these homes have had
+
+William HaynesCrye-Leike, Inc., REALTORS
+
+[3270 Abbottsford Ave, Memphis, TN 38128](https://www.homes.com/property/3270-abbottsford-ave-memphis-tn/2fpwsr3ce2ht0/ "3270 Abbottsford Ave, Memphis, TN 38128")
+
+$74,900
+
+$20K PRICE DROP
+
+4130 Hobson Rd, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 1,055 Sq Ft
+
+Don't miss this opportunity to unlock the potential of this 3-bedroom, 1-bathroom home offering approximately 1,055 square feet of living space and a 1-car attached carport. The functional floor plan provides comfortable living areas with plenty of possibilities for updates and improvements. Ready for some TLC, this property offers a great canvas to bring your ideas and personal touches to life.
+
+Vicki TestermanMainstay Brokerage, LLC
+
+[4130 Hobson Rd, Memphis, TN 38128](https://www.homes.com/property/4130-hobson-rd-memphis-tn/py2syt3nvspwe/ "4130 Hobson Rd, Memphis, TN 38128")
+
+$74,900
+
+$30K PRICE DROP
+
+3272 Egypt Central Rd, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 1,044 Sq Ft
+
+Charming 3-bedroom, 1-bath, with another non-conforming room, home in Memphis featuring a functional floor plan, spacious living area, covered parking, and a generously sized lot. Conveniently located near shopping, dining, schools, and major roadways.
+
+Carl PurifoyTrelora Realty
+
+[3272 Egypt Central Rd, Memphis, TN 38128](https://www.homes.com/property/3272-egypt-central-rd-memphis-tn/0fnkk6ney1cb6/ "3272 Egypt Central Rd, Memphis, TN 38128")
+
+$99,900
+
+2812 E Hickory Bluff, Memphis, TN 38128
+
+  - 2 Beds
+  - 1.5 Baths
+  - 1,027 Sq Ft
+
+Priced to Sale! Calling all investors looking for opportunities that are ready to go and will cash flow. Home was recently vacated and turnover completed. Home was turnkey 5 years ago! Has been professionally managed and have all maintenance records upon request. Please call listing agent today!
+
+Andrew AkinsCB Properties of Memphis, LLC
+
+[2812 E Hickory Bluff, Memphis, TN 38128](https://www.homes.com/property/2812-e-hickory-bluff-memphis-tn/z8zpw52e75hjt/ "2812 E Hickory Bluff, Memphis, TN 38128")
+
+$53,000
+
+$13K PRICE DROP
+
+00 Lakehurst Drive Dr, Memphis, TN 38128
+
+  - Land
+  - 3.77 Acres
+  - $14,058 per Acre
+
+DISCOVER THE POTENTIAL OF THIS BEAUTIFUL 3.77± ACRE WOODED PROPERTY LOCATED ON LAKEHURST DRIVE IN THE FOREST LAKE NEIGHBORHOOD IN MEMPHIS, TENNESSEE. Featuring mature timber and a peaceful natural setting, this Shelby County property offers an excellent opportunity to build your dream home, create a private retreat, or invest in land with outstanding potential. Conveniently located just feet from
+
+Payton ShinaultSmall Town Hunting Properties
+
+[00 Lakehurst Drive Dr, Memphis, TN 38128](https://www.homes.com/property/00-lakehurst-drive-dr-memphis-tn/581npd3dy65rz/ "00 Lakehurst Drive Dr, Memphis, TN 38128")
+
+$54,900
+
+$25K PRICE DROP
+
+4167 Windermere Rd, Memphis, TN 38128
+
+  - 2 Beds
+  - 1 Bath
+  - 920 Sq Ft
+
+This 2-bedroom, 1-bathroom 920 sqft brick ranch features a practical layout highlighted by an open, shared kitchen and dining space and a living room centered around an efficient, wood-burning stove fireplace. The interior includes hardwood flooring in the main living areas with comfortable carpeting in the bedrooms, while the central heating and cooling system provides comfort throughout the
+
+LaQuita JordanTrelora Realty
+
+[4167 Windermere Rd, Memphis, TN 38128](https://www.homes.com/property/4167-windermere-rd-memphis-tn/jbwq6k6wzhphs/ "4167 Windermere Rd, Memphis, TN 38128")
+
+$100,000
+
+3481 Northmoor Ave, Memphis, TN 38128
+
+  - 3 Beds
+  - 1.5 Baths
+  - 1,348 Sq Ft
+
+This home is easy to show. Plese use the documents attached. Attorney for seller is Mark Beabblossom 1661 Aaron Brenner Dr. Ste 101 Memphis, Tn 38120 No wholesalers or owner financing. Call the listing agent for appointments.
+
+Henry BoothOmni, REALTORS
+
+[3481 Northmoor Ave, Memphis, TN 38128](https://www.homes.com/property/3481-northmoor-ave-memphis-tn/rw9blepckt102/ "3481 Northmoor Ave, Memphis, TN 38128")
+
+$98,450
+
+3206 Keystone Ave, Memphis, TN 38128
+
+  - 3 Beds
+  - 1.5 Baths
+  - 1,245 Sq Ft
+
+Owner is selling properties as a large package only and will not sell separately. See MLS listings included in the package offered at $906,000 (MLS: 262558, 262572, 262575,262563, 262577, 262578, 262579, 262581). Package Gross Annual Income: $96,300. CAP Rate: 7.2%. Please DO NOT DISTURB TENANTS. Property is currently rented for $1,245/month with lease through Jan 2027. Rent rolls available upon
+
+Sondretta GreenKeller Williams
+
+[3206 Keystone Ave, Memphis, TN 38128](https://www.homes.com/property/3206-keystone-ave-memphis-tn/c36qd1ed9pz1v/ "3206 Keystone Ave, Memphis, TN 38128")
+
+$87,900
+
+$1K PRICE DROP
+
+3711 Wolf Trail Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 988 Sq Ft
+
+TENANT'S RIGHTS!!! DRIVE-BY ONLY!!! No sign on property. Text or call listing agent for more details. No showings without an accepted offer. DO NOT DISTURB TENANTS!!!
+
+Brook Loper901 Properties
+
+[3711 Wolf Trail Dr, Memphis, TN 38128](https://www.homes.com/property/3711-wolf-trail-dr-memphis-tn/2eh3p2emf666b/ "3711 Wolf Trail Dr, Memphis, TN 38128")
+
+$15,000
+
+$5K PRICE DROP
+
+0 Oaks Royal Dr, Memphis, TN 38128
+
+  - Land
+  - 15,681 Sq Ft
+  - $41,667 per Acre
+
+Back on the Market! Ridgemont Trails Subdivision - one corner lot left on this subdivision 0.36 ac, irregular shape, ready for your next project. Phase I was built in 2006 through 2023. Home values in this subdivision fluctuate from $195K to $260K. Utilities ready.
+
+Silvana PiadadeeXp Realty, LLC
+
+[0 Oaks Royal Dr, Memphis, TN 38128](https://www.homes.com/property/0-oaks-royal-dr-memphis-tn/6fg8gxwy7wq24/ "0 Oaks Royal Dr, Memphis, TN 38128")
+
+$65,000
+
+$15K PRICE DROP
+
+0 Coleman Rd, Memphis, TN 38128
+
+  - Land
+  - 8.54 Acres
+  - $7,611 per Acre
+
+Drive by anytime.
+
+Flor BernalCrye-Leike, Inc., REALTORS
+
+[0 Coleman Rd, Memphis, TN 38128](https://www.homes.com/property/0-coleman-rd-memphis-tn/s57pl3g3xr58x/ "0 Coleman Rd, Memphis, TN 38128")
+
+$79,900
+
+$15K PRICE DROP
+
+3613 Russelwood Dr, Memphis, TN 38128
+
+  - 4 Beds
+  - 2 Baths
+  - 1,234 Sq Ft
+
+Discover comfort and convenience in this charming 4-bedroom, 2-bath home located in the heart of Memphis. The bright, open floor plan features a spacious living area perfect for entertaining and a kitchen equipped with modern appliances. Retreat to the primary suite featuring an en-suite bath for added privacy. Outside, enjoy a generous backyard ideal for weekend gatherings or quiet mornings.
+
+LaQuita JordanTrelora Realty
+
+[3613 Russelwood Dr, Memphis, TN 38128](https://www.homes.com/property/3613-russelwood-dr-memphis-tn/hfytde9kj1nxc/ "3613 Russelwood Dr, Memphis, TN 38128")
+
+$31,000
+
+$8K PRICE DROP
+
+0 Helmsdale Rd, Memphis, TN 38128
+
+  - Land
+  - 2,178 Sq Ft
+  - $620,000 per Acre
+
+Don't miss this opportunity to purchase a great parcel of land and build the home of your dreams!
+
+Brendan BarrierePinnacle Realty
+
+[0 Helmsdale Rd, Memphis, TN 38128](https://www.homes.com/property/0-helmsdale-rd-memphis-tn/l6vmh4y0k4kls/ "0 Helmsdale Rd, Memphis, TN 38128")
+
+$79,900
+
+$25K PRICE DROP
+
+3639 Kerwin Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 1.5 Baths
+  - 1,178 Sq Ft
+
+Built in 1979, this single-level brick ranch showcases the long horizontal silhouette and structural symmetry characteristic of late-1970s residential design. The 1,178-square-foot interior is anchored by a centralized living room where a prominent brick masonry fireplace serves as the architectural focal point. The floor plan is designed for maximum efficiency, cleanly dividing the active
+
+Carl PurifoyTrelora Realty
+
+[3639 Kerwin Dr, Memphis, TN 38128](https://www.homes.com/property/3639-kerwin-dr-memphis-tn/xvb83qp539qsw/ "3639 Kerwin Dr, Memphis, TN 38128")
+
+$100,000
+
+3044 Egypt Central Rd, Memphis, TN 38128
+
+  - 3 Beds
+  - 2 Baths
+  - 1,639 Sq Ft
+
+Sitting on 1.46 acres +/- with a large detached shop, this 3 bedroom, 2 bath home offers something that's getting harder to find: space, land, and room to make it your own. With 1,639 sq feet, this home is ready for someone with the vision to take on a project and bring it back to life. Out back, the large shop adds even more possibilities, with power, an oversized garage door, and plenty of room
+
+Michael FrenchSouthern Middle Realty
+
+[3044 Egypt Central Rd, Memphis, TN 38128](https://www.homes.com/property/3044-egypt-central-rd-memphis-tn/g8nqpgt4ftyyk/ "3044 Egypt Central Rd, Memphis, TN 38128")
+
+$12,000
+
+$8K PRICE DROP
+
+2956 Peggy Rd, Memphis, TN 38128
+
+  - Land
+  - 22,651 Sq Ft
+  - $23,077 per Acre
+
+Bring your vision to life with this residential lot located at 2956 Peggy Road, Memphis, TN 38128. Whether you're looking to build your dream home, develop your next investment property, or expand your real estate portfolio, this property offers an excellent opportunity to bring your plans to life. Situated on approximately 0.516 acres, this generously sized lot provides plenty of room to create
+
+Jonathan NunezFast Track Realty, LLC
+
+[2956 Peggy Rd, Memphis, TN 38128](https://www.homes.com/property/2956-peggy-rd-memphis-tn/y69thwjfdsed9/ "2956 Peggy Rd, Memphis, TN 38128")
+
+$79,900
+
+$15K PRICE DROP
+
+3842 Tessland Rd, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 1,100 Sq Ft
+
+Welcome to 3842 Tessland Rd, Memphis, TN 38128! This charming single-story home offers 3 bedrooms, 1 bathroom, and approximately 1,100+ square feet of comfortable living space. The inviting living area features a cozy fireplace, while the functional kitchen provides ample cabinet and counter space for everyday living. The spacious bedrooms offer flexibility for family, guests, or a home office.
+
+Carl PurifoyTrelora Realty
+
+[3842 Tessland Rd, Memphis, TN 38128](https://www.homes.com/property/3842-tessland-rd-memphis-tn/xlv6pvn60n9nq/ "3842 Tessland Rd, Memphis, TN 38128")
+
+$77,900
+
+$7K PRICE DROP
+
+4575 Spring Glen Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 903 Sq Ft
+
+Investors, you won't want to miss this opportunity! Well maintained property with built in value; currently priced to exceed than the 1% rule! Tenant-occupied. Do not disturb. Showings by appointment only with accepted offer and proof of funds. Professionally managed cash-flowing 3BD/1BA brick home in a quiet Memphis cove generating $835/month with a month-to-month tenant in place. Current
+
+Aaron IveyeXp Realty
+
+[4575 Spring Glen Dr, Memphis, TN 38128](https://www.homes.com/property/4575-spring-glen-dr-memphis-tn/d0e7xwn1d6mn9/ "4575 Spring Glen Dr, Memphis, TN 38128")
+
+$55,000
+
+Pre-Foreclosure
+
+3621 Royal Wood Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 931 Sq Ft
+
+Great Investment Opportunity, needs rehab.
+
+Amanda KirkmanKAIZEN Realty, LLC
+
+[3621 Royal Wood Dr, Memphis, TN 38128](https://www.homes.com/property/3621-royal-wood-dr-memphis-tn/5kegkd64gf65s/ "3621 Royal Wood Dr, Memphis, TN 38128")
+
+$70,000
+
+3589 Covington Pike Unit 115, Memphis, TN 38128
+
+  - 1 Bed
+  - 1 Bath
+  - 589 Sq Ft
+
+Recently renovated 55+ independent living residence located in Lutheran Village. This 1-bedroom, 1-bathroom condo features new luxury plank flooring throughout, fresh interior paint, and other updates that give the space a welcoming feel. Conveniently located on the ground floor, the unit offers easy and quick access from the parking area directly to your home. Just a few steps from the back
+
+Andrea HayesMarx-Bensdorf, REALTORS
+
+[3589 Covington Pike Unit 115, Memphis, TN 38128](https://www.homes.com/property/3589-covington-pike-memphis-tn-unit-115/y0kx89wmcb2y2/ "3589 Covington Pike Unit 115, Memphis, TN 38128")
+
+$69,900
+
+$15K PRICE DROP
+
+3615 Windermere Rd, Memphis, TN 38128
+
+  - 4 Beds
+  - 1 Bath
+  - 1,314 Sq Ft
+
+Don't miss this 1-story home featuring 4 bedrooms, 1 bathroom, and a 1-car attached carport. The home offers a functional single-level floor plan with comfortable living spaces and plenty of room to make it your own. Four bedrooms provide flexible space for a variety of needs, while the main living areas offer a practical layout for everyday living. The property presents an excellent opportunity
+
+Adam WoodringMainstay Brokerage, LLC
+
+[3615 Windermere Rd, Memphis, TN 38128](https://www.homes.com/property/3615-windermere-rd-memphis-tn/w67bz1sv6wlfb/ "3615 Windermere Rd, Memphis, TN 38128")
+
+$31,000
+
+$8K PRICE DROP
+
+0 Taransay Rd, Memphis, TN 38128
+
+  - Land
+  - 2,613 Sq Ft
+  - $516,667 per Acre
+
+Don't miss the opportunity to purchase this great parcel of land and turn it into your dream home.
+
+Brendan BarrierePinnacle Realty
+
+[0 Taransay Rd, Memphis, TN 38128](https://www.homes.com/property/0-taransay-rd-memphis-tn/8hf2qd5hy1jb4/ "0 Taransay Rd, Memphis, TN 38128")
+
+$27,500
+
+0 Mcadoo St, Memphis, TN 38128
+
+  - Land
+  - 3,484 Sq Ft
+  - $343,750 per Acre
+
+SOLD AS A PACKAGE DEAL! Attention investors, builders, and developers! Don't miss this unique opportunity to acquire 17 parcels of land being offered as one package. Whether you're looking to expand your investment portfolio, develop multiple homesites, or secure land for future growth, this package offers incredible potential. Included Parcels: 813 Coahoma 964 Wellington 951 Driver 650 Jeanette
+
+Chinna PrudeC21 Patterson & Assoc. Real Es
+
+[0 Mcadoo St, Memphis, TN 38128](https://www.homes.com/property/0-mcadoo-st-memphis-tn/vxqefpkh1nqfk/ "0 Mcadoo St, Memphis, TN 38128")
+
+$99,900
+
+$20K PRICE DROP
+
+3777 Walsingham Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 2 Baths
+  - 1,042 Sq Ft
+
+Welcome to this inviting 1-story home featuring 3 bedrooms, 2 full bathrooms, and 1,042 sq ft of living space! The functional single-level floor plan offers comfortable living areas with plenty of possibilities to personalize and make your own. With six rooms and space to enjoy both everyday living and entertaining, this home is ready for its next chapter. Schedule your showing today!
+
+Vicki TestermanMainstay Brokerage, LLC
+
+[3777 Walsingham Dr, Memphis, TN 38128](https://www.homes.com/property/3777-walsingham-dr-memphis-tn/hm8psjrllbpf6/ "3777 Walsingham Dr, Memphis, TN 38128")
+
+$79,900
+
+$10K PRICE DROP
+
+3351 Keystone Ave, Memphis, TN 38128
+
+  - 3 Beds
+  - 1.5 Baths
+  - 1,232 Sq Ft
+
+Charming 3-bedroom, 1.5-bath home located in a well-established Memphis neighborhood. This single-story residence offers approximately 1,232 square feet of living space with a functional floor plan, spacious living area, and ample natural light throughout. The kitchen provides plenty of cabinet storage and convenient access to the dining area. Additional features include covered parking, a
+
+Carl PurifoyTrelora Realty
+
+[3351 Keystone Ave, Memphis, TN 38128](https://www.homes.com/property/3351-keystone-ave-memphis-tn/psh789w0efm9d/ "3351 Keystone Ave, Memphis, TN 38128")
+
+$27,500
+
+951 Driver St, Memphis, TN 38128
+
+  - Land
+  - 3,049 Sq Ft
+  - $392,857 per Acre
+
+SOLD AS A PACKAGE DEAL! Attention investors, builders, and developers! Don't miss this unique opportunity to acquire 17 parcels of land being offered as one package. Whether you're looking to expand your investment portfolio, develop multiple homesites, or secure land for future growth, this package offers incredible potential. Included Parcels: 813 Coahoma 964 Wellington 951 Driver 650 Jeanette
+
+Chinna PrudeC21 Patterson & Assoc. Real Es
+
+[951 Driver St, Memphis, TN 38128](https://www.homes.com/property/951-driver-st-memphis-tn/7bb034sjzcyny/ "951 Driver St, Memphis, TN 38128")
+
+$85,000
+
+3589 Covington Pike Unit 317, Memphis, TN 38128
+
+  - 2 Beds
+  - 2 Baths
+  - 909 Sq Ft
+
+Excellent 55+ Independent Living Condominium Community for those 55 and older. Great 2 bedroom 2 bath. Amenities included in maintenance fee: utilities, cable tv, bi-weekly housekeeping, maintenance inside as well as outside, grounds, some meals in restaurant, pest control, termite contract, activities program, 24-hour staff on duty, gated, 24-hour emergency maintenance and more.
+
+Michael BryanBryan Realty Group
+
+[3589 Covington Pike Unit 317, Memphis, TN 38128](https://www.homes.com/property/3589-covington-pike-memphis-tn-unit-317/fgf3v1tmr4v1c/ "3589 Covington Pike Unit 317, Memphis, TN 38128")
+
+$91,400
+
+$14K PRICE DROP
+
+2765 Walnut Rd, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 1,192 Sq Ft
+
+Fantastic investment opportunity in the Shelby area. This 3br/1 bath single-family home is in the 38128 area. Cash flowing with a monthly rental amount of $895/month. The lease ends on 6/30/2027. No showings without an accepted offer. No wholesaler offers or offers with assignment of contract language will be accepted.
+
+Dean HarrisCrestCore Realty MphsBrokerage
+
+[2765 Walnut Rd, Memphis, TN 38128](https://www.homes.com/property/2765-walnut-rd-memphis-tn/1mcwhggwcs9ep/ "2765 Walnut Rd, Memphis, TN 38128")
+
+$30,000
+
+3286 Fairbanks St, Memphis, TN 38128
+
+  - Land
+  - 10,890 Sq Ft
+  - $120,000 per Acre
+
+Vacant lot in Memphis offering an opportunity for investment or future development. Conveniently located near local roadways and surrounding properties. Buyer to verify zoning, utilities, and permitted uses.
+
+Crystal MitchellRenshaw Company, REALTORS
+
+[3286 Fairbanks St, Memphis, TN 38128](https://www.homes.com/property/3286-fairbanks-st-memphis-tn/st3zrk8vh21hy/ "3286 Fairbanks St, Memphis, TN 38128")
+
+$89,900
+
+$25K PRICE DROP
+
+3357 Scenic Terrace, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 1,107 Sq Ft
+
+Fantastic investment opportunity in the Shelby area. This 3br/1 bath single-family home is in the 38128 area. Cash flowing with a monthly rental amount of $1,145/month. The lease ends on 3/31/27. No showings without an accepted offer. No wholesaler offers or offers with assignment of contract language will be accepted.
+
+Dean HarrisCrestCore Realty MphsBrokerage
+
+[3357 Scenic Terrace, Memphis, TN 38128](https://www.homes.com/property/3357-scenic-terrace-memphis-tn/96m14528gt0tm/ "3357 Scenic Terrace, Memphis, TN 38128")
+
+$69,900
+
+$30K PRICE DROP
+
+4247 Trudy St, Memphis, TN 38128
+
+  - 2 Beds
+  - 1 Bath
+  - 1,026 Sq Ft
+
+Discover this solid 1,026 sq. ft. brick-veneer ranch situated on a level 0.21-acre lot in the established Raleigh area of Memphis. Built in 1966, this efficient 2-bedroom, 1-bathroom home features a classic floorplan designed for practical living. The interior includes a generously sized 14x11 family room and a 8x8 dedicated laundry room with hook-ups—a rare and desirable feature for this
+
+LaQuita JordanTrelora Realty
+
+[4247 Trudy St, Memphis, TN 38128](https://www.homes.com/property/4247-trudy-st-memphis-tn/wqgps5zbx8c29/ "4247 Trudy St, Memphis, TN 38128")
+
+$49,000
+
+0 Hanna Dr, Memphis, TN 38128
+
+  - Land
+  - 9,147 Sq Ft
+  - $233,333 per Acre
+
+It's not every day that new land is actually created, especially in a desirable, well-established neighborhood! This newly zoned residential lot has been officially subdivided by the county and assigned its own parcel identification number, offering a rare opportunity to build in a sought after well established subdivision. With utilities available at the street, this nearly quarter acre property
+
+Michael ValenzaeXp Realty, LLC
+
+[0 Hanna Dr, Memphis, TN 38128](https://www.homes.com/property/0-hanna-dr-memphis-tn/54njxr4604scz/ "0 Hanna Dr, Memphis, TN 38128")
+
+$91,400
+
+$14K PRICE DROP
+
+3304 Sweet Springs Dr, Memphis, TN 38128
+
+  - 3 Beds
+  - 1 Bath
+  - 988 Sq Ft
+
+Fantastic investment opportunity in the Shelby area. This 3br/1 bath single-family home is in the 38128 area. Cash flowing with a monthly rental amount of $995/month. The lease ends on 03/31/2027. No showings without an accepted offer. No wholesaler offers or offers with assignment of contract language will be accepted.
+
+Dean HarrisCrestCore Realty MphsBrokerage
+
+[3304 Sweet Springs Dr, Memphis, TN 38128](https://www.homes.com/property/3304-sweet-springs-dr-memphis-tn/y3czqgddcqx68/ "3304 Sweet Springs Dr, Memphis, TN 38128")
+
+$89,000
+
+3536 Raleigh Millington Rd, Memphis, TN 38128
+
+  - Land
+  - 1.23 Acres
+  - $72,358 per Acre
+
+This 1.23± acre commercial lot in Memphis, TN offers high visibility in an active area with commercial and residential neighbors on all sides. Zoned CMU-1 (commercial mixed use), it suits retail, service, professional office, or restaurant use, subject to zoning approval. The site sits beside an existing retail shopping center with steady customer traffic, with exposure to Raleigh Millington Road
+
+William PattonNational Land Realty, LLC
+
+[3536 Raleigh Millington Rd, Memphis, TN 38128](https://www.homes.com/property/3536-raleigh-millington-rd-memphis-tn/cybc8ekx04kmy/ "3536 Raleigh Millington Rd, Memphis, TN 38128")
+
+$85,000
+
+$5K PRICE DROP
+
+3589 Covington Pike Unit 509, Memphis, TN 38128
+
+  - 2 Beds
+  - 2 Baths
+  - 909 Sq Ft
+
+Excellent 55+ Independent Living Condominium Community for those 55 and older. Great 2 bedroom 2 bath. Amenities included in maintenance fee: utilities, cable tv, bi-weekly housekeeping, maintenance inside as well as outside, grounds, some meals in restaurant, pest control, termite contract, activities program, 24-hour staff on duty, gated, 24-hour emergency maintenance and more.
+
+Michael BryanBryan Realty Group
+
+[3589 Covington Pike Unit 509, Memphis, TN 38128](https://www.homes.com/property/3589-covington-pike-memphis-tn-unit-509/sz58f3ec90p6k/ "3589 Covington Pike Unit 509, Memphis, TN 38128")
+
+$31,000
+
+$8K PRICE DROP
+
+0 Warford St, Memphis, TN 38018
+
+  - Land
+  - 29,620 Sq Ft
+  - $45,588 per Acre
+
+Great opportunity to own a beautiful parcel of land close to the highway.
+
+Brendan BarrierePinnacle Realty
+
+[0 Warford St, Memphis, TN 38018](https://www.homes.com/property/0-warford-st-memphis-tn/tcbgwqft4b480/ "0 Warford St, Memphis, TN 38018")
+
+# ---- page 2 (result 41 of 41) ----
+
+$90,000
+
+1905 Parnassus St, Memphis, TN 38108
+
+  - 3 Beds
+  - 1 Bath
+  - 1,114 Sq Ft
+
+Occupied rental property with an active lease in place. Currently leased at $900 per month. This property is part of a 30-property package. Please call for a list of properties to be sold together.
+
+Adam WatsonKeller Williams
+
+[1905 Parnassus St, Memphis, TN 38108](https://www.homes.com/property/1905-parnassus-st-memphis-tn/lbct5wcbrq2yr/ "1905 Parnassus St, Memphis, TN 38108")
+

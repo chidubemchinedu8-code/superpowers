@@ -230,6 +230,18 @@ def cmd_ingest(args) -> int:
 
     merged, stats = ingest_public.merge(listings)
     rows = ingest_public.to_rows(merged)
+    if getattr(args, "zip", None):
+        # A ZIP results page is not a ZIP: Redfin and Homes.com both print homes
+        # from neighbouring ZIP codes when they sit near the boundary. A
+        # single-ZIP run must not silently underwrite them, so they are dropped
+        # here -- and named, so the run record shows what the page carried.
+        dropped = [r for r in rows if r["zip"] != args.zip]
+        rows = [r for r in rows if r["zip"] == args.zip]
+        for r in dropped:
+            print(f"  out of ZIP {args.zip}: {r['address']} ({r['zip']})")
+        if not rows:
+            print(f"no rows left after the --zip {args.zip} filter", file=sys.stderr)
+            return 1
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     import csv as _csv
@@ -298,6 +310,8 @@ def main(argv: list[str] | None = None) -> int:
     p_ing.add_argument("--capture", nargs="+", required=True,
                        help="captured page text; globs ok, e.g. 'data/raw/redfin_38108_*.txt'")
     p_ing.add_argument("--out", default=str(DATA / "inventory_from_public.csv"))
+    p_ing.add_argument("--zip", dest="zip", default=None,
+                       help="keep only rows in this ZIP; a portal results page can carry nearby listings")
     p_ing.set_defaults(func=cmd_ingest)
 
     p_screen = sub.add_parser(

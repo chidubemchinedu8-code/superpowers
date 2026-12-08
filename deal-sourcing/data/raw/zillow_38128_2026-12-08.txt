@@ -1,0 +1,731 @@
+# Zillow 38128, for sale, up to $125,000 -- the union of four price-band renders, each tile printed once
+# URL (render A): https://www.zillow.com/memphis-tn-38128/?searchQueryState={"filterState":{"price":{"max":125000}}}   -- 80 results, 41 cards rendered
+# URL (render B): https://www.zillow.com/memphis-tn-38128/?searchQueryState={"filterState":{"price":{"min":100000,"max":125000}}}   -- 30 results, 30 cards
+# URL (render C): https://www.zillow.com/memphis-tn-38128/?searchQueryState={"filterState":{"price":{"min":80000,"max":100000}}}   -- 20 results, 19 cards
+# URL (render E): https://www.zillow.com/memphis-tn-38128/?searchQueryState={"filterState":{"price":{"min":65000,"max":72000}}}   -- 4 results, 4 cards
+# note: Zillow renders only part of a result set per request and the "Homes for You" order is not stable. Render A printed
+#       41 of 80 cards; the tiles below are the union of the renders, each printed once, grouped by the render that first
+#       showed it. A fifth render (up to $80,000, 33 results) was opened but not read past its first chunk, which repeated
+#       render A; the $65,000-$72,000 band was used instead to reach 3615 Windermere Rd.
+# note: the "Similar results nearby" cards Zillow prints after "End of matching results" are other ZIP codes and are not captured.
+# note: auction cards are printed as the page prints them (price "Est. $..." or "$95K"); the parser does not accept the
+#       "Auction" kind, so they yield no row.
+# note: three cards are typed "Home for sale" by Zillow (4809 Kinard Dr, 4938 Cloyce Cv, 4909 Winter Cv -- new
+#       manufactured homes in the Allentown community, listed by UMH Properties, Inc.). They are printed here as the page
+#       printed them; the parser's tile pattern does not accept that kind, so their rows come from Redfin.
+# note: the "Allentown Plan" card is a community listing with a /community/ URL and no street address; it is not a
+#       property row.
+# note: photo links, "Loading" placeholders, the "Another home for you" sign-in card and page furniture omitted.
+# note: "Price increase: $450 (11/14)" on 3206 Keystone Ave is printed by Zillow as written; the parser reads cuts only.
+# fetched 2026-12-08 (render A "Based on information submitted to the MLS GRID as of 2026-12-08 12:23:09 PST"; render B 12:43:02 PST)
+
+# ---- render A: up to $125,000 (80 results; 41 cards rendered) ----
+
+- [$90,000](https://www.zillow.com/homedetails/3403-Kettlebrook-Cv-Memphis-TN-38128/42273727_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,449** sqft
+For sale by owner
+[3403 Kettlebrook Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3403-Kettlebrook-Cv-Memphis-TN-38128/42273727_zpid/)
+CAHLTREP REALTY, LLC. Listing provided by MAAR
+More
+Central natural gas heating
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/3389-Cypress-Rd-Memphis-TN-38128/42272348_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,092** sqft
+House for sale
+[3389 Cypress Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3389-Cypress-Rd-Memphis-TN-38128/42272348_zpid/)
+CAHLTREP REALTY, LLC. Listing provided by MAAR
+More
+Huge fenced yard
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3639-Kerwin-Dr-Memphis-TN-38128/42274512_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,178** sqft
+House for sale
+[3639 Kerwin Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3639-Kerwin-Dr-Memphis-TN-38128/42274512_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $10,000 (11/14)
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/4659-Stage-Rd-Memphis-TN-38128/42278658_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,589** sqft
+House for sale
+[4659 Stage Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/4659-Stage-Rd-Memphis-TN-38128/42278658_zpid/)
+REEDY & COMPANY, REALTORS. Listing provided by MAAR
+More
+Front porch
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3769-Black-Forest-Dr-Memphis-TN-38128/64862072_zpid/)
+  - **4** bds
+  - **2** ba
+  - **1,228** sqft
+House for sale
+[3769 Black Forest Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3769-Black-Forest-Dr-Memphis-TN-38128/64862072_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Price cut: $10,000 (12/3)
+Save
+
+- [$50,000](https://www.zillow.com/homedetails/4809-Kinard-Dr-Memphis-TN-38128/42284196_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,100** sqft
+Home for sale
+[4809 Kinard Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/4809-Kinard-Dr-Memphis-TN-38128/42284196_zpid/)
+UMH Properties, Inc.
+More
+Brand new kitchen appliances
+Save
+
+- [$115,000](https://www.zillow.com/homedetails/3694-Wordsworth-Ave-Memphis-TN-38128/42284925_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,171** sqft
+House for sale
+[3694 Wordsworth Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3694-Wordsworth-Ave-Memphis-TN-38128/42284925_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+66 days on Zillow
+Save
+
+- [$54,900](https://www.zillow.com/homedetails/4167-Windermere-Rd-Memphis-TN-38128/42285102_zpid/)
+  - **2** bds
+  - **1** ba
+  - **920** sqft
+House for sale
+[4167 Windermere Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/4167-Windermere-Rd-Memphis-TN-38128/42285102_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $10,000 (12/4)
+Save
+
+- [$74,900](https://www.zillow.com/homedetails/3272-Egypt-Central-Rd-Memphis-TN-38128/42282756_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,044** sqft
+House for sale
+[3272 Egypt Central Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3272-Egypt-Central-Rd-Memphis-TN-38128/42282756_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+Save
+
+- [$55,000](https://www.zillow.com/homedetails/3621-Royal-Wood-Dr-Memphis-TN-38128/42282493_zpid/)
+  - **3** bds
+  - **1** ba
+  - **931** sqft
+House for sale
+[3621 Royal Wood Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3621-Royal-Wood-Dr-Memphis-TN-38128/42282493_zpid/)
+KAIZEN REALTY, LLC. Listing provided by MAAR
+More
+33 days on Zillow
+Save
+
+- [$99,900](https://www.zillow.com/homedetails/3777-Walsingham-Dr-Memphis-TN-38128/42283680_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,042** sqft
+House for sale
+[3777 Walsingham Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3777-Walsingham-Dr-Memphis-TN-38128/42283680_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Price cut: $15,000 (11/20)
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3613-Russelwood-Dr-Memphis-TN-38128/64685929_zpid/)
+  - **4** bds
+  - **2** ba
+  - **1,234** sqft
+House for sale
+[3613 Russelwood Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3613-Russelwood-Dr-Memphis-TN-38128/64685929_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (11/19)
+Save
+
+- [$98,000](https://www.zillow.com/homedetails/3903-Drayon-Cv-Memphis-TN-38128/42283804_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,110** sqft
+House for sale
+[3903 Drayon Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3903-Drayon-Cv-Memphis-TN-38128/42283804_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Front porch
+Save
+
+- [$117,000](https://www.zillow.com/homedetails/3919-Dante-Ave-Memphis-TN-38128/42284482_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,160** sqft
+House for sale
+[3919 Dante Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3919-Dante-Ave-Memphis-TN-38128/42284482_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $3,000 (12/5)
+Save
+
+- [$80,000](https://www.zillow.com/homedetails/3418-Elk-Point-Dr-Memphis-TN-38128/42282901_zpid/)
+  - **3** bds
+  - **1** ba
+  - **917** sqft
+House for sale
+[3418 Elk Point Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3418-Elk-Point-Dr-Memphis-TN-38128/42282901_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Partial brick detailing
+Save
+
+- [$109,900](https://www.zillow.com/homedetails/3607-Russelwood-Dr-Memphis-TN-38128/71546772_zpid/)
+  - **4** bds
+  - **2** ba
+  - **1,641** sqft
+House for sale
+[3607 Russelwood Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3607-Russelwood-Dr-Memphis-TN-38128/71546772_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+Save
+
+- [$69,900](https://www.zillow.com/homedetails/4247-Trudy-St-Memphis-TN-38128/42285006_zpid/)
+  - **2** bds
+  - **1** ba
+  - **1,026** sqft
+House for sale
+[4247 Trudy St, Memphis, TN 38128](https://www.zillow.com/homedetails/4247-Trudy-St-Memphis-TN-38128/42285006_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $10,000 (12/4)
+Save
+
+- [$74,900](https://www.zillow.com/homedetails/4130-Hobson-Rd-Memphis-TN-38128/42284977_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,055** sqft
+House for sale
+[4130 Hobson Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/4130-Hobson-Rd-Memphis-TN-38128/42284977_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Functional floor plan
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3842-Tessland-Rd-Memphis-TN-38128/42284590_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,100** sqft
+House for sale
+[3842 Tessland Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3842-Tessland-Rd-Memphis-TN-38128/42284590_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3351-Keystone-Ave-Memphis-TN-38128/42283125_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,232** sqft
+House for sale
+[3351 Keystone Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3351-Keystone-Ave-Memphis-TN-38128/42283125_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Sizable backyard
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/3263-Sweet-Springs-Dr-Memphis-TN-38128/42282736_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,064** sqft
+House for sale
+[3263 Sweet Springs Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3263-Sweet-Springs-Dr-Memphis-TN-38128/42282736_zpid/)
+RESIAMERICA, INC.. Listing provided by MAAR
+More
+Fresh paint throughout
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/3269-Powers-Rd-Memphis-TN-38128/42273693_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,420** sqft
+House for sale
+[3269 Powers Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3269-Powers-Rd-Memphis-TN-38128/42273693_zpid/)
+MEMPHIS METRO REALTY. Listing provided by MAAR
+More
+Brick home
+Save
+
+- [$104,900](https://www.zillow.com/homedetails/3716-Naylor-Dr-Memphis-TN-38128/42275428_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,540** sqft
+House for sale
+[3716 Naylor Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3716-Naylor-Dr-Memphis-TN-38128/42275428_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Price cut: $10,000 (11/20)
+Save
+
+- [$100,000](https://www.zillow.com/homedetails/3044-Egypt-Central-Rd-Memphis-TN-38128/42282768_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,639** sqft
+House for sale
+[3044 Egypt Central Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3044-Egypt-Central-Rd-Memphis-TN-38128/42282768_zpid/)
+More
+Oversized garage door
+Save
+
+- [$109,900](https://www.zillow.com/homedetails/3426-Keokee-Cv-Memphis-TN-38128/42282576_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,152** sqft
+House for sale
+[3426 Keokee Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3426-Keokee-Cv-Memphis-TN-38128/42282576_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $3,000 (11/16)
+Save
+
+- [$109,000](https://www.zillow.com/homedetails/4468-Spring-Glen-Dr-Memphis-TN-38128/42282527_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,046** sqft
+House for sale
+[4468 Spring Glen Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/4468-Spring-Glen-Dr-Memphis-TN-38128/42282527_zpid/)
+KAIZEN REALTY, LLC. Listing provided by MAAR
+More
+Quiet street
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/3440-Keokee-Cv-Memphis-TN-38128/42282573_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,111** sqft
+House for sale
+[3440 Keokee Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3440-Keokee-Cv-Memphis-TN-38128/42282573_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Soft contemporary home
+Save
+
+- [$104,900](https://www.zillow.com/homedetails/4101-Berkshire-Ave-Memphis-TN-38128/455295258_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,701** sqft
+House for sale
+[4101 Berkshire Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/4101-Berkshire-Ave-Memphis-TN-38128/455295258_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+31 days on Zillow
+Save
+
+- [$77,855](https://www.zillow.com/homedetails/4938-Cloyce-Cv-Memphis-TN-38128/64538245_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,140** sqft
+Home for sale
+[4938 Cloyce Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/4938-Cloyce-Cv-Memphis-TN-38128/64538245_zpid/)
+UMH Properties, Inc.
+More
+Grilling and picnic area
+Save
+
+- [$100,000](https://www.zillow.com/homedetails/3481-Northmoor-Ave-Memphis-TN-38128/42273874_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,348** sqft
+House for sale
+[3481 Northmoor Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3481-Northmoor-Ave-Memphis-TN-38128/42273874_zpid/)
+OMNI, REALTORS. Listing provided by MAAR
+More
+56 days on Zillow
+Save
+
+- [$115,000](https://www.zillow.com/homedetails/3062-James-Rd-Memphis-TN-38128/42272049_zpid/)
+  - **3** bds
+  - **1** ba
+  - **867** sqft
+House for sale
+[3062 James Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3062-James-Rd-Memphis-TN-38128/42272049_zpid/)
+EXP REALTY, LLC. Listing provided by MAAR
+More
+50 days on Zillow
+Save
+
+- [$98,450](https://www.zillow.com/homedetails/3206-Keystone-Ave-Memphis-TN-38128/42283245_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,245** sqft
+House for sale
+[3206 Keystone Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3206-Keystone-Ave-Memphis-TN-38128/42283245_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price increase: $450 (11/14)
+Save
+
+- [$70,000](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-115-Memphis-TN-38128/42278208_zpid/)
+  - **1** bd
+  - **1** ba
+  - **589** sqft
+Condo for sale
+[3589 Covington Pike APT 115, Memphis, TN 38128](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-115-Memphis-TN-38128/42278208_zpid/)
+MARX-BENSDORF, REALTORS. Listing provided by MAAR
+More
+Fresh interior paint
+Save
+
+- [$40,000](https://www.zillow.com/homedetails/4909-Winter-Cv-Memphis-TN-38128/122041996_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,100** sqft
+Home for sale
+[4909 Winter Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/4909-Winter-Cv-Memphis-TN-38128/122041996_zpid/)
+UMH Properties, Inc.
+More
+New paint
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/4677-Christyshire-Dr-Memphis-TN-38128/68969360_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,471** sqft
+House for sale
+[4677 Christyshire Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/4677-Christyshire-Dr-Memphis-TN-38128/68969360_zpid/)
+TRELORA REALTY. Listing provided by MAAR
+More
+Multiple bedrooms and bathrooms
+Save
+
+- [$50,000+](https://www.zillow.com/community/allentown/464972095_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,100** sqft
+Home for sale
+[Allentown Plan, Allentown](https://www.zillow.com/community/allentown/464972095_zpid/)
+UMH Properties, Inc.
+Brand new kitchen appliances
+Save
+
+- [$91,400](https://www.zillow.com/homedetails/2765-Walnut-Rd-Memphis-TN-38128/42272136_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,192** sqft
+House for sale
+[2765 Walnut Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/2765-Walnut-Rd-Memphis-TN-38128/42272136_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+305 days on Zillow
+Save
+
+- [$99,900](https://www.zillow.com/homedetails/2812-E-Hickory-Blf-Memphis-TN-38128/112079105_zpid/)
+  - **2** bds
+  - **2** ba
+  - **1,027** sqft
+House for sale
+[2812 E Hickory Blf, Memphis, TN 38128](https://www.zillow.com/homedetails/2812-E-Hickory-Blf-Memphis-TN-38128/112079105_zpid/)
+CB PROPERTIES OF MEMPHIS, LLC. Listing provided by MAAR
+More
+36 days on Zillow
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/3882-Brandy-Ave-Memphis-TN-38128/42285360_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,127** sqft
+House for sale
+[3882 Brandy Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3882-Brandy-Ave-Memphis-TN-38128/42285360_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Neutral colors throughout
+Save
+
+- [$77,900](https://www.zillow.com/homedetails/4575-Spring-Glen-Dr-Memphis-TN-38128/42282874_zpid/)
+  - **3** bds
+  - **1** ba
+  - **903** sqft
+House for sale
+[4575 Spring Glen Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/4575-Spring-Glen-Dr-Memphis-TN-38128/42282874_zpid/)
+EXP REALTY. Listing provided by MAAR
+More
+Price cut: $2,000 (11/24)
+Save
+
+- [$104,900](https://www.zillow.com/homedetails/3710-Dorado-Cv-Memphis-TN-38128/42286009_zpid/)
+  - **3** bds
+  - **1** ba
+  - **988** sqft
+House for sale
+[3710 Dorado Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3710-Dorado-Cv-Memphis-TN-38128/42286009_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+31 days on Zillow
+Save
+
+# ---- render B: $100,000-$125,000 (30 results) -- only the tiles render A did not print are kept ----
+
+- [$115,000](https://www.zillow.com/homedetails/1874-Davis-Cir-Memphis-TN-38128/42204766_zpid/)
+  - **3** bds
+  - **1** ba
+  - **955** sqft
+House for sale
+[1874 Davis Cir, Memphis, TN 38128](https://www.zillow.com/homedetails/1874-Davis-Cir-Memphis-TN-38128/42204766_zpid/)
+SOWARDS & ASSOCIATES, REALTORS. Listing provided by MAAR
+More
+21 days on Zillow
+Save
+
+- [$119,900](https://www.zillow.com/homedetails/3887-Houghton-Cv-Memphis-TN-38128/42283788_zpid/)
+  - **3** bds
+  - **1** ba
+  - **959** sqft
+House for sale
+[3887 Houghton Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3887-Houghton-Cv-Memphis-TN-38128/42283788_zpid/)
+More
+New roof
+Save
+
+- [$114,900](https://www.zillow.com/homedetails/3815-Tessland-Rd-Memphis-TN-38128/42284759_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,397** sqft
+House for sale
+[3815 Tessland Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3815-Tessland-Rd-Memphis-TN-38128/42284759_zpid/)
+EXP REALTY. Listing provided by MAAR
+More
+Brand-new flooring throughout
+Save
+
+- [$108,000](https://www.zillow.com/homedetails/4220-Nam-Ni-Dr-Memphis-TN-38128/42285061_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,156** sqft
+House for sale
+[4220 Nam Ni Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/4220-Nam-Ni-Dr-Memphis-TN-38128/42285061_zpid/)
+BESPOKE REALTY. Listing provided by MAAR
+More
+Functional floor plan
+Save
+
+- [$107,950](https://www.zillow.com/homedetails/3353-Elk-Point-Dr-Memphis-TN-38128/42282820_zpid/)
+  - **3** bds
+  - **1** ba
+  - **993** sqft
+House for sale
+[3353 Elk Point Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3353-Elk-Point-Dr-Memphis-TN-38128/42282820_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $50 (11/14)
+Save
+
+- [$115,000](https://www.zillow.com/homedetails/3764-Longmont-Cv-Memphis-TN-38128/42285823_zpid/)
+  - **3** bds
+  - **1** ba
+  - **897** sqft
+House for sale
+[3764 Longmont Cv, Memphis, TN 38128](https://www.zillow.com/homedetails/3764-Longmont-Cv-Memphis-TN-38128/42285823_zpid/)
+BENCHMARK REALTORS, LLC. Listing provided by MAAR
+More
+Painting inside and out
+Save
+
+- [$118,370](https://www.zillow.com/homedetails/1946-Tant-Rd-Memphis-TN-38128/42205017_zpid/)
+  - **2** bds
+  - **1** ba
+  - **902** sqft
+House for sale
+[1946 Tant Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/1946-Tant-Rd-Memphis-TN-38128/42205017_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+326 days on Zillow
+Save
+
+- [$120,000](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-221-Memphis-TN-38128/42278238_zpid/)
+  - **2** bds
+  - **2** ba
+  - **1,179** sqft
+Condo for sale
+[3589 Covington Pike APT 221, Memphis, TN 38128](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-221-Memphis-TN-38128/42278238_zpid/)
+BRYAN REALTY GROUP. Listing provided by MAAR
+More
+71 days on Zillow
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/4157-Time-St-Memphis-TN-38128/42284737_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,173** sqft
+House for sale
+[4157 Time St, Memphis, TN 38128](https://www.zillow.com/homedetails/4157-Time-St-Memphis-TN-38128/42284737_zpid/)
+REEDY & COMPANY, REALTORS. Listing provided by MAAR
+More
+97 days on Zillow
+Save
+
+- [Est. $102,900](https://www.zillow.com/homedetails/4029-Saint-Elmo-Ave-Memphis-TN-38128/42285519_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,675** sqft
+Auction
+[4029 Saint Elmo Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/4029-Saint-Elmo-Ave-Memphis-TN-38128/42285519_zpid/)
+More
+1 day on Zillow
+Save
+
+- [Est. $122,000](https://www.zillow.com/homedetails/3336-Scenic-Hwy-Memphis-TN-38128/42273142_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,369** sqft
+Auction
+[3336 Scenic Hwy, Memphis, TN 38128](https://www.zillow.com/homedetails/3336-Scenic-Hwy-Memphis-TN-38128/42273142_zpid/)
+More
+15 days on Zillow
+Save
+
+- [Est. $100,200](https://www.zillow.com/homedetails/3695-Kerwin-Dr-Memphis-TN-38128/42274520_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,302** sqft
+Auction
+[3695 Kerwin Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3695-Kerwin-Dr-Memphis-TN-38128/42274520_zpid/)
+More
+43 days on Zillow
+Save
+
+# ---- render C: $80,000-$100,000 (20 results; 19 cards rendered) -- only the tiles renders A and B did not print are kept ----
+
+- [$87,900](https://www.zillow.com/homedetails/3711-Wolf-Trail-Dr-Memphis-TN-38128/42286112_zpid/)
+  - **3** bds
+  - **1** ba
+  - **988** sqft
+House for sale
+[3711 Wolf Trail Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3711-Wolf-Trail-Dr-Memphis-TN-38128/42286112_zpid/)
+901 PROPERTIES. Listing provided by MAAR
+More
+73 days on Zillow
+Save
+
+- [$91,400](https://www.zillow.com/homedetails/3304-Sweet-Springs-Dr-Memphis-TN-38128/42282718_zpid/)
+  - **3** bds
+  - **1** ba
+  - **988** sqft
+House for sale
+[3304 Sweet Springs Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3304-Sweet-Springs-Dr-Memphis-TN-38128/42282718_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+305 days on Zillow
+Save
+
+- [$89,900](https://www.zillow.com/homedetails/3357-Scenic-Ter-Memphis-TN-38128/2068467698_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,107** sqft
+House for sale
+[3357 Scenic Ter, Memphis, TN 38128](https://www.zillow.com/homedetails/3357-Scenic-Ter-Memphis-TN-38128/2068467698_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+241 days on Zillow
+Save
+
+- [$87,900](https://www.zillow.com/homedetails/3270-Abbottsford-Ave-Memphis-TN-38128/42283000_zpid/)
+  - **3** bds
+  - **1** ba
+  - **926** sqft
+House for sale
+[3270 Abbottsford Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3270-Abbottsford-Ave-Memphis-TN-38128/42283000_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+275 days on Zillow
+Save
+
+- [$85,000](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-509-Memphis-TN-38128/42278298_zpid/)
+  - **2** bds
+  - **2** ba
+  - **909** sqft
+Condo for sale
+[3589 Covington Pike APT 509, Memphis, TN 38128](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-509-Memphis-TN-38128/42278298_zpid/)
+BRYAN REALTY GROUP. Listing provided by MAAR
+More
+88 days on Zillow
+Save
+
+- [$85,000](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-317-Memphis-TN-38128/42278258_zpid/)
+  - **2** bds
+  - **2** ba
+  - **909** sqft
+Condo for sale
+[3589 Covington Pike APT 317, Memphis, TN 38128](https://www.zillow.com/homedetails/3589-Covington-Pike-APT-317-Memphis-TN-38128/42278258_zpid/)
+BRYAN REALTY GROUP. Listing provided by MAAR
+More
+27 days on Zillow
+Save
+
+- [$89,000](https://www.zillow.com/homedetails/3536-Raleigh-Millington-Rd-Memphis-TN-38128/71009104_zpid/)
+  - **1.23 acres lot**
+Lot / Land for sale
+[3536 Raleigh Millington Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3536-Raleigh-Millington-Rd-Memphis-TN-38128/71009104_zpid/)
+NATIONAL LAND REALTY, LLC. Listing provided by MAAR
+More
+Level parcel
+Save
+
+- [$95K](https://www.zillow.com/homedetails/3516-E-Rolling-Woods-Dr-Memphis-TN-38128/42272959_zpid/)
+  - **3** bds
+  - **3** ba
+  - **1,962** sqft
+Auction
+[3516 E Rolling Woods Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/3516-E-Rolling-Woods-Dr-Memphis-TN-38128/42272959_zpid/)
+More
+68 days on Zillow
+Save
+
+- [$--](https://www.zillow.com/homedetails/4372-Davidcrest-Dr-Memphis-TN-38128/42283210_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,113** sqft
+Auction
+[4372 Davidcrest Dr, Memphis, TN 38128](https://www.zillow.com/homedetails/4372-Davidcrest-Dr-Memphis-TN-38128/42283210_zpid/)
+More
+45 days on Zillow
+Save
+
+- [Est. $92,300](https://www.zillow.com/homedetails/3846-Trufant-Ave-Memphis-TN-38128/42284540_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,290** sqft
+Auction
+[3846 Trufant Ave, Memphis, TN 38128](https://www.zillow.com/homedetails/3846-Trufant-Ave-Memphis-TN-38128/42284540_zpid/)
+More
+99 days on Zillow
+Save
+
+# ---- render E: $65,000-$72,000 (4 results; 4 cards) -- only the tiles renders A, B and C did not print are kept ----
+
+- [$69,900](https://www.zillow.com/homedetails/3615-Windermere-Rd-Memphis-TN-38128/42286139_zpid/)
+  - **4** bds
+  - **1** ba
+  - **1,314** sqft
+House for sale
+[3615 Windermere Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/3615-Windermere-Rd-Memphis-TN-38128/42286139_zpid/)
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+More
+Price cut: $5,000 (11/19)
+Save
+
+- [$65,000](https://www.zillow.com/homedetails/Coleman-Rd-Memphis-TN-38128/72449900_zpid/)
+  - **8.54 acres lot**
+Lot / Land for sale
+[Coleman Rd, Memphis, TN 38128](https://www.zillow.com/homedetails/Coleman-Rd-Memphis-TN-38128/72449900_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+364 days on Zillow
+Save
+
