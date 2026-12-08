@@ -1,0 +1,23 @@
+address,zip,ask_at_verification,drop_reason,evidence,source
+2157 Wabash Ave,38114,23000,Seller bans assignments,"""No Wholesalers, No Assignments, No Seller Financing ... Cash ONLY ... MUST SHOW PROOF OF FUNDS""",Zillow 42171027
+3044 Green Rd,38109,25000,Gate 3 - built 1934; short sale,"Built 1934; 'Seller attempting short sale, will require bank approval'",Redfin 87711243
+432 W Peebles Rd,38109,37500,Gate 3 - built 1923,"Built 1923 (public record); ask cut to $37,500",Redfin 87617302
+2055 Burnham Ave,38127,49000,Gate 3 - built 1925,"Built 1925; 2/2, 1,574 sq ft",Zillow 42225801
+778 S Parkway E,38106,50000,Gate 3 - built 1912; seller refuses assignment,Built 1912; 'Seller will not consider seller financing or assignment of contract offers',Homes.com mn224ysp5xxmg
+3506 Kensett Dr,38127,52000,Seller bans assignments,"""Assignable Offers will not be considered""; owner-agent",Redfin tile / raw capture
+1456 N Hollywood St,38108,58000,Gate 3 - built 1927,"Built 1927; 2/1, 912 sq ft",Zillow 42159254
+1401 Michigan St,38106,60000,Gate 3 - built 1939,"Built 1939; 3/2, 1,021 sq ft",Zillow 2078132189
+2469 Dexter Ave,38108,60000,Gate 3 - built 1930,"Built 1930; 3/1, 1,147 sq ft",Zillow 42159112
+890 Craft Rd,38116,65000,Off market; Gate 3 - built 1884,"Off market - last sold 11/13/2019 for $45,000; built 1884",Redfin 87718232
+5433 Loch Lomond Rd,38116,65000,Channel - auction,"""SOLD THRU AUCTION""; 5% buyer premium, seller addendum, OFAC clearance",Redfin 87723574
+487 E Gage Ave,38106,69900,Seller bans assignments,"""No wholesalers, contract assignments, or seller financing""",Redfin 60641585
+4254 Sidney Rd,38116,69900,Under contract,"Status: Pending as of 12/7/2026 (149 DOM, built 1964)",Redfin 87718841
+3172 Manhattan Ave,38112,74950,Gate 3 - built 1940; portfolio-only sale,"Built 1940; 'Owner is selling properties as a large package only and will not sell separately' (8 listings, $906,000)",Zillow 42152069
+1570 E McLemore Ave,38106,84900,Gate 3 - built 1929,"Built 1929; 4/2, 2,338 sq ft",Zillow 42142390
+914 Crockett St,38107,85000,Gate 3 - built 1948,"Built 1948; 3/2, 1,599 sq ft",Zillow 42132781
+855 Dickinson St,38107,86000,Channel - bank REO (VA); Gate 3 - built 1929,"""OWNED BY THE SECRETARY OF VETERAN AFFAIRS""; foreclosed 3/24/2026; built 1929"", ""Zillow 42149701"
+3725 Wax Myrtle Dr,38115,93999,Seller bans assignments,"""NO wholesale, assignment or creative financing offers will be accepted""",Zillow 161606186
+3562 Fuller Rd,38118,95000,Gate 3 - built 1945,"Built 1945; 4/2, 1,901 sq ft",Zillow 42231197
+2628 Burns Ave,38114,100000,Channel - bank REO; Gate 3 - built 1940,"""Bank foreclosure""; listed by bank 11/27/2026; built 1940",Zillow 42171610
+5578 Cottonwood Rd,38115,100000,Channel - auction,"""PROPERTY BEING SOLD THRU AUCTION""; 5% buyer premium",Zillow 42240274
+3054 Coleman Ave,38112,90000,Gate 3 - built 1947; 30-property portfolio sale,"""Investors only. rental property with an active lease in place. Currently leased at $900 per month. This property is part of a 30-property package.""; built 1947",Redfin 60590926 / Zillow 42179058

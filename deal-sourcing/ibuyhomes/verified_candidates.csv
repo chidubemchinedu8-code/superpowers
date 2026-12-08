@@ -1,0 +1,13 @@
+address,zip,ask,beds,baths,sqft,year_built,dom,status,stage2_verdict,arv,mao,evidence
+1485 Sea Isle Rd,38117,79900,2,1.0,969,1953,91,PASSED - dossier issued,MARGINAL,179000,52695,https://www.redfin.com/TN/Memphis/1485-Sea-Isle-Rd-38117/home/60882498
+5096 Belfast Dr,38127,99900,3,1.0,1155,1972,223,PASSED - dossier issued,NO DEAL,85000,20625,https://www.redfin.com/TN/Memphis/5096-Belfast-Dr-38127/home/60835652
+4171 Cliffdale St,38127,54900,3,1.0,1223,1971,149,PASSED - dossier issued,NO DEAL,92500,5175,https://www.redfin.com/TN/Memphis/4171-Cliffdale-St-38127/home/64763781
+3958 Bishops Bridge Rd,38118,89900,4,2.0,1553,1963,185,PASSED - dossier issued,NO DEAL,97000,75,https://www.redfin.com/TN/Memphis/3958-Bishops-Bridge-Rd-38118/home/60801941
+2287 Pamela Dr,38127,99900,3,1.5,1339,1963,238,PASSED - dossier issued,NO DEAL,89000,-175,https://www.redfin.com/TN/Memphis/2287-Pamela-Dr-38127/home/87697045
+1368 Kerr Ave,38106,55000,3,1.0,1110,1952,18,PASSED - dossier issued,NO DEAL,77000,-15050,https://www.redfin.com/TN/Memphis/1368-Kerr-Ave-38106/home/60586532
+3421 Piney Woods Ave,38118,75000,3,1.0,1024,1972,310,PASSED - dossier issued,NO DEAL,83000,-16980,https://www.redfin.com/TN/Memphis/3421-Piney-Woods-Ave-38118/home/87700715
+4975 Tulane Rd,38109,49900,3,1.0,1127,1968,87,PASSED - dossier issued,NO DEAL,84000,-20915,https://www.redfin.com/TN/Memphis/4975-Tulane-Rd-38109/home/87717306
+3433 Beech Grove Rd,38118,74900,3,1.0,1260,1972,165,PASSED - dossier issued,NO DEAL - GATE 2,74000,300,https://www.redfin.com/TN/Memphis/3433-Beech-Grove-Rd-38118/home/87700672
+5423 Lexie St,38116,74900,3,1.0,964,1961,164,PASSED - dossier issued,NO DEAL - GATE 2,73500,-1650,https://www.redfin.com/TN/Memphis/5423-Lexie-St-38116/home/60892192
+1654 Ely St,38106,49900,,,,,,DISQUALIFIED at verification,n/a,,,"Channel: co-listed on Auction.com (lender-owned auction). Zillow shows 'Also listed on MAAR, Auction.com'; public record shows a 6/3/2026 sale at $102,547, consistent with a foreclosure acquisition. Permitted-source rule excludes Auction.com and bank REOs. | Zillow detail page 42146474; built 1958, 3/1, 831 sq ft, 110 DOM, 3 cuts to $49,900, Section 8 tenant at ~$1,000/mo."
+3451 Birdsong Ferry Rd,38118,49900,,,,,,DISQUALIFIED at Gate 1/2 after comping,n/a,,,"2-bed with no 2-bed sold comp within 1.0 mi in 6 months (all six nearby sales are 3-4 bed) and an implied 2-bed ARV of ~$54,000 (3/1, 1,000 sq ft sale at 3394 Point Pleasant Ave) - below the $85,000 two-bed floor. | Redfin detail page 87633715; built 1972, 2/1, 1,002 sq ft, 201 DOM, 5 cuts to $49,900; AVM $45,896."
