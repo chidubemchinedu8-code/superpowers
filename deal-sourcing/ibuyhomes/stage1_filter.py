@@ -116,10 +116,18 @@ def detect_type(address, remarks, beds):
     if beds >= 5: return 'MULTI_5PLUS_SUSPECT'
     return 'SFR'
 
-def main():
-    inv = list(csv.DictReader(open(os.path.join(ROOT, 'data/inventory_from_public.csv'))))
-    probe = {r['address'] + '|' + r['zip']: r for r in
-             csv.DictReader(open(os.path.join(ROOT, 'reports/memphis_public_probe.csv')))}
+def main(argv=None):
+    # Defaults reproduce the published 13-ZIP run in place. The flags exist so a
+    # later ZIP can be screened into its own files without overwriting that run.
+    import argparse
+    ap = argparse.ArgumentParser(description="Stage 1 hard buy-box gates")
+    ap.add_argument("--listings", default=os.path.join(ROOT, 'data/inventory_from_public.csv'))
+    ap.add_argument("--probe", default=os.path.join(ROOT, 'reports/memphis_public_probe.csv'))
+    ap.add_argument("--out-candidates", default=os.path.join(ROOT, 'ibuyhomes', 'stage1_candidates.csv'))
+    ap.add_argument("--out-disqualified", default=os.path.join(ROOT, 'ibuyhomes', 'stage1_disqualified.csv'))
+    args = ap.parse_args(argv)
+    inv = list(csv.DictReader(open(args.listings)))
+    probe = {r['address'] + '|' + r['zip']: r for r in csv.DictReader(open(args.probe))}
     built, extra = parse_raw()
     print(f"raw-mined year built: {len(built)} addresses | extra remarks: {len(extra)}")
 
@@ -187,9 +195,9 @@ def main():
         else:
             passed.append(rec)
 
-    os.makedirs(os.path.join(ROOT, 'ibuyhomes'), exist_ok=True)
-    for name, data in (('stage1_candidates.csv', passed), ('stage1_disqualified.csv', disq)):
-        with open(os.path.join(ROOT, 'ibuyhomes', name), 'w', newline='') as f:
+    for path, data in ((args.out_candidates, passed), (args.out_disqualified, disq)):
+        os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+        with open(path, 'w', newline='') as f:
             w = csv.DictWriter(f, fieldnames=list(data[0].keys()) if data else [])
             w.writeheader(); w.writerows(data)
 

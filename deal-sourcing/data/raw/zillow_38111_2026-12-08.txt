@@ -1,0 +1,1034 @@
+# Zillow 38111, for sale, up to $125,000 -- 58 results
+# URL: https://www.zillow.com/memphis-tn-38111/?searchQueryState={"filterState":{"price":{"max":125000}}}
+# note: Zillow's "Homes for You" order and its page-1/page-2 split are not stable between requests (the same
+#       search returned 2, 3, 5, 12, 72 and 170 chunks and put 635 Patterson / 648 Haynes on both pages), so the
+#       tiles were collected from the same search rendered several times, including narrow price bands, and
+#       are listed here in one order. Each tile's text is as printed by the page.
+# note: photo links, "Loading..." placeholders and page furniture omitted.
+# note: footer stamp "Based on information submitted to the MLS GRID as of 2026-12-08 06:53:20 PST".
+
+- [$95,000](https://www.zillow.com/homedetails/3760-Kimball-Ave-Memphis-TN-38111/42191571_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,185** sqft
+
+House for sale
+
+[3760 Kimball Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3760-Kimball-Ave-Memphis-TN-38111/42191571_zpid/)
+
+EPIQUE REALTY. Listing provided by MAAR
+
+More
+
+19 hours ago
+
+Save
+
+- [$90,000](https://www.zillow.com/homedetails/3393-Carrington-Rd-Memphis-TN-38111/42197015_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **894** sqft
+
+House for sale
+
+[3393 Carrington Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/3393-Carrington-Rd-Memphis-TN-38111/42197015_zpid/)
+
+GRANT & CO., REALTORS. Listing provided by MAAR
+
+More
+
+14 hours ago
+
+Save
+
+- [$99,900](https://www.zillow.com/homedetails/4084-Wildwood-Dr-Memphis-TN-38111/42192901_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,504** sqft
+
+House for sale
+
+[4084 Wildwood Dr, Memphis, TN 38111](https://www.zillow.com/homedetails/4084-Wildwood-Dr-Memphis-TN-38111/42192901_zpid/)
+
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+
+More
+
+Price cut: $5,000 (11/19)
+
+Save
+
+- [$84,900](https://www.zillow.com/homedetails/530-Marianna-St-Memphis-TN-38111/42166041_zpid/)
+
+  - **5** bds
+  - **2** ba
+  - **2,169** sqft
+
+House for sale
+
+[530 Marianna St, Memphis, TN 38111](https://www.zillow.com/homedetails/530-Marianna-St-Memphis-TN-38111/42166041_zpid/)
+
+More
+
+Welcoming front porch
+
+Save
+
+- [$75,000](https://www.zillow.com/homedetails/2997-Walnut-Grove-Rd-3-Memphis-TN-38111/461769619_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **745** sqft
+
+Condo for sale
+
+[2997 Walnut Grove Rd #3, Memphis, TN 38111](https://www.zillow.com/homedetails/2997-Walnut-Grove-Rd-3-Memphis-TN-38111/461769619_zpid/)
+
+KAIZEN REALTY, LLC. Listing provided by MAAR
+
+More
+
+Pergola-covered picnic area
+
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3503-Wilshire-Rd-Memphis-TN-38111/42190444_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,045** sqft
+
+House for sale
+
+[3503 Wilshire Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/3503-Wilshire-Rd-Memphis-TN-38111/42190444_zpid/)
+
+TRELORA REALTY. Listing provided by MAAR
+
+More
+
+Price cut: $5,000 (12/4)
+
+Save
+
+- [$100,000](https://www.zillow.com/homedetails/941-Parkhaven-Ln-Memphis-TN-38111/42190534_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **888** sqft
+
+House for sale
+
+[941 Parkhaven Ln, Memphis, TN 38111](https://www.zillow.com/homedetails/941-Parkhaven-Ln-Memphis-TN-38111/42190534_zpid/)
+
+THE CARTER GROUP LLC, REALTORS. Listing provided by MAAR
+
+More
+
+1 day on Zillow
+
+Save
+
+- [$74,900](https://www.zillow.com/homedetails/3875-Fizer-Ave-Memphis-TN-38111/42191512_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,085** sqft
+
+House for sale
+
+[3875 Fizer Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3875-Fizer-Ave-Memphis-TN-38111/42191512_zpid/)
+
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+
+More
+
+Price cut: $15,000 (11/19)
+
+Save
+
+- [$84,900](https://www.zillow.com/homedetails/3839-S-Goodman-Cir-Memphis-TN-38111/42191334_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,073** sqft
+
+House for sale
+
+[3839 S Goodman Cir, Memphis, TN 38111](https://www.zillow.com/homedetails/3839-S-Goodman-Cir-Memphis-TN-38111/42191334_zpid/)
+
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+
+More
+
+Price cut: $15,000 (11/20)
+
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/1474-Prescott-Rd-Memphis-TN-38111/2057140098_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,188** sqft
+
+House for sale
+
+[1474 Prescott Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/1474-Prescott-Rd-Memphis-TN-38111/2057140098_zpid/)
+
+TRELORA REALTY. Listing provided by MAAR
+
+More
+
+Price cut: $5,000 (11/17)
+
+Save
+
+- [$85,000](https://www.zillow.com/homedetails/4093-Barron-Ave-Memphis-TN-38111/42192715_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,162** sqft
+
+House for sale
+
+[4093 Barron Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/4093-Barron-Ave-Memphis-TN-38111/42192715_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+14 days on Zillow
+
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/3061-Carnes-Ave-Memphis-TN-38111/42167573_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,068** sqft
+
+House for sale
+
+[3061 Carnes Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3061-Carnes-Ave-Memphis-TN-38111/42167573_zpid/)
+
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+
+More
+
+Price cut: $5,000 (11/12)
+
+Save
+
+- [$75,000](https://www.zillow.com/homedetails/3673-S-Deerwood-Ave-Memphis-TN-38111/42190068_zpid/)
+
+  - **4** bds
+  - **1** ba
+  - **1,372** sqft
+
+House for sale
+
+[3673 S Deerwood Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3673-S-Deerwood-Ave-Memphis-TN-38111/42190068_zpid/)
+
+MAINSTAY BROKERAGE, LLC. Listing provided by MAAR
+
+More
+
+Functional layout
+
+Save
+
+- [$19,999](https://www.zillow.com/homedetails/0-Willowview-Ave-Memphis-TN-38111/466968791_zpid/)
+
+  - **0.52 acres lot**
+
+Lot / Land for sale
+
+[0 Willowview Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/0-Willowview-Ave-Memphis-TN-38111/466968791_zpid/)
+
+More
+
+15 hours ago
+
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/3017-Spottswood-Ave-Memphis-TN-38111/42167314_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **1,401** sqft
+
+Multi-family home for sale
+
+[3017 Spottswood Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3017-Spottswood-Ave-Memphis-TN-38111/42167314_zpid/)
+
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+
+More
+
+50 days on Zillow
+
+Save
+
+- [$90,000](https://www.zillow.com/homedetails/1626-Robin-Hood-Ln-Memphis-TN-38111/42191947_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,646** sqft
+
+House for sale
+
+[1626 Robin Hood Ln, Memphis, TN 38111](https://www.zillow.com/homedetails/1626-Robin-Hood-Ln-Memphis-TN-38111/42191947_zpid/)
+
+CRYE-LEIKE INC., REALTORS. Listing provided by MAAR
+
+More
+
+New roof
+
+Save
+
+- [$88,000](https://www.zillow.com/homedetails/3083-Southern-Ave-Memphis-TN-38111/42167782_zpid/)
+
+  - **1** bd
+  - **1** ba
+  - **1,080** sqft
+
+House for sale
+
+[3083 Southern Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3083-Southern-Ave-Memphis-TN-38111/42167782_zpid/)
+
+THE HOME PARTNERS REALTY. Listing provided by MAAR
+
+More
+
+Usable acreage
+
+Save
+
+- [$95,000](https://www.zillow.com/homedetails/3071-Southern-Ave-LOT-2-Memphis-TN-38111/466966911_zpid/)
+
+  - **1.04 acres lot**
+
+Lot / Land for sale
+
+[3071 Southern Ave Lot 2, Memphis, TN 38111](https://www.zillow.com/homedetails/3071-Southern-Ave-LOT-2-Memphis-TN-38111/466966911_zpid/)
+
+THE HOME PARTNERS REALTY. Listing provided by MAAR
+
+More
+
+17 hours ago
+
+Save
+
+- [$115,000](https://www.zillow.com/homedetails/4303-Leatherwood-Ave-Memphis-TN-38111/42193999_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,212** sqft
+
+House for sale
+
+[4303 Leatherwood Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/4303-Leatherwood-Ave-Memphis-TN-38111/42193999_zpid/)
+
+REMAX EXPERTS. Listing provided by MAAR
+
+More
+
+Price cut: $10,000 (11/23)
+
+Save
+
+- [$119,500](https://www.zillow.com/homedetails/1666-Echles-St-Memphis-TN-38111/42192157_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **900** sqft
+
+House for sale
+
+[1666 Echles St, Memphis, TN 38111](https://www.zillow.com/homedetails/1666-Echles-St-Memphis-TN-38111/42192157_zpid/)
+
+More
+
+Price cut: $5,485 (11/23)
+
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/580-Marianna-St-Memphis-TN-38111/42166031_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **931** sqft
+
+House for sale
+
+[580 Marianna St, Memphis, TN 38111](https://www.zillow.com/homedetails/580-Marianna-St-Memphis-TN-38111/42166031_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+66 days on Zillow
+
+Save
+
+- [$125,000](https://www.zillow.com/homedetails/3772-Gamewell-Rd-Memphis-TN-38111/42190801_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,066** sqft
+
+House for sale
+
+[3772 Gamewell Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/3772-Gamewell-Rd-Memphis-TN-38111/42190801_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+Laundry room
+
+Save
+
+- [$119,999](https://www.zillow.com/homedetails/3158-Douglass-Ave-Memphis-TN-38111/42167645_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **823** sqft
+
+House for sale
+
+[3158 Douglass Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3158-Douglass-Ave-Memphis-TN-38111/42167645_zpid/)
+
+BRYAN REALTY GROUP. Listing provided by MAAR
+
+More
+
+Functional kitchen
+
+Save
+
+- [$94,900](https://www.zillow.com/homedetails/3333-Park-Ave-Memphis-TN-38111/42196955_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,078** sqft
+
+House for sale
+
+[3333 Park Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3333-Park-Ave-Memphis-TN-38111/42196955_zpid/)
+
+GROOME & CO.. Listing provided by MAAR
+
+More
+
+143 days on Zillow
+
+Save
+
+- [$90,000](https://www.zillow.com/homedetails/3215-Choctaw-Ave-Memphis-TN-38111/42167671_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,057** sqft
+
+House for sale
+
+[3215 Choctaw Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3215-Choctaw-Ave-Memphis-TN-38111/42167671_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+Front porch
+
+Save
+
+- [$102,900](https://www.zillow.com/homedetails/232-S-Highland-St-APT-603-Memphis-TN-38111/42163317_zpid/)
+
+  - **1** bd
+  - **1** ba
+  - **672** sqft
+
+Condo for sale
+
+[232 S Highland St APT 603, Memphis, TN 38111](https://www.zillow.com/homedetails/232-S-Highland-St-APT-603-Memphis-TN-38111/42163317_zpid/)
+
+SOWELL, REALTORS. Listing provided by MAAR
+
+More
+
+Hot tub
+
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/232-S-Highland-St-APT-505-Memphis-TN-38111/42163310_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **918** sqft
+
+Condo for sale
+
+[232 S Highland St APT 505, Memphis, TN 38111](https://www.zillow.com/homedetails/232-S-Highland-St-APT-505-Memphis-TN-38111/42163310_zpid/)
+
+REMAX EXPERTS. Listing provided by MAAR
+
+More
+
+In ground pool
+
+Save
+
+- [$109,000](https://www.zillow.com/homedetails/3236-Park-Ave-Memphis-TN-38111/42167489_zpid/)
+
+  - **4** bds
+  - **2** ba
+  - **1,109** sqft
+
+House for sale
+
+[3236 Park Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3236-Park-Ave-Memphis-TN-38111/42167489_zpid/)
+
+OMNI, REALTORS. Listing provided by MAAR
+
+More
+
+169 days on Zillow
+
+Save
+
+- [$105,000](https://www.zillow.com/homedetails/3792-Dunn-Ave-Memphis-TN-38111/2062724237_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **847** sqft
+
+House for sale
+
+[3792 Dunn Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3792-Dunn-Ave-Memphis-TN-38111/2062724237_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+Refinished hardwood floors
+
+Save
+
+- [$100,000](https://www.zillow.com/homedetails/690-Hobbs-Dr-690-Memphis-TN-38111/2101142861_zpid/)
+
+  - **2** bds
+  - **2** ba
+  - **1,054** sqft
+
+Townhouse for sale
+
+[690 Hobbs Dr #690, Memphis, TN 38111](https://www.zillow.com/homedetails/690-Hobbs-Dr-690-Memphis-TN-38111/2101142861_zpid/)
+
+WOODYARD REALTY CORP. Listing provided by MAAR
+
+More
+
+New roofs
+
+Save
+
+- [$104,900](https://www.zillow.com/homedetails/3859-Fizer-Ave-Memphis-TN-38111/42191509_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,050** sqft
+
+House for sale
+
+[3859 Fizer Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3859-Fizer-Ave-Memphis-TN-38111/42191509_zpid/)
+
+TRELORA REALTY. Listing provided by MAAR
+
+More
+
+Price cut: $10,000 (11/19)
+
+Save
+
+- [$120,000](https://www.zillow.com/homedetails/3850-Rhodes-Ave-Memphis-TN-38111/42191210_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,203** sqft
+
+House for sale
+
+[3850 Rhodes Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3850-Rhodes-Ave-Memphis-TN-38111/42191210_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+17 days on Zillow
+
+Save
+
+- [$115,000](https://www.zillow.com/homedetails/4160-Dunn-Rd-Memphis-TN-38111/42193710_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,291** sqft
+
+House for sale
+
+[4160 Dunn Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/4160-Dunn-Rd-Memphis-TN-38111/42193710_zpid/)
+
+TIGER REALTY. Listing provided by MAAR
+
+More
+
+Chain-link fenced yard
+
+Save
+
+- [$118,900](https://www.zillow.com/homedetails/812-Normal-Cir-Memphis-TN-38111/42170269_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,136** sqft
+
+House for sale
+
+[812 Normal Cir, Memphis, TN 38111](https://www.zillow.com/homedetails/812-Normal-Cir-Memphis-TN-38111/42170269_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+275 days on Zillow
+
+Save
+
+- [$124,900](https://www.zillow.com/homedetails/1297-S-Greer-St-Memphis-TN-38111/42196327_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **992** sqft
+
+House for sale
+
+[1297 S Greer St, Memphis, TN 38111](https://www.zillow.com/homedetails/1297-S-Greer-St-Memphis-TN-38111/42196327_zpid/)
+
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+
+More
+
+32 days on Zillow
+
+Save
+
+- [$115,000](https://www.zillow.com/homedetails/3439-Hester-Ave-Memphis-TN-38111/42189354_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,354** sqft
+
+House for sale
+
+[3439 Hester Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3439-Hester-Ave-Memphis-TN-38111/42189354_zpid/)
+
+NEW HOME REALTY. Listing provided by MAAR
+
+More
+
+Spacious home
+
+Save
+
+- [$98,950](https://www.zillow.com/homedetails/3588-Hendricks-Ave-Memphis-TN-38111/42189971_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,082** sqft
+
+House for sale
+
+[3588 Hendricks Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3588-Hendricks-Ave-Memphis-TN-38111/42189971_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+Price cut: $50 (11/14)
+
+Save
+
+- [$99,000](https://www.zillow.com/homedetails/759-Ellsworth-St-Memphis-TN-38111/42168921_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,256** sqft
+
+House for sale
+
+[759 Ellsworth St, Memphis, TN 38111](https://www.zillow.com/homedetails/759-Ellsworth-St-Memphis-TN-38111/42168921_zpid/)
+
+KAIZEN REALTY, LLC. Listing provided by MAAR
+
+More
+
+14 days on Zillow
+
+Save
+
+- [$98,900](https://www.zillow.com/homedetails/3533-Douglass-Ave-Memphis-TN-38111/42169717_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,108** sqft
+
+House for sale
+
+[3533 Douglass Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3533-Douglass-Ave-Memphis-TN-38111/42169717_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+275 days on Zillow
+
+Save
+
+- [$82,000](https://www.zillow.com/homedetails/1541-Hope-St-Memphis-TN-38111/42189369_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **978** sqft
+
+House for sale
+
+[1541 Hope St, Memphis, TN 38111](https://www.zillow.com/homedetails/1541-Hope-St-Memphis-TN-38111/42189369_zpid/)
+
+REI NATION REAL ESTATE SERVICE. Listing provided by MAAR
+
+More
+
+21 days on Zillow
+
+Save
+
+- [$64,900](https://www.zillow.com/homedetails/3460-Kirby-Ave-Memphis-TN-38111/42189367_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **947** sqft
+
+House for sale
+
+[3460 Kirby Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3460-Kirby-Ave-Memphis-TN-38111/42189367_zpid/)
+
+TRELORA REALTY. Listing provided by MAAR
+
+More
+
+Price cut: $5,000 (11/19)
+
+Save
+
+- [$73,800](https://www.zillow.com/homedetails/635-Patterson-St-APT-4-Memphis-TN-38111/42169540_zpid/)
+
+  - **1** bd
+  - **1** ba
+  - **667** sqft
+
+Condo for sale
+
+[635 Patterson St APT 4, Memphis, TN 38111](https://www.zillow.com/homedetails/635-Patterson-St-APT-4-Memphis-TN-38111/42169540_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+Price cut: $100 (11/24)
+
+Save
+
+- [$35,900](https://www.zillow.com/homedetails/648-Haynes-St-23-Memphis-TN-38111/457178564_zpid/)
+
+  - **0.76 acres lot**
+
+Lot / Land for sale
+
+[648 Haynes St #23, Memphis, TN 38111](https://www.zillow.com/homedetails/648-Haynes-St-23-Memphis-TN-38111/457178564_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+Prime infill development lot
+
+Save
+
+- [$99,900](https://www.zillow.com/homedetails/4082-Philsdale-Ave-Memphis-TN-38111/42192678_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **1,066** sqft
+
+House for sale
+
+[4082 Philsdale Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/4082-Philsdale-Ave-Memphis-TN-38111/42192678_zpid/)
+
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+
+More
+
+146 days on Zillow
+
+Save
+
+- [$87,500](https://www.zillow.com/homedetails/1654-Prescott-Rd-Memphis-TN-38111/444633036_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **923** sqft
+
+House for sale
+
+[1654 Prescott Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/1654-Prescott-Rd-Memphis-TN-38111/444633036_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+45 days on Zillow
+
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/1624-Mary-Dr-Memphis-TN-38111/42189685_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,090** sqft
+
+House for sale
+
+[1624 Mary Dr, Memphis, TN 38111](https://www.zillow.com/homedetails/1624-Mary-Dr-Memphis-TN-38111/42189685_zpid/)
+
+EXP REALTY, LLC. Listing provided by MAAR
+
+More
+
+101 days on Zillow
+
+Save
+
+- [$99,901](https://www.zillow.com/homedetails/4215-Boyce-Ave-Memphis-TN-38111/42193900_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **895** sqft
+
+House for sale
+
+[4215 Boyce Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/4215-Boyce-Ave-Memphis-TN-38111/42193900_zpid/)
+
+More
+
+122 days on Zillow
+
+Save
+
+- [$86,400](https://www.zillow.com/homedetails/3246-Chisca-Ave-Memphis-TN-38111/42167506_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,162** sqft
+
+House for sale
+
+[3246 Chisca Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3246-Chisca-Ave-Memphis-TN-38111/42167506_zpid/)
+
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+
+More
+
+305 days on Zillow
+
+Save
+
+- [$119,000](https://www.zillow.com/homedetails/1121-Will-Scarlet-Rd-Memphis-TN-38111/42191120_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **802** sqft
+
+House for sale
+
+[1121 Will Scarlet Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/1121-Will-Scarlet-Rd-Memphis-TN-38111/42191120_zpid/)
+
+COLLIER REALTORS. Listing provided by MAAR
+
+More
+
+Low-maintenance single-story living
+
+Save
+
+- [$113,900](https://www.zillow.com/homedetails/3534-Marion-Ave-Memphis-TN-38111/42169753_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,130** sqft
+
+House for sale
+
+[3534 Marion Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3534-Marion-Ave-Memphis-TN-38111/42169753_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+275 days on Zillow
+
+Save
+
+- [$118,900](https://www.zillow.com/homedetails/3591-Kearney-Ave-Memphis-TN-38111/42169589_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **864** sqft
+
+House for sale
+
+[3591 Kearney Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3591-Kearney-Ave-Memphis-TN-38111/42169589_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+275 days on Zillow
+
+Save
+
+- [$90,000](https://www.zillow.com/homedetails/1023-Parkland-Rd-Memphis-TN-38111/42197159_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **908** sqft
+
+House for sale
+
+[1023 Parkland Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/1023-Parkland-Rd-Memphis-TN-38111/42197159_zpid/)
+
+THE HOME PARTNERS REALTY. Listing provided by MAAR
+
+More
+
+130 days on Zillow
+
+Save
+
+- [$95,000](https://www.zillow.com/homedetails/3636-Spottswood-Ave-APT-3-Memphis-TN-38111/42169935_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **858** sqft
+
+Condo for sale
+
+[3636 Spottswood Ave APT 3, Memphis, TN 38111](https://www.zillow.com/homedetails/3636-Spottswood-Ave-APT-3-Memphis-TN-38111/42169935_zpid/)
+
+PROCESS REALTY SERVICES. Listing provided by MAAR
+
+More
+
+79 days on Zillow
+
+Save
+
+- [$122,360](https://www.zillow.com/homedetails/3640-Dunn-Rd-Memphis-TN-38111/42189931_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **876** sqft
+
+House for sale
+
+[3640 Dunn Rd, Memphis, TN 38111](https://www.zillow.com/homedetails/3640-Dunn-Rd-Memphis-TN-38111/42189931_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+320 days on Zillow
+
+Save
+
+- [$105,070](https://www.zillow.com/homedetails/3740-E-Mallory-Ave-Memphis-TN-38111/42192047_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **772** sqft
+
+House for sale
+
+[3740 E Mallory Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3740-E-Mallory-Ave-Memphis-TN-38111/42192047_zpid/)
+
+KELLER WILLIAMS. Listing provided by MAAR
+
+More
+
+320 days on Zillow
+
+Save
+
+- [$93,900](https://www.zillow.com/homedetails/3471-Heckle-Ave-Memphis-TN-38111/42189286_zpid/)
+
+  - **2** bds
+  - **1** ba
+  - **720** sqft
+
+House for sale
+
+[3471 Heckle Ave, Memphis, TN 38111](https://www.zillow.com/homedetails/3471-Heckle-Ave-Memphis-TN-38111/42189286_zpid/)
+
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+
+More
+
+275 days on Zillow
+
+Save
+
+- [Est. $118,700](https://www.zillow.com/homedetails/553-Josephine-St-Memphis-TN-38111/42166019_zpid/)
+
+  - **3** bds
+  - **1** ba
+  - **1,129** sqft
+
+Auction
+
+[553 Josephine St, Memphis, TN 38111](https://www.zillow.com/homedetails/553-Josephine-St-Memphis-TN-38111/42166019_zpid/)
+
+More
+
+20 days on Zillow
+
+Save
+
+- [$--](https://www.zillow.com/homedetails/568-Baltimore-St-Memphis-TN-38111/42140781_zpid/)
+
+  - **3** bds
+  - **2** ba
+  - **1,000** sqft
+
+Auction
+
+[568 Baltimore St, Memphis, TN 38111](https://www.zillow.com/homedetails/568-Baltimore-St-Memphis-TN-38111/42140781_zpid/)
+
+More
+
+34 days on Zillow
+
+Save

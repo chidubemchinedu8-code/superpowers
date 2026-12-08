@@ -31,6 +31,7 @@ A row is never emitted without a source and a link.
 
 from __future__ import annotations
 
+import json
 import re
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
@@ -88,13 +89,42 @@ class Listing:
     notes: list[str] = field(default_factory=list)
 
     def key(self) -> str:
-        """Merge key: normalised street address."""
-        a = self.address.lower()
+        """Merge key: normalised street address.
+
+        Portals print the same home differently -- "232 S Highland St APT 603"
+        (Zillow), "232 S Highland #603 St #603" (Redfin) and "2997 Walnut
+        Grove Rd Unit 3" (Homes.com) are one property -- so the unit word is
+        dropped and only its number is kept, a number printed twice in a row
+        is collapsed, and a trailing number that merely repeats the street
+        number ("690 Hobbs Dr #690") is dropped. A street-name variant that
+        cannot be derived ("1474 S Prescott St" vs "1474 Prescott Rd") is
+        listed in config/address_aliases.json.
+        """
+        a = ADDRESS_ALIASES.get(f"{self.address.strip().lower()}|{self.zip}", self.address.lower())
         a = re.sub(r"\b(street|avenue|drive|road|court|place|circle|lane|way|"
                    r"boulevard|parkway|terrace|trail|cove|pkwy|ave|st|dr|rd|ct|"
                    r"pl|cir|ln|blvd|ter)\.?\b", "", a)
+        a = re.sub(r"\b(apt|apartment|unit|ste|suite|lot|trlr|bldg)\b", " ", a)
         a = re.sub(r"[^a-z0-9 ]", " ", a)
-        return re.sub(r"\s+", " ", a).strip()
+        out: list[str] = []
+        for tok in a.split():
+            if out and tok == out[-1]:
+                continue
+            out.append(tok)
+        if len(out) > 2 and out[-1] == out[0]:
+            out.pop()
+        return " ".join(out)
+
+
+# Street-name variants that key() cannot derive. Key: "<address lowercased>|<zip>",
+# value: the form the other portals use. Add an entry only when both strings are
+# demonstrably the same listing (same price, same size, same ZIP).
+_ALIASES_PATH = Path(__file__).resolve().parent.parent / "config" / "address_aliases.json"
+ADDRESS_ALIASES: dict[str, str] = {}
+if _ALIASES_PATH.exists():
+    ADDRESS_ALIASES = {k.strip().lower(): v.strip().lower()
+                       for k, v in json.loads(_ALIASES_PATH.read_text(encoding="utf-8")).items()
+                       if not k.startswith("_")}
 
 
 def _sqft_from(text: str) -> int:
@@ -121,9 +151,23 @@ def parse_redfin(text: str) -> list[Listing]:
     Redfin is the strongest public source seen so far: it carries days-on-market
     inline ("Listed 2 days ago"), the full remarks paragraph, and a stable
     per-listing URL -- the three things a verified, dated row needs.
+
+    Layout note, because this is the part that is easy to get wrong: on the
+    page the "ABOUT THIS HOME" block is printed BEFORE the price line of the
+    tile it describes. A tile's remarks therefore live between the previous
+    tile's address link and this tile's price -- not after this tile's address
+    link. Reading the text after the address link hands every listing the NEXT
+    listing's remarks, which is how an assignment ban or a "complete rehab"
+    phrase ends up attached to the wrong house.
     """
     out: list[Listing] = []
     matches = list(REDFIN_TILE.finditer(text))
+    heads = [text[(matches[i - 1].end() if i else 0):m.start()]
+             for i, m in enumerate(matches)]
+    # A capture written in the page's own order carries the remarks block ahead
+    # of the price. Only fall back to a trailing block for a capture that has
+    # no leading block anywhere.
+    remarks_first = any("ABOUT THIS HOME" in h for h in heads)
     for i, m in enumerate(matches):
         addr = m.group("address").strip()
         zc = m.group("zip")
@@ -135,10 +179,15 @@ def parse_redfin(text: str) -> list[Listing]:
         nxt = matches[i + 1].start() if i + 1 < len(matches) else len(text)
         tail = text[m.end():min(nxt, m.end() + 1600)]
         blurb, dom = "", None
-        ab = tail.find("ABOUT THIS HOME")
-        if ab != -1:
+        if remarks_first:
+            ab = heads[i].rfind("ABOUT THIS HOME")
+            block = heads[i][ab + len("ABOUT THIS HOME"):] if ab != -1 else ""
+        else:
+            ab = tail.find("ABOUT THIS HOME")
+            block = tail[ab + len("ABOUT THIS HOME"):] if ab != -1 else ""
+        if block:
             keep: list[str] = []
-            for ln in tail[ab + len("ABOUT THIS HOME"):].splitlines():
+            for ln in block.splitlines():
                 t = ln.strip()
                 if not t:
                     continue
@@ -158,11 +207,17 @@ def parse_redfin(text: str) -> list[Listing]:
         dm = REDFIN_LISTED.search(tail)
         if dm:
             dom = int(dm.group("dom").replace(",", ""))
-        out.append(Listing(
+        # Square footage may only come from this tile's own lines: the
+        # beds/baths line and the facts line under the address. The next tile's
+        # remarks quote square footage often enough that a wider window reads a
+        # neighbour's size.
+        after = text[m.end():m.end() + 400]
+        own = text[m.start():m.end()] + "\n" + (after.split("\n", 2)[1] if "\n" in after else "")
+        li = Listing(
             address=addr,
             zip=zc,
             ask=int(m.group("ask").replace(",", "")),
-            sqft=_sqft_from(tail) or _sqft_from(text[m.start():m.end() + 400]),
+            sqft=_sqft_from(own),
             beds=int(m.group("beds") or 0),
             baths=float(m.group("baths") or 0),
             dom=dom,
@@ -170,7 +225,11 @@ def parse_redfin(text: str) -> list[Listing]:
             source="redfin",
             url=m.group("url"),
             status_evidence=f"redfin zip page {zc}",
-        ))
+        )
+        spec = text[m.start():m.end()].split("\n")
+        if len(spec) > 1 and spec[1].strip().lower().startswith("land"):
+            li.notes.append("NON_SFR: listing type is land/lot, not a house")
+        out.append(li)
     return out
 
 
@@ -247,6 +306,26 @@ def _homes_facts(facts: str) -> dict:
     return out
 
 
+# The agent/brokerage block Homes.com prints after the description. Brokerage names are
+# open-ended, so the test is shape plus a brokerage word: short, every token capitalised
+# (prose carries lower-case words), and containing a brokerage term.
+_HOMES_BROKERAGE = re.compile(
+    r"\b(realty|realtors?|real estate|brokerage|partners?|services?|corp|agency|group|"
+    r"inc|llc|co|williams|keller|crye|trelora|mainstay|epique|kaizen|resiamerica|"
+    r"crestcore|woodyard|gomes|groome|rei nation|grant)\b", re.I)
+_HOMES_NAME = re.compile(r"^[A-Z][A-Za-z'\-]+(?: [A-Z][A-Za-z'\-.]+){1,3}$")
+
+
+def _homes_agent_line(t: str) -> bool:
+    if len(t) > 90 or not _HOMES_BROKERAGE.search(t):
+        return False
+    return all(w[0].isupper() or w[0].isdigit() or w in {"&", "-"} for w in t.split() if w)
+
+
+def _homes_agent_name(t: str) -> bool:
+    return len(t) <= 60 and bool(_HOMES_NAME.match(t))
+
+
 def parse_homes(text: str) -> list[Listing]:
     """Pull listings out of a captured Homes.com ZIP page.
 
@@ -264,8 +343,12 @@ def parse_homes(text: str) -> list[Listing]:
         tail = text[m.end():min(nxt, m.end() + 1800)]
         facts = _homes_facts(m.group("facts") or "")
 
-        # Description = the prose paragraph before the agent/broker lines.
+        # Description = the prose paragraph before the agent/brokerage block. Homes.com
+        # prints "<agent><brokerage>" (or "<agent>" then "<brokerage>") as the last line(s)
+        # before the address link, and a tile with no description prints nothing else, so
+        # the block has to be recognised or the agent's name lands in the remarks.
         blurb_lines: list[str] = []
+        agent_block = False
         for ln in tail.splitlines():
             t = ln.strip()
             if not t:
@@ -274,9 +357,14 @@ def parse_homes(text: str) -> list[Listing]:
                 continue
             if t.startswith("-  ") or t.startswith("- "):
                 continue
+            if _homes_agent_line(t):
+                agent_block = True
+                break
             blurb_lines.append(t)
             if len(" ".join(blurb_lines)) > 900:
                 break
+        if agent_block and blurb_lines and _homes_agent_name(blurb_lines[-1]):
+            blurb_lines.pop()
         blurb = " ".join(blurb_lines)[:900]
 
         um = HOMES_URL.search(text[m.start():m.end() + 600])
@@ -296,6 +384,10 @@ def parse_homes(text: str) -> list[Listing]:
             li.notes.append("NON_SFR: listing type is land/lot, not a house")
         if m.group("dir"):
             li.notes.append(f"price {m.group('dir').lower()} ${m.group('drop')}")
+            # A printed price drop is the same fact Zillow dates as "Price cut:",
+            # and the distress test reads price_cut -- so carry it across too.
+            if m.group("dir") == "DROP" and not li.price_cut:
+                li.price_cut = f"${m.group('drop')} (homes.com, undated)"
         out.append(li)
     return out
 
@@ -385,25 +477,61 @@ def parse_capture(path: str | Path) -> list[Listing]:
     return PARSERS[src](p.read_text(encoding="utf-8", errors="replace"))
 
 
+def _merge_remarks(parts: list[tuple[int, str]]) -> str:
+    """Join every source's description for one address, best source first.
+
+    No single portal prints the whole description. Homes.com cuts at about 500
+    characters and the sentence that decides the deal is usually the last one
+    ("No wholesale, seller financing, or creative offers"); Redfin's list view
+    cuts at about 1,000 and sometimes omits a disclaimer that only another
+    portal kept ("Occupied Reserve Auction"). Picking a winner loses whichever
+    sentence the winner did not print, so all of them are kept, ordered
+    redfin > homes > xome > zillow, and a text already contained in a longer
+    one is dropped. The result is read by keyword matching, so no source names
+    are inserted -- an "xome" tag would trip the auction-channel test.
+    """
+    out: list[str] = []
+    norms: list[str] = []
+    for _, text in sorted(parts, key=lambda p: -p[0]):
+        t = " ".join(text.split())
+        if not t:
+            continue
+        n = re.sub(r"[^a-z0-9 ]", "", t.lower())
+        if any(n in o for o in norms):
+            continue
+        out.append(t)
+        norms.append(n)
+    return " | ".join(out)[:2400]
+
+
 def merge(listings: list[Listing]) -> tuple[list[Listing], dict]:
     """Merge listings across sources by address.
 
-    Precedence: a row that carries remarks wins the description, because the
-    description is what decides assignability -- and a hard fail in it must
-    survive the merge. Price and link come from the highest-precedence source
-    that has them (redfin > homes > xome).
+    Remarks from every source are kept (see _merge_remarks): the description is
+    what decides assignability and no single portal prints all of it. Notes are
+    unioned for the same reason -- a price drop or a land flag that only one
+    portal printed must not vanish because another portal was processed first.
+    Price, link, size and days on market come from the first source seen in the
+    order zillow, xome, homes, redfin; a field that source lacks is filled from
+    the next source that has it.
     """
     order = {"redfin": 3, "homes": 2, "xome": 1}
     by_key: dict[str, Listing] = {}
+    remarks: dict[str, list[tuple[int, str]]] = {}
     stats = {"in": len(listings), "merged": 0, "with_remarks": 0}
 
     for li in sorted(listings, key=lambda x: order.get(x.source, 0)):
         k = li.key()
+        if li.remarks.strip():
+            remarks.setdefault(k, []).append((order.get(li.source, 0), li.remarks))
         if k in by_key:
             kept = by_key[k]
             stats["merged"] += 1
-            if not kept.remarks and li.remarks:
-                kept.remarks = li.remarks
+            for n in li.notes:
+                if n not in kept.notes:
+                    kept.notes.append(n)
+            if not kept.price_cut and li.price_cut:
+                kept.price_cut = li.price_cut
             if not kept.url and li.url:
                 kept.url = li.url
             if not kept.sqft and li.sqft:
@@ -419,6 +547,7 @@ def merge(listings: list[Listing]) -> tuple[list[Listing], dict]:
 
     out = list(by_key.values())
     for li in out:
+        li.remarks = _merge_remarks(remarks.get(li.key(), []))
         seen = [s for s in ("zillow", "redfin", "homes", "realtor", "xome")
                 if s == li.source or s in li.status_evidence]
         li.listings_for = "|".join(dict.fromkeys(seen))

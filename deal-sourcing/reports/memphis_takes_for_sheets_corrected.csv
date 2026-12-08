@@ -1,0 +1,33 @@
+address,zip,ask,sqft,beds,rehab_budget,fsbo,price_cut,assignable,listings_for
+1431 Gaither Pkwy,38106,4000,1265,2,66580,False,,,zillow
+1204 Bammel Ave,38107,3500,784,2,65527,False,"$4,000 on 12/4",,zillow
+890 Craft Rd,38116,65000,2999,4,64184,False,"$24,900 on 11/24",,zillow
+3240 S Mendenhall Rd APT 1,38115,20000,1200,2,57360,True,,,zillow
+953 Clack Pl,38126,15000,1205,2,57242,False,,True,zillow|redfin
+2426 Hunter Ave,38108,5500,910,3,53773,False,,,zillow
+126 Lucy Ave,38106,9900,1511,3,48216,False,,,zillow
+92 Silverage Ave,38109,20000,960,3,47952,True,,,zillow
+2157 Wabash Ave,38114,23000,1108,3,47662,False,"$3,000 on 12/2",True,zillow|homes
+1766 Crompton Pl #6-A-27,38134,59900,1092,2,46480,False,,,zillow
+212 Vollintine Ave,38107,20000,755,3,46104,True,,,zillow
+57 W Frank Ave,38109,29500,1147,3,44002,True,,,zillow
+3044 Green Rd,38109,25000,840,3,40264,False,"$4,999 on 12/4",,zillow
+3050 McAdoo Ave,38112,30000,682,2,40203,True,,,zillow
+2817 Los Gatos Ct,38115,27900,960,2,40052,True,,,zillow
+766 Hastings St,38107,45000,1026,3,38725,False,,False,zillow|redfin
+1485 Sea Isle Rd,38117,79900,969,2,37959,False,"$10,000 on 11/24",True,zillow|redfin|homes
+5261 Flowering Peach Dr Unit 5261,38115,30000,960,2,37952,False,"$8,000 on 11/29",True,zillow|redfin
+738 Olympic St,38107,49900,1192,4,37725,False,,True,zillow|redfin
+80 E Bodley Ave,38109,39900,1067,3,36740,False,,True,zillow|redfin
+2139 Lyon Ave,38108,22000,817,2,36628,True,,,zillow
+3218 Thirteen Colony Mall APT 4B,38115,29000,1450,3,35704,False,,False,zillow|redfin
+1250 S Orleans St,38106,37000,1272,2,34026,False,,,zillow
+432 W Peebles Rd,38109,42000,1041,3,32529,False,"$1,500 on 11/29",,zillow
+2287 Redwood Ave,38108,45000,1272,3,31814,False,,,zillow
+3172 Manhattan Ave,38112,74950,1222,2,31812,False,$50 on 11/14,,zillow
+4721 Queens Lace Ct #56,38118,46000,1079,2,31615,False,,True,zillow|homes
+175 W Frank Ave,38109,17680,657,2,31187,False,,True,zillow|redfin
+1770 6th Crompton Square Unit 29,38134,83000,1296,3,30833,False,"$10K (homes.com, undated)",,homes
+2601 Jackson Ave,38112,80000,1248,2,29246,False,,,zillow
+1926 Riverside Blvd,38109,35000,1316,4,28696,False,,,zillow
+3070 Given Ave,38112,79500,1221,2,27166,False,,True,zillow|redfin|homes
