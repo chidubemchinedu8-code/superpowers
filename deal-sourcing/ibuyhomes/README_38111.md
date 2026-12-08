@@ -126,13 +126,27 @@ on the published probe it reproduces `reports/memphis_takes_for_sheets.csv` byte
 
 ## Google Sheet status
 
-The second tab on `Memphis TAKEs - 2026-12-04`
-(`1lswn7p_7_kex-1hm4vjadty5a7tYkc4Um6QT_qEhAyw`) **has not been created.** The Google Sheets connector
-validates its credentials but the Sheets API returns 403 "The caller does not have permission" for that
-file, while the Google Drive connector shows the connected account as its owner. The original tab is
-untouched: a Drive export of it matches `reports/memphis_takes_for_sheets.csv` row for row (Sheets
-upper-cased the booleans on import). The corrected 32 takes are ready in
-`reports/memphis_takes_for_sheets_corrected.csv`.
+The Google Sheets connection cannot open `Memphis TAKEs - 2026-12-04`
+(`1lswn7p_7_kex-1hm4vjadty5a7tYkc4Um6QT_qEhAyw`): its credentials validate, but the Sheets API returns 403
+"The caller does not have permission" for that file, while the Google Drive connection shows the Drive
+account as the file's owner. The two connections are on different Google accounts - the Sheets connection
+created a new file that the Drive connection then reported as 404.
+
+That original file is untouched. A Drive export of its first tab matches
+`reports/memphis_takes_for_sheets.csv` row for row (Sheets upper-cased the booleans on import).
+
+On the user's instruction the corrected takes were delivered as a new spreadsheet holding both tabs:
+
+- **Memphis TAKEs - original (2026-12-04) and corrected (2026-12-08)**
+- ID `1SCpZyMNP1i4GkqG8NWWS3Yn5KZRFg3jO1lYrI5lhSPE`
+- <https://docs.google.com/spreadsheets/d/1SCpZyMNP1i4GkqG8NWWS3Yn5KZRFg3jO1lYrI5lhSPE/edit>
+- Tab `Original`: header + the 33 published takes. Tab `Corrected`: header + the 32 corrected takes.
+- Both tabs were read back after writing and match the CSVs cell for cell.
+- It is owned by the account behind the Sheets connection, not the account that owns the original file.
+
+To get the corrected tab into the original file, either reconnect Google Sheets with the account that owns
+it, or copy the `Corrected` tab across from the new file (right-click the tab, Copy to, choose the
+original).
 
 ## Re-running
 
