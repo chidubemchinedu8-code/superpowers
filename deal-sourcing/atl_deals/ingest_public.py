@@ -411,6 +411,12 @@ ZILLOW_TILE = re.compile(
     r"\s*\n\s*\[(?P<address>\d[^\],]+),\s*Memphis,\s*TN\s*(?P<zip>\d{5})\]"
 )
 
+# Every result card on the page, whether or not ZILLOW_TILE accepts it. A card
+# the tile pattern rejects (auction, multi-family, land) must still bound the
+# window a listing's facts are read from: without this the rejected card's
+# "N days on Zillow" / "Price cut" line is read as the PREVIOUS listing's.
+ZILLOW_CARD = re.compile(r"(?m)^-\s*\[[^\n\]]*\]\(https://www\.zillow\.com/homedetails/")
+
 ZILLOW_DOM = re.compile(r"(?P<dom>\d+)\s+days?\s+on\s+Zillow")
 ZILLOW_CUT = re.compile(r"Price cut:\s*\$(?P<amt>[\d,]+)\s*\((?P<date>[\d/]+)\)")
 ZILLOW_AGENT = re.compile(r"\n\s*(?P<agent>[A-Z][A-Z0-9 .,&'\-]{3,60})\.\s*Listing provided by")
@@ -426,12 +432,16 @@ def parse_zillow(text: str) -> list[Listing]:
     """
     out: list[Listing] = []
     matches = list(ZILLOW_TILE.finditer(text))
+    cards = [c.start() for c in ZILLOW_CARD.finditer(text)]
     for i, m in enumerate(matches):
         addr = m.group("address").strip()
         zc = m.group("zip")
         if not ADDRESS_OK.match(addr) or not ZIP_OK.match(zc):
             continue
-        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        # Stop at the next card of any kind, not only the next parsed tile.
+        nxt = next((c for c in cards if c > m.end()), len(text))
+        if i + 1 < len(matches):
+            nxt = min(nxt, matches[i + 1].start())
         tail = text[m.end():min(nxt, m.end() + 700)]
         kind = m.group("kind")
         li = Listing(

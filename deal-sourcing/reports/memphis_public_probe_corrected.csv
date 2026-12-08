@@ -105,7 +105,7 @@ NEGOTIATE,True,,,False,,homes,,active,homes.com 38127 under-100k,3449 Hallbrook 
 NEGOTIATE,True,,,False,,homes,,active,homes.com 38109 under-100k,362 Hewlett Rd,38109,98000,1066,3,TURNKEY,"remarks say ""move-in ready""",123656,162298,-21441,76559,71786,-21441,-26214,21441,double_close
 WATCH,True,,,False,,homes,,active,homes.com 38118 under-100k,4801 James Kent Ct,38118,89000,1470,3,LIGHT,no condition language; assumed LIGHT,108192,135240,-23266,65734,61041,-23266,-27959,23266,double_close
 WATCH,,,,False,,zillow,,active,zillow 38108 for-sale,962 Biggs St,38108,89900,1506,4,LIGHT,no remarks; assumed LIGHT,103914,138552,-27160,62740,58069,-27160,-31831,27160,double_close
-WATCH,,,,False,"$15,000 on 11/19",zillow,"price cut $15,000 on 11/19",active,zillow 38114 for-sale,2628 Burns Ave,38114,100000,1607,3,LIGHT,no remarks; assumed LIGHT,118275,155236,-27208,72792,68047,-27208,-31953,27208,double_close
+WATCH,,,,False,,zillow,,active,zillow 38114 for-sale,2628 Burns Ave,38114,100000,1607,3,LIGHT,no remarks; assumed LIGHT,118275,155236,-27208,72792,68047,-27208,-31953,27208,double_close
 WATCH,,,,False,,zillow,,active,zillow 38127 for-sale,2495 Hargrove Ave,38127,81500,1401,3,LIGHT,no remarks; assumed LIGHT,90224,116003,-28343,53157,48855,-28343,-32645,28343,double_close
 WATCH,,,,False,"$14,001 on 11/17",zillow,"price cut $14,001 on 11/17",active,zillow 38115 for-sale,3725 Wax Myrtle Dr,38115,93999,1333,2,LIGHT,no remarks; assumed LIGHT,106640,133300,-29351,64648,59963,-29351,-34036,29351,double_close
 WATCH,,,,True,,zillow,"FSBO: seller-direct, no listing broker",active,zillow 38127 for-sale,2446 Durham Dr,38127,99900,1248,3,LIGHT,no remarks; assumed LIGHT,113568,146016,-30402,69498,64777,-30402,-35123,30402,double_close

@@ -2,5 +2,7 @@
   "_comment": "Street-name variants of one listing, keyed '<address lowercased>|<zip>'. See ingest_public.Listing.key().",
   "1474 s prescott st|38111": "1474 prescott rd",
   "1541 hope blvd|38111": "1541 hope st",
-  "3740 mallory ave|38111": "3740 e mallory ave"
+  "3740 mallory ave|38111": "3740 e mallory ave",
+  "801 bowen cres|38122": "801 bowen cir",
+  "3981 grahamdale cir unit 3981-b|38122": "3981 grahamdale cir unit 3981b"
 }

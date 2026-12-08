@@ -1,0 +1,54 @@
+{
+ "as_of": "2026-12-08",
+ "note": "Facts captured from the subject's Redfin detail page on 2026-12-08, from the detail pages of the nearest 38122 listings, and from the search captures in data/raw/*_38122_2026-12-08.txt. Details that could not be re-verified were omitted rather than reconstructed.",
+ "subjects": [
+  {
+   "address": "552 Stanley Dr",
+   "zip": "38122",
+   "latlon": [
+    35.1463851,
+    -89.9170903
+   ],
+   "ask": 75000,
+   "dom": 107,
+   "dom_src": "Redfin counter; first listed 8/22/2026 = 108 calendar days, which is also what Redfin's offer-insights panel shows",
+   "cuts": "4 cuts, $20,000 total ($95,000 > $92,500 > $89,999 > $85,000 > $75,000; last 11/14/2026 on Redfin, 11/13 on Zillow)",
+   "cuts_n": 4,
+   "beds": 2,
+   "baths": 1.0,
+   "sqft": 922,
+   "sqft_src": "county record; Zillow tile agrees",
+   "yb": 1950,
+   "lot": "0.25 acre (59 x 164 ft)",
+   "ptype": "Single-family detached (1-story traditional)",
+   "apn": "054018 00021",
+   "zoning": "R-6",
+   "mls": "MAAR MLS# 10228965",
+   "source": "Zillow + Redfin + Homes.com",
+   "agent": "Todd Adams",
+   "brokerage": "Keller Williams",
+   "url": "https://www.redfin.com/TN/Memphis/552-Stanley-Dr-38122/home/87675930",
+   "avm": 67546,
+   "assessed": 99500,
+   "tier": "Medium",
+   "condition": [
+    "1950 1-story, 2 bedrooms / 1 bath, 922 sq ft, six rooms including a sun room, hardwood throughout, central heating and cooling, brick veneer on a conventional foundation, composition shingle roof, one covered parking space plus a driveway, wood-fenced yard, storage building.",
+    "Public-record permits: one only - 10/7/2020 (final), residential electrical: 'Replace the electrical service after a tree limb fell and pulled it off the house.' No roof, HVAC or plumbing permit, so the listing's 'Updated HVAC Carrier unit' is unverified.",
+    "2025 tax $1,311 on a $24,875 assessment (county appraised value ~$99,500).",
+    "Prior sales: 10/3/2001 $48,000; 8/30/1994 $48,000. Nothing since 2001.",
+    "Redfin offer insights: $75,000 and above is a 'strong offer' (75% chance or better); 108 days on market against a 47-day average; sale-to-list 96.4%.",
+    "Redfin rental estimate $1,138/month. The two sales on the next block (574 and 596 Waring Rd) were tenant-occupied at $1,550 and $1,300 a month when they closed in October 2026."
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "address": "3437 Coleman Ave",
+   "zip": "38122",
+   "ask": 124950,
+   "reason": "Gate 3 - built 1920",
+   "evidence": "Built 1920 (Redfin detail page); 3 bed / 1 bath, 1,350 sq ft, 9,583 sq ft lot; vacant, 'New Floor, New Paint inside out and New HVAC SYSTEM'; 1 cut of $5,000 (12/4/2026); 174 days on Redfin; MLS# 10224177, KC Lam / Cordova Realty",
+   "source": "Redfin detail page"
+  }
+ ]
+}

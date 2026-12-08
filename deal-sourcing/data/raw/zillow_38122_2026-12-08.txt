@@ -1,0 +1,420 @@
+# Zillow 38122, for sale, up to $125,000 -- 36 distinct tiles of ~37 results, collected from five renders
+# URL (render A): https://www.zillow.com/memphis-tn-38122/?searchQueryState={"filterState":{"price":{"max":125000}}}
+# URL (render B): https://www.zillow.com/memphis-tn-38122/?searchQueryState={"filterState":{"price":{"max":100000}}}
+# URL (render C): https://www.zillow.com/memphis-tn-38122/?searchQueryState={"filterState":{"price":{"min":100000,"max":125000}}}
+# URL (render D): https://www.zillow.com/memphis-tn-38122/?searchQueryState={"filterState":{"price":{"max":80000}}}
+# URL (render E): https://www.zillow.com/memphis-tn-38122/?searchQueryState={"filterState":{"price":{"min":80000,"max":100000}}}
+# note: Zillow renders only part of a result set per request and the "Homes for You" order is not stable. Render A
+#       printed 9 of 36 tiles, render B 9 of 18, render D 9 of 9, render E 9 of 10 (one result was never rendered),
+#       render C all 21 of 21. The tiles below are the union, each printed once, grouped by the render that first
+#       showed it; the band boundaries put every 38122 listing of $125,000 or less in at least one render.
+# note: every one of the 33 homes on the Redfin 38122 page has a tile here. Three tiles are auction listings that
+#       Redfin does not carry (1438 Salem St, 3530 Faxon Ave, 3335 Given Ave); two are typed "Multi-family home for
+#       sale" by Zillow (3435 Farmville Ave, 961 N Highland St) where Redfin shows beds and baths but no size.
+# note: photo links, "Loading" placeholders and page furniture omitted. In render C the price line of 3551 Rockwood
+#       Ave was split across two chunks of the same page and is rejoined here. The last tile of render D and of
+#       render E was cut by the page after its facts.
+# note: "Price increase: $7,000 (12/6)" on 3761 Faxon Ave is printed by Zillow as written; the parser reads cuts only.
+# fetched 2026-12-08 ("Based on information submitted to the MLS GRID as of 2026-12-08 10:48:18 PST" / "10:53:12 PST")
+
+# ---- render A: up to $125,000 (36 results; 9 tiles rendered) ----
+
+- [$125,000](https://www.zillow.com/homedetails/974-Wingfield-Rd-Memphis-TN-38122/42183048_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,485** sqft
+House for sale
+[974 Wingfield Rd, Memphis, TN 38122](https://www.zillow.com/homedetails/974-Wingfield-Rd-Memphis-TN-38122/42183048_zpid/)
+REEDY & COMPANY, REALTORS. Listing provided by MAAR
+More
+3 hours ago
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/1341-Isabelle-St-Memphis-TN-38122/42161559_zpid/)
+  - **2** bds
+  - **1** ba
+  - **1,024** sqft
+House for sale
+[1341 Isabelle St, Memphis, TN 38122](https://www.zillow.com/homedetails/1341-Isabelle-St-Memphis-TN-38122/42161559_zpid/)
+FOUNDATION PROPERTY MANAGEMENT. Listing provided by MAAR
+More
+19 hours ago
+Save
+
+- [$99,900](https://www.zillow.com/homedetails/3818-Faxon-Ave-Memphis-TN-38122/42185909_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,330** sqft
+House for sale
+[3818 Faxon Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3818-Faxon-Ave-Memphis-TN-38122/42185909_zpid/)
+REMAX EXPERTS. Listing provided by MAAR
+More
+Price cut: $5,100 (12/6)
+Save
+
+- [$75,000](https://www.zillow.com/homedetails/552-Stanley-Dr-Memphis-TN-38122/42183287_zpid/)
+  - **2** bds
+  - **1** ba
+  - **922** sqft
+House for sale
+[552 Stanley Dr, Memphis, TN 38122](https://www.zillow.com/homedetails/552-Stanley-Dr-Memphis-TN-38122/42183287_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $10,000 (11/13)
+Save
+
+- [$79,900](https://www.zillow.com/homedetails/3334-Given-Ave-Memphis-TN-38122/42152612_zpid/)
+  - **2** bds
+  - **1** ba
+  - **1,076** sqft
+House for sale
+[3334 Given Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3334-Given-Ave-Memphis-TN-38122/42152612_zpid/)
+RENSHAW COMPANY, REALTORS. Listing provided by MAAR
+More
+77 days on Zillow
+Save
+
+- [$120,000](https://www.zillow.com/homedetails/3551-Mayflower-Ave-Memphis-TN-38122/42161081_zpid/)
+  - **2** bds
+  - **1** ba
+  - **820** sqft
+House for sale
+[3551 Mayflower Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3551-Mayflower-Ave-Memphis-TN-38122/42161081_zpid/)
+KELLER WILLIAMS REALTY. Listing provided by MAAR
+More
+3D Tour
+Save
+
+- [$80,000](https://www.zillow.com/homedetails/3406-Buchanan-Ave-Memphis-TN-38122/42160594_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,250** sqft
+House for sale
+[3406 Buchanan Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3406-Buchanan-Ave-Memphis-TN-38122/42160594_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $5,000 (11/24)
+Save
+
+- [$100,000](https://www.zillow.com/homedetails/3417-Rockwood-Ave-Memphis-TN-38122/42160589_zpid/)
+  - **4** bds
+  - **1** ba
+  - **1,613** sqft
+House for sale
+[3417 Rockwood Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3417-Rockwood-Ave-Memphis-TN-38122/42160589_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+18 days on Zillow
+Save
+
+- [$124,950](https://www.zillow.com/homedetails/3437-Coleman-Ave-Memphis-TN-38122/42152919_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,350** sqft
+House for sale
+[3437 Coleman Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3437-Coleman-Ave-Memphis-TN-38122/42152919_zpid/)
+CORDOVA REALTY, INC.. Listing provided by MAAR
+More
+Price cut: $5,000 (12/4)
+Save
+
+# ---- render B: up to $100,000 (18 results; 9 tiles rendered, then "End of matching results") ----
+
+- [$69,900](https://www.zillow.com/homedetails/3787-Fairmont-Ave-Memphis-TN-38122/42161603_zpid/)
+  - **2** bds
+  - **1** ba
+  - **827** sqft
+House for sale
+[3787 Fairmont Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3787-Fairmont-Ave-Memphis-TN-38122/42161603_zpid/)
+BLUFF CITY REALTY GROUP, LLC. Listing provided by MAAR
+More
+Tile in bathroom
+Save
+
+- [$95,000](https://www.zillow.com/homedetails/3644-Faxon-Ave-Memphis-TN-38122/42153556_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,162** sqft
+House for sale
+[3644 Faxon Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3644-Faxon-Ave-Memphis-TN-38122/42153556_zpid/)
+RENSHAW COMPANY, REALTORS. Listing provided by MAAR
+More
+Price cut: $5,000 (12/8)
+Save
+
+- [$75,900](https://www.zillow.com/homedetails/3967-Grahamdale-Cir-3967B-Memphis-TN-38122/2071260402_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,344** sqft
+Townhouse for sale
+[3967 Grahamdale Cir #3967B, Memphis, TN 38122](https://www.zillow.com/homedetails/3967-Grahamdale-Cir-3967B-Memphis-TN-38122/2071260402_zpid/)
+More
+Cozy fireplace
+Save
+
+- [$95,000](https://www.zillow.com/homedetails/1191-N-Graham-St-Memphis-TN-38122/42179824_zpid/)
+  - **2** bds
+  - **1** ba
+  - **832** sqft
+House for sale
+[1191 N Graham St, Memphis, TN 38122](https://www.zillow.com/homedetails/1191-N-Graham-St-Memphis-TN-38122/42179824_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+18 days on Zillow
+Save
+
+# ---- render C: $100,000-$125,000 (21 results; all 21 rendered) ----
+
+- [$125,000](https://www.zillow.com/homedetails/475-N-Highland-St-APT-3F-Memphis-TN-38122/42162687_zpid/)
+  - **3** bds
+  - **3** ba
+  - **1,876** sqft
+Condo for sale
+[475 N Highland St APT 3F, Memphis, TN 38122](https://www.zillow.com/homedetails/475-N-Highland-St-APT-3F-Memphis-TN-38122/42162687_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Price cut: $34,900 (12/7)
+Save
+
+- [$124,950](https://www.zillow.com/homedetails/3625-Bowen-Ave-Memphis-TN-38122/42153449_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,348** sqft
+House for sale
+[3625 Bowen Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3625-Bowen-Ave-Memphis-TN-38122/42153449_zpid/)
+THE FIRM. Listing provided by MAAR
+More
+Low maintenance vinyl siding
+Save
+
+- [$125,000](https://www.zillow.com/homedetails/3551-Rockwood-Ave-Memphis-TN-38122/42160851_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,575** sqft
+House for sale
+[3551 Rockwood Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3551-Rockwood-Ave-Memphis-TN-38122/42160851_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+20 days on Zillow
+Save
+
+- [$120,000](https://www.zillow.com/homedetails/3435-Farmville-Ave-Memphis-TN-38122/42160800_zpid/)
+  - **2** bds
+  - **2** ba
+  - **1,368** sqft
+Multi-family home for sale
+[3435 Farmville Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3435-Farmville-Ave-Memphis-TN-38122/42160800_zpid/)
+CAHLTREP REALTY, LLC. Listing provided by MAAR
+More
+Updated kitchens and bathrooms
+Save
+
+- [$100,000](https://www.zillow.com/homedetails/475-N-Highland-St-APT-4A-Memphis-TN-38122/42162694_zpid/)
+  - **1** bd
+  - **1** ba
+  - **1,010** sqft
+Condo for sale
+[475 N Highland St APT 4A, Memphis, TN 38122](https://www.zillow.com/homedetails/475-N-Highland-St-APT-4A-Memphis-TN-38122/42162694_zpid/)
+HOBSON, REALTORS. Listing provided by MAAR
+More
+Price cut: $10,000 (11/29)
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/749-Freeman-St-Memphis-TN-38122/42153568_zpid/)
+  - **2** bds
+  - **1** ba
+  - **849** sqft
+House for sale
+[749 Freeman St, Memphis, TN 38122](https://www.zillow.com/homedetails/749-Freeman-St-Memphis-TN-38122/42153568_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+20 days on Zillow
+Save
+
+- [$110,000](https://www.zillow.com/homedetails/1201-Leawood-St-Memphis-TN-38122/42161684_zpid/)
+  - **2** bds
+  - **1** ba
+  - **818** sqft
+House for sale
+[1201 Leawood St, Memphis, TN 38122](https://www.zillow.com/homedetails/1201-Leawood-St-Memphis-TN-38122/42161684_zpid/)
+More
+Price cut: $2,000 (11/20)
+Save
+
+- [$109,900](https://www.zillow.com/homedetails/961-N-Highland-St-Memphis-TN-38122/42153013_zpid/)
+  - **4** bds
+  - **2** ba
+  - **1,344** sqft
+Multi-family home for sale
+[961 N Highland St, Memphis, TN 38122](https://www.zillow.com/homedetails/961-N-Highland-St-Memphis-TN-38122/42153013_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+Price cut: $10,000 (11/12)
+Save
+
+- [$119,000](https://www.zillow.com/homedetails/475-N-Highland-St-APT-2E-Memphis-TN-38122/42162674_zpid/)
+  - **1** bd
+  - **1** ba
+  - **1,070** sqft
+Condo for sale
+[475 N Highland St APT 2E, Memphis, TN 38122](https://www.zillow.com/homedetails/475-N-Highland-St-APT-2E-Memphis-TN-38122/42162674_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+Basement laundry and storage
+Save
+
+- [$114,000](https://www.zillow.com/homedetails/3761-Faxon-Ave-Memphis-TN-38122/42153941_zpid/)
+  - **2** bds
+  - **1** ba
+  - **921** sqft
+House for sale
+[3761 Faxon Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3761-Faxon-Ave-Memphis-TN-38122/42153941_zpid/)
+EXP REALTY. Listing provided by MAAR
+More
+Price increase: $7,000 (12/6)
+Save
+
+- [$109,900](https://www.zillow.com/homedetails/1443-Wrenwood-St-Memphis-TN-38122/42179511_zpid/)
+  - **2** bds
+  - **1** ba
+  - **808** sqft
+House for sale
+[1443 Wrenwood St, Memphis, TN 38122](https://www.zillow.com/homedetails/1443-Wrenwood-St-Memphis-TN-38122/42179511_zpid/)
+EXP REALTY, LLC. Listing provided by MAAR
+More
+Functional layout
+Save
+
+- [$125,000](https://www.zillow.com/homedetails/724-N-Holmes-St-Memphis-TN-38122/42152798_zpid/)
+  - **2** bds
+  - **1** ba
+  - **940** sqft
+House for sale
+[724 N Holmes St, Memphis, TN 38122](https://www.zillow.com/homedetails/724-N-Holmes-St-Memphis-TN-38122/42152798_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+285 days on Zillow
+Save
+
+- [$109K](https://www.zillow.com/homedetails/1438-Salem-St-Memphis-TN-38122/42179525_zpid/)
+  - **2** bds
+  - **1** ba
+  - **842** sqft
+Auction
+[1438 Salem St, Memphis, TN 38122](https://www.zillow.com/homedetails/1438-Salem-St-Memphis-TN-38122/42179525_zpid/)
+WILLIAMS & WILLIAMS REAL ESTATE AUCTIONS, Emerson Jerry King. Listing provided by My State MLS
+More
+112 days on Zillow
+Save
+
+- [$119,900](https://www.zillow.com/homedetails/3335-Cicalla-Ave-Memphis-TN-38122/42160709_zpid/)
+  - **2** bds
+  - **1** ba
+  - **824** sqft
+House for sale
+[3335 Cicalla Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3335-Cicalla-Ave-Memphis-TN-38122/42160709_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+131 days on Zillow
+Save
+
+- [$115,710](https://www.zillow.com/homedetails/3323-Farmville-Ave-Memphis-TN-38122/42160644_zpid/)
+  - **2** bds
+  - **1** ba
+  - **827** sqft
+House for sale
+[3323 Farmville Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3323-Farmville-Ave-Memphis-TN-38122/42160644_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+320 days on Zillow
+Save
+
+- [$100K](https://www.zillow.com/homedetails/3530-Faxon-Ave-Memphis-TN-38122/42153498_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,491** sqft
+Auction
+[3530 Faxon Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3530-Faxon-Ave-Memphis-TN-38122/42153498_zpid/)
+More
+67 days on Zillow
+Save
+
+# ---- render D: up to $80,000 (9 results; all 9 rendered) ----
+
+- [$65,900](https://www.zillow.com/homedetails/3981-Grahamdale-Cir-UNIT-3981-B-Memphis-TN-38122/2077435788_zpid/)
+  - **2** bds
+  - **2** ba
+  - **1,140** sqft
+Townhouse for sale
+[3981 Grahamdale Cir Unit 3981-B, Memphis, TN 38122](https://www.zillow.com/homedetails/3981-Grahamdale-Cir-UNIT-3981-B-Memphis-TN-38122/2077435788_zpid/)
+More
+Cozy fireplace
+Save
+
+- [$74,900](https://www.zillow.com/homedetails/3706-Townes-Ave-Memphis-TN-38122/42161393_zpid/)
+  - **2** bds
+  - **1** ba
+  - **893** sqft
+House for sale
+[3706 Townes Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3706-Townes-Ave-Memphis-TN-38122/42161393_zpid/)
+CRYE-LEIKE, INC., REALTORS. Listing provided by MAAR
+More
+249 days on Zillow
+Save
+
+- [$74,900](https://www.zillow.com/homedetails/3989-Grahamdale-Cir-3989A-Memphis-TN-38122/2071260487_zpid/)
+  - **3** bds
+  - **2** ba
+  - **1,362** sqft
+Townhouse for sale
+[3989 Grahamdale Cir #3989A, Memphis, TN 38122](https://www.zillow.com/homedetails/3989-Grahamdale-Cir-3989A-Memphis-TN-38122/2071260487_zpid/)
+More
+Cozy fireplace
+Save
+
+- [Est. $60,800](https://www.zillow.com/homedetails/3335-Given-Ave-Memphis-TN-38122/42152628_zpid/)
+  - **3** bds
+  - **1** ba
+  - **1,274** sqft
+Auction
+[3335 Given Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3335-Given-Ave-Memphis-TN-38122/42152628_zpid/)
+More
+71 days on Zillow
+Save
+
+# ---- render E: $80,000-$100,000 (10 results; 9 tiles rendered, then "End of matching results") ----
+
+- [$89,950](https://www.zillow.com/homedetails/3449-Henry-Ave-Memphis-TN-38122/42153061_zpid/)
+  - **2** bds
+  - **1** ba
+  - **972** sqft
+House for sale
+[3449 Henry Ave, Memphis, TN 38122](https://www.zillow.com/homedetails/3449-Henry-Ave-Memphis-TN-38122/42153061_zpid/)
+KELLER WILLIAMS. Listing provided by MAAR
+More
+Price cut: $50 (11/14)
+Save
+
+- [$99,500](https://www.zillow.com/homedetails/801-Bowen-Cres-Memphis-TN-38122/42153875_zpid/)
+  - **2** bds
+  - **1** ba
+  - **886** sqft
+House for sale
+[801 Bowen Cres, Memphis, TN 38122](https://www.zillow.com/homedetails/801-Bowen-Cres-Memphis-TN-38122/42153875_zpid/)
+EXP REALTY. Listing provided by MAAR
+More
+Price cut: $500 (11/24)
+Save
+
+- [$89,900](https://www.zillow.com/homedetails/1137-Biltmore-St-Memphis-TN-38122/42160892_zpid/)
+  - **2** bds
+  - **1** ba
+  - **823** sqft
+House for sale
+[1137 Biltmore St, Memphis, TN 38122](https://www.zillow.com/homedetails/1137-Biltmore-St-Memphis-TN-38122/42160892_zpid/)
+CRESTCORE REALTY MPHSBROKERAGE. Listing provided by MAAR
+More
+Price cut: $10,000 (12/7)
+Save
+
+# end of Zillow 38122 capture -- 36 distinct tiles
